@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.netlify/
+*.tsbuildinfo
+client/.tsbuildinfo.client
+.DS_Store
+# Internal / private — never publish
+STATUS.md
+database/players-data.json
+database/players-seed.sql
+scripts/
+*.tsbuildinfo.*

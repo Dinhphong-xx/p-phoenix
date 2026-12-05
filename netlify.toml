@@ -1,0 +1,31 @@
+# P-Phoenix — Netlify deployment
+# Static frontend (built client) + Netlify Functions + Turso.
+# Publish dir "dist" is produced by the standalone client build
+# (client source is the ported artifact export; build command is set below).
+# Structure follows the P-POKER deploy
+# (~/workspace/goals/p-poker-netlify-deploy/).
+
+[build]
+  command = "cd client && npm ci && npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  # @libsql/client loads its native binding (@libsql/linux-x64-gnu) with a
+  # dynamic require that esbuild cannot trace, so a bundled function crashes
+  # with "Cannot find module '@libsql/linux-x64-gnu'" at runtime (seen on
+  # the Serenitas first preview deploy, 2026-11-21 00:29). Keep the whole
+  # package external so it is copied from node_modules with its native
+  # files intact. MANDATORY — do not remove.
+  external_node_modules = ["@libsql/client"]
+
+# SPA fallback: the app is one page with internal screens; serve index.html
+# for any path that is not a file and not a function call, so a refresh never 404s.
+# (Netlify Functions under /.netlify/functions/* are matched before redirects,
+# so this rule never shadows them.)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
