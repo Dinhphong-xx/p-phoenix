@@ -1,8 +1,9 @@
-// Character roster: the set of 193 chibi heads — 001–100 are the locked
+// Character roster: the set of 195 chibi heads — 001–100 are the locked
 // P-POKER set in series-grouped order (BUILD_BRIEF §3.2, identical to
 // p-phoenix-2); 101–193 added 2026-12-05: N-TP (free, default-unlocked),
 // 42 footballers, 37 celebrities, 13 film/game characters, same
-// head-only chibi style.
+// head-only chibi style; 194–195 added 2026-12-06: Anh Phong, Oppa
+// (all free, default-unlocked, like N-TP). Parker removed 2026-12-06 (vua: bỏ đi).
 // Avatar images are the shipped files, imported so the bundler owns the bytes.
 import a001 from "../assets/avatars/001.webp";
 import a002 from "../assets/avatars/002.webp";
@@ -197,6 +198,8 @@ import a190 from "../assets/avatars/190.webp";
 import a191 from "../assets/avatars/191.webp";
 import a192 from "../assets/avatars/192.webp";
 import a193 from "../assets/avatars/193.webp";
+import a194 from "../assets/avatars/194.webp";
+import a195 from "../assets/avatars/195.webp";
 
 export interface CharDef { n: string; f: string }
 
@@ -394,4 +397,6 @@ export const CHAR_DATA: CharDef[] = [
   { n: "Mike Wazowski", f: a191 },
   { n: "Sulley", f: a192 },
   { n: "Mr. Incredible", f: a193 },
+  { n: "Anh Phong", f: a194 },
+  { n: "Oppa", f: a195 },
 ];

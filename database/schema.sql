@@ -31,7 +31,10 @@ CREATE TABLE players (
   best INTEGER NOT NULL DEFAULT 0,
   coins INTEGER NOT NULL DEFAULT 0,
   spent INTEGER NOT NULL DEFAULT 0,
-  unlocked TEXT NOT NULL DEFAULT '[0,1,2,100]',
+  cheater INTEGER NOT NULL DEFAULT 0,
+  session_token TEXT,
+  password_hash TEXT,
+  unlocked TEXT NOT NULL DEFAULT '[0,1,2,100,193,194]',
   selected INTEGER NOT NULL DEFAULT 0,
   maps TEXT NOT NULL DEFAULT '["vn"]',
   map TEXT NOT NULL DEFAULT 'vn',
@@ -40,3 +43,15 @@ CREATE TABLE players (
 );
 --> statement-breakpoint
 CREATE UNIQUE INDEX players_name_key_idx ON players (name_key);
+
+-- Login-attempt throttling (migration 0007, 2026-12-06):
+--   key          `dob:<nameKey>` or `admin:global`
+--   attempts     failed attempts since the last success
+--   locked_until ms epoch until which the key is locked (NULL = not locked)
+--   updated_at   epoch milliseconds
+CREATE TABLE login_attempts (
+  key TEXT PRIMARY KEY,
+  attempts INTEGER NOT NULL DEFAULT 0,
+  locked_until INTEGER,
+  updated_at INTEGER NOT NULL
+);

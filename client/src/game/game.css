@@ -352,6 +352,14 @@
   #leaderboard .lb-title{ font-size:15.5px; margin-bottom:4px; flex:none; }
   #leaderboard .lb-list{ overflow-y:auto; display:flex; flex-direction:column; gap:2px; min-height:0; flex:0 1 auto; max-height:120px; }
   #home.has-strip #leaderboard .lb-list{ max-height:60px; }
+  /* Khi dải thưởng ngày hiện, dải đẩy cả cụm PLAY lên cao nên PLAY sẽ
+     che mất chân hộp Người chơi (lỗi thấy trên iPhone 14 Pro Max 9/12/2026
+     — comment "không bao giờ che" ở trên là sai khi dải hiện). Thu hộp
+     lại chỉ còn dòng tiêu đề khi dải hiện; dải đóng thì hộp trở lại đủ. */
+  #home.has-strip #leaderboard .lb-list,
+  #home.has-strip #leaderboard .lb-foot{ display:none; }
+  #home.has-strip #leaderboard{ padding:6px 10px; }
+  #home.has-strip #leaderboard .lb-title{ margin-bottom:0; }
   .lb-row{
     display:flex; align-items:center; gap:5px; font-size:13.5px; font-weight:700;
     padding:3px 6px; border-radius:9px; line-height:1.25; flex:none;
@@ -434,11 +442,19 @@
     box-shadow:0 1px 0 #150a01, 0 3px 6px rgba(0,0,0,.3), inset 0 1.5px 0 rgba(255,255,255,.16);
     transition-duration:.05s,.05s,.05s;
   }
-  #adminGate, #adminPanel{
+  #adminGate, #adminPanel, #violationNotice, #cheatingNotice{
     position:absolute; inset:0; z-index:66; display:flex; align-items:center; justify-content:center;
     padding:20px; background:rgba(15,5,2,.62);
   }
-  #adminGate .panel, #adminPanel .panel{ position:relative; max-height:100%; overflow-y:auto; }
+  #adminGate .panel, #adminPanel .panel, #violationNotice .panel, #cheatingNotice .panel{ position:relative; max-height:100%; overflow-y:auto; }
+  /* Dấu "PHÁT HIỆN GIAN LẬN": chữ đỏ lớn giữa màn hình, chỉ tài khoản đó thấy. */
+  #cheatingNotice .cheat-title{ color:#d21f0f; font-size:30px; }
+  /* Nhãn đỏ "Gian lận" trên dòng của chính người chơi đó trong bảng xếp hạng
+     — chỉ hiện trên màn hình của tài khoản bị đánh dấu. */
+  .lb-cheater, .fb-cheater{
+    display:inline-block; flex:0 0 auto; margin-left:2px; padding:1px 7px; border-radius:999px;
+    background:#d21f0f; color:#fff; font-size:11px; font-weight:800; line-height:1.6; white-space:nowrap;
+  }
   .adm-sub{ font-size:15px; font-weight:700; color:#7a4a21; margin-top:-4px; }
   .adm-row{ display:flex; align-items:center; gap:7px; font-size:17px; font-weight:700; color:#7a2d05; }
   .adm-count{ font-size:21px; font-weight:700; color:#7a2d05; }
@@ -446,6 +462,19 @@
   .adm-bar{ width:100%; height:14px; border-radius:999px; background:rgba(122,45,5,.18); overflow:hidden; }
   .adm-bar-fill{ height:100%; border-radius:999px; background:linear-gradient(90deg,#ffc93c,#ff7a1a,#e63e12); transition:width .4s ease; }
   .adm-done{ font-size:19px; font-weight:800; color:#3f9420; }
+  /* Admin password reset (2026-12-06): one row per player, name + best score + small reset button.
+     Layout C (2026-12-06, user-picked): name with best score under it, compact button on the right.
+     The button overrides .panel .btn{ width:100% } — without width:auto it stretched
+     full-width and squeezed names to "Thanh ...". Text style 2 (user-picked): white text
+     with one soft shadow only (the base .btn stroke + 3 shadows blur small text). */
+  .adm-reset{ margin-top:14px; border-top:2px dashed rgba(122,45,5,.25); padding-top:12px; }
+  .adm-reset h3{ font-size:19px; font-weight:800; color:#7a2d05; margin:0 0 2px; }
+  .adm-reset-list{ max-height:220px; overflow-y:auto; margin-top:8px; display:flex; flex-direction:column; }
+  .adm-reset-row{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 2px; border-bottom:1px solid rgba(122,45,5,.15); }
+  .adm-reset-row:last-child{ border-bottom:none; }
+  .adm-reset-name{ flex:1; min-width:0; font-size:17px; font-weight:800; color:#7a2d05; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .adm-reset-name small{ display:block; font-size:12px; font-weight:700; color:#a06a2e; margin-top:1px; }
+  .adm-reset-row .btn{ flex:0 0 auto; width:auto; min-width:104px; min-height:36px; padding:6px 14px; font-size:15px; -webkit-text-stroke:0; text-shadow:0 1px 2px rgba(122,62,0,.65); }
 
   /* ---------- cổng đăng nhập (§16.1) ---------- */
   #loginGate{

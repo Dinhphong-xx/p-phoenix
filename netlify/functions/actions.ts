@@ -56,6 +56,12 @@ export const handler = async (event: {
     )(ctx, validated);
     return json(200, { data });
   } catch (err) {
+    // A rejected session token is a client-auth problem, not a server
+    // crash: 401 so the client can silently re-login for a fresh token.
+    // (The error carries no token value — never log one.)
+    if (err instanceof Error && err.message === "bad_session_token") {
+      return json(401, { error: "bad_session_token" });
+    }
     console.error(err);
     return json(500, { error: "internal-error" });
   }

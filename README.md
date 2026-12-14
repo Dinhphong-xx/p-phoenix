@@ -61,11 +61,11 @@ client/
                         weather/effects, pole variants, coin economy,
                         daily rewards, music/SFX)
       GameStage.tsx     mounts the engine into React
-      chars.ts          193-character roster
+      chars.ts          195-character roster
       scenes.ts         100-scene list
       game.css          all game styling
     assets/
-      avatars/          193 character heads (001.webp … 193.webp)
+      avatars/          195 character heads (001.webp … 195.webp)
       scenes/           100 scene backgrounds (webp)
       music/            5 background tracks (MP3, Kevin MacLeod,
                         CC BY 4.0 — credit line is on the home screen)

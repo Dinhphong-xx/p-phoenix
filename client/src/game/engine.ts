@@ -42,6 +42,30 @@ import { BLACKWHITE_SCENE_IMGS } from "./scenes-blackwhite";
 import { CRAYON_SCENE_IMGS } from "./scenes-crayon";
 import { COIN_SCENE_IMGS } from "./scenes-coin";
 import { NEON_SCENE_IMGS } from "./scenes-neon";
+import { MARVEL_SCENE_IMGS } from "./scenes-marvel";
+import { ONEPIECE_SCENE_IMGS } from "./scenes-onepiece";
+import { DORAEMON_SCENE_IMGS } from "./scenes-doraemon";
+import { GALAXY_SCENE_IMGS } from "./scenes-galaxy";
+import { DRAGONBALL_SCENE_IMGS } from "./scenes-dragonball";
+import { NARUTO_SCENE_IMGS } from "./scenes-naruto";
+import { HARRYPOTTER_SCENE_IMGS } from "./scenes-harrypotter";
+import { STARWARS_SCENE_IMGS } from "./scenes-starwars";
+import { DC_SCENE_IMGS } from "./scenes-dc";
+import { GENSHIN_SCENE_IMGS } from "./scenes-genshin";
+import { MINECRAFT_SCENE_IMGS } from "./scenes-minecraft";
+import { PANDORA_SCENE_IMGS } from "./scenes-pandora";
+import { AOT_SCENE_IMGS } from "./scenes-aot";
+import { ONEPUNCHMAN_SCENE_IMGS } from "./scenes-onepunchman";
+import { ALICE_SCENE_IMGS } from "./scenes-alice";
+import { HTTYD_SCENE_IMGS } from "./scenes-httyd";
+import { MARIO_SCENE_IMGS } from "./scenes-mario";
+import { JURASSIC_SCENE_IMGS } from "./scenes-jurassic";
+import { ICEAGE_SCENE_IMGS } from "./scenes-iceage";
+import { GREEK_SCENE_IMGS } from "./scenes-greek";
+import { EGYPT_SCENE_IMGS } from "./scenes-egypt";
+import { WALLE_SCENE_IMGS } from "./scenes-walle";
+import { WILDWEST_SCENE_IMGS } from "./scenes-wildwest";
+import { BACKROOMS_SCENE_IMGS } from "./scenes-backrooms";
 import LOGO_BIRD from "../assets/logo-bird.png";
 import COIN_IMG from "../assets/coin.png";
 import ICON_IMG from "../assets/icon-192.png";
@@ -1056,6 +1080,558 @@ const NEON_SCENE_RAW = [
 "Thành phố neon mùa đông|Neon City in Winter|panorama","Thành phố neon trên mây|Neon City Above the Clouds|panorama","Thành phố neon khổng lồ|Giant Neon City|panorama","Thành phố neon toàn cảnh|Neon City Panorama|panorama","Thế giới đèn neon toàn cảnh|Neon Light World Panorama|panorama"
 ];
 const NEON_SCENES = NEON_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const MARVEL_SCENE_RAW = [
+"Tháp Avengers|Avengers Tower|tower","Quảng trường Thời đại|Times Square|city","Tòa nhà Empire State|Empire State Building|skyscraper","Công viên Trung tâm|Central Park|park","Cầu Brooklyn|Brooklyn Bridge|bridge",
+"Tượng Nữ thần Tự do|Statue of Liberty|statue","Thánh đường Sanctum Sanctorum|Sanctum Sanctorum|temple","Tòa nhà Baxter|Baxter Building|skyscraper","Biệt thự Avengers|Avengers Mansion|landmark","Khu Hell's Kitchen|Hell's Kitchen|city",
+"Khu Harlem|Harlem|city","Quận Queens|Queens|city","Tòa soạn Daily Bugle|Daily Bugle|landmark","Tháp Oscorp|Oscorp Tower|skyscraper","Nhà ga Grand Central|Grand Central Terminal|station",
+"Biệt thự Stark ở Malibu|Stark Mansion, Malibu|landmark","Khu phức hợp Avengers|Avengers Compound|landmark","Học viện X|X-Mansion|school","Triskelion|Triskelion|landmark","Trại Lehigh|Camp Lehigh|landmark",
+"Nhà tù The Raft|The Raft|prison","Cơ sở P.E.G.A.S.U.S.|Project P.E.G.A.S.U.S.|laboratory","Puente Antiguo, New Mexico|Puente Antiguo|landmark","Phòng thí nghiệm Pym|Pym Laboratory|laboratory","Trụ sở Liên Hợp Quốc|United Nations Headquarters|landmark",
+"Đường hầm Morlock|Morlock Tunnels|cave","Birnin Zana, Thành phố Vàng|Birnin Zana, Golden City|city","Thác Chiến binh|Warrior Falls|waterfall","Núi Bashenga|Mount Bashenga|mountain","Gò Vĩ đại|Great Mound|landmark",
+"Vùng đất Jabari|Jabari Land|landmark","Bộ tộc Sông|River Tribe|village","Cung điện Hoàng gia Wakanda|Wakandan Royal Palace|palace","Necropolis, Thành phố của Người chết|Necropolis, City of the Dead|city","Chợ Birnin Zana|Birnin Zana Market|market",
+"Asgard|Asgard|landmark","Cầu Bifrost|Bifrost Bridge|bridge","Valhalla|Valhalla|landmark","Yggdrasil, Cây Thế giới|Yggdrasil, World Tree|landmark","Jotunheim|Jotunheim|landmark",
+"Svartalfheim|Svartalfheim|landmark","Muspelheim|Muspelheim|landmark","Niflheim|Niflheim|landmark","Alfheim|Alfheim|landmark","Vanaheim|Vanaheim|landmark",
+"Helheim|Helheim|landmark","Knowhere|Knowhere|landmark","Xandar|Xandar|landmark","Sakaar|Sakaar|landmark","Đấu trường Sakaar|Sakaar Grandmaster Arena|school",
+"Titan|Titan|landmark","Hành tinh Ego|Ego's Planet|landmark","Vormir|Vormir|landmark","Morag|Morag|landmark","Nhà tù Kyln|The Kyln|prison",
+"Sovereign|Sovereign|landmark","Hala|Hala|landmark","Chiều Không gian Tối|Dark Dimension|landmark","Vi giới Lượng tử|Quantum Realm|landmark","Vùng Âm|Negative Zone|landmark",
+"Tiểu hành tinh M|Asteroid M|landmark","Chandilar|Chandilar|landmark","Mojoverse|Mojoverse|landmark","Battleworld|Battleworld|landmark","Arakko|Arakko|landmark",
+"Trạm S.W.O.R.D.|S.W.O.R.D. Station|station","Kamar-Taj|Kamar-Taj|landmark","Thánh đường Luân Đôn|London Sanctum|temple","Thánh đường Hồng Kông|Hong Kong Sanctum|temple","Chiều Gương|Mirror Dimension|landmark",
+"Cõi Linh hồn|Soul World|landmark","Cõi Tinh thần|Astral Plane|landmark","Vùng Mộng|Dream Dimension|landmark","Côn Luân|K'un-Lun|landmark","Ta Lo|Ta Lo|landmark",
+"Thành cổ Cuối Thời gian|Citadel at the End of Time|landmark","The Void|The Void|landmark","Cơ quan TVA|TVA Headquarters|landmark","Genosha|Genosha|landmark","Krakoa|Krakoa|landmark",
+"Vùng đất Hoang|Savage Land|landmark","Núi Wundagore|Mount Wundagore|mountain","Cơ sở Weapon X|Weapon X Facility|laboratory","Atlantis|Atlantis|landmark","Talokan|Talokan|landmark",
+"Thành phố Olympia|Olympia|city","Attilan|Attilan|landmark","Vùng Xanh Mặt Trăng|Blue Area of the Moon|landmark","Latveria|Latveria|landmark","Lâu đài Doom|Castle Doom|landmark",
+"Sokovia|Sokovia|landmark","Madripoor|Madripoor|landmark","Lowtown, Madripoor|Lowtown, Madripoor|landmark","Căn cứ Hydra, dãy Alps|Hydra Base|landmark","Thế giới Kỳ lạ|Weirdworld|landmark",
+"Vương quốc Mephisto|Mephisto's Realm|landmark","Tàu Helicarrier|Helicarrier|landmark","Trụ sở A.I.M.|A.I.M. Headquarters|landmark","Đền The Hand|Temple of the Hand|temple","Nơi ở của Watcher|Watcher's Citadel|landmark"
+];
+const MARVEL_SCENES = MARVEL_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const ONEPIECE_SCENE_RAW = [
+"Làng Foosha|Foosha Village|village","Vương quốc Goa|Goa Kingdom|landmark","Thị trấn Shells|Shells Town|village","Thị trấn Orange|Orange Town|village","Làng Syrup|Syrup Village|village",
+"Nhà hàng Baratie|Baratie|landmark","Thị trấn Loguetown|Loguetown|village","Đài hành hình|Execution Platform|landmark","Làng Cocoyasi|Cocoyasi Village|village","Công viên Arlong|Arlong Park|park",
+"Làng Shimotsuki|Shimotsuki Village|village","Đảo Động vật Hiếm|Island of Rare Animals|island","Núi Reverse|Reverse Mountain|mountain","Mũi Song Tử|Twin Cape|cape","Đảo Whiskey Peak|Whiskey Peak|island",
+"Đảo Little Garden|Little Garden|island","Núi lửa Little Garden|Little Garden Volcano|volcano","Đảo Drum|Drum Island|island","Lâu đài Drum|Drum Castle|landmark","Vương quốc Sakura|Sakura Kingdom|landmark",
+"Alubarna|Alubarna|landmark","Rainbase|Rainbase|landmark","Nanohana|Nanohana|landmark","Yuba|Yuba|landmark","Thị trấn Mock|Mock Town|village",
+"Đảo Thiên thần|Angel Island|island","Vườn Thượng|Upper Yard|garden","Shandora|Shandora|landmark","Cổng Thiên đường|Heaven's Gate|landmark","Water 7|Water 7|landmark",
+"Xưởng Galley-La|Galley-La Company|laboratory","Enies Lobby|Enies Lobby|landmark","Cầu Do dự|Bridge of Hesitation|bridge","Thriller Bark|Thriller Bark|landmark","Quần đảo Sabaody|Sabaody Archipelago|island",
+"Công viên Sabaody|Sabaody Park|park","Đảo Nữ nhi Amazon Lily|Amazon Lily|island","Làng Kuja|Kuja Village|village","Impel Down|Impel Down|landmark","Cổng Công lý|Gate of Justice|landmark",
+"Marineford|Marineford|landmark","Quảng trường Oris|Oris Plaza|plaza","Đảo Người Cá|Fish-Man Island|island","Cung điện Ryugu|Ryugu Palace|palace","Rừng Biển|Sea Forest|beach",
+"Đồi San Hô|Coral Hill|reef","Cây Eve|Sunlight Tree Eve|landmark","Đảo Punk Hazard|Punk Hazard|volcano","Phòng thí nghiệm Caesar|Caesar's Laboratory|laboratory","Dressrosa|Dressrosa|landmark",
+"Cao nguyên Nhà Vua|King's Plateau|landmark","Đấu trường Corrida|Corrida Colosseum|school","Cánh đồng Hoa|Flower Field|landmark","Rừng Xanh|Green Bit|forest","Vương quốc Tontatta|Tontatta Kingdom|landmark",
+"Zou|Zou|landmark","Rừng Cá Voi|Whale Forest|forest","Pháo đài Bụng Phải|Right Belly Fortress|landmark","Đảo Bánh|Whole Cake Island|island","Thành phố Ngọt|Sweet City|city",
+"Lâu đài Bánh|Whole Cake Chateau|landmark","Rừng Quyến Rũ|Seducing Woods|forest","Đảo Cacao|Cacao Island|island","Đảo Phô Mai|Cheese Island|island","Hoa Đô|Flower Capital|landmark",
+"Kuri|Kuri|landmark","Onigashima|Onigashima|landmark","Núi Phú Sĩ|Mt. Fuji|peak","Udon|Udon|landmark","Ringo|Ringo|landmark",
+"Đảo Egghead|Egghead Island|island","Elbaf|Elbaf|landmark","Weatheria|Weatheria|landmark","Đảo Kamabakka|Kamabakka Kingdom|island","Đảo Karakuri|Karakuri Island|island",
+"Đảo Torino|Torino Kingdom|island","Đảo Kuraigana|Kuraigana Island|island","Đảo Namakura|Namakura Island|island","Đảo Tequila Wolf|Tequila Wolf|island","Đảo Rusukaina|Rusukaina|island",
+"Đảo Banaro|Banaro Island|island","Đảo Sphinx|Sphinx Island|island","Đảo Baltigo|Baltigo|island","Đảo Birka|Birka|island","Marijoa|Marijoa|landmark",
+"Cảng Đỏ|Red Port|port","Đảo Raijin|Raijin Island|island","Đảo Winner|Winner Island|island","Đảo Karai Bari|Karai Bari Island|island","Đảo Lodestar|Lodestar Island|landmark",
+"Laugh Tale|Laugh Tale|island","Đảo Hachinosu|Hachinosu|island","Vương quốc Germa|Germa Kingdom|landmark","Đảo Minion|Minion Island|island","Đảo Ohara|Ohara|island",
+"Đảo Flevance|Flevance|island","Thung lũng Thần|God Valley|valley","Vương quốc Sorbet|Sorbet Kingdom|landmark","Vương quốc Lulusia|Lulusia Kingdom|landmark","Vương quốc Lvneel|Lvneel Kingdom|landmark"
+];
+const ONEPIECE_SCENES = ONEPIECE_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const DORAEMON_SCENE_RAW = [
+"Nhà Nobita|Nobita's House|landmark","Phòng Nobita|Nobita's Room|landmark","Ngăn kéo bàn học|Desk Drawer — Time Machine Entrance|landmark","Sân sau nhà Nobita|Nobita's Backyard|field","Nhà Shizuka|Shizuka's House|landmark",
+"Nhà Gian|Gian's House|landmark","Nhà Suneo|Suneo's House|landmark","Nhà Dekisugi|Dekisugi's House|landmark","Bãi đất trống|Empty Lot|beach","Trường học|School|school",
+"Sân trường|Schoolyard|school","Núi sau trường|Mountain Behind the School|mountain","Công viên khu phố|Neighborhood Park|park","Con sông|River|river","Đường phố khu phố|Neighborhood Street|city",
+"Đền thờ khu phố|Neighborhood Shrine|city","Siêu thị|Supermarket|market","Thư viện|Library|landmark","Nhà thầy giáo|Teacher's House|landmark","Ga tàu khu phố|Neighborhood Train Station|station",
+"Thành phố tương lai|Future City|city","Nhà Doraemon ở thế kỷ 22|Doraemon's Home in the 22nd Century|landmark","Nhà máy Matsushiba|Matsushiba Robot Factory|laboratory","Nhà Sewashi|Sewashi's House|landmark","Trường học tương lai|Future School|school",
+"Cửa hàng bách hóa tương lai|Future Department Store|landmark","Trụ sở Đội tuần tra thời gian|Time Patrol Headquarters|landmark","Đường hầm thời gian|Time Tunnel|cave","Lỗ thời gian|Time Hole|landmark","Công viên tương lai|Future Park|park",
+"Bảo tàng bảo bối|Secret Gadget Museum|museum","Sân bay vũ trụ tương lai|Future Spaceport|field","Vương quốc chó|Dog Kingdom|landmark","Vương quốc mặt trời Mayana|Sun Kingdom of Mayana|landmark","Vương quốc mây|Kingdom of Clouds|landmark",
+"Làng gió|Wind Village|village","Vương quốc chim Birdopia|Birdopia|landmark","Vương quốc người cá|Mermaid Kingdom|landmark","Thế giới ma thuật|Magic World|landmark","Vương quốc Ả Rập|Arabian Nights Kingdom|landmark",
+"Thành phố băng Nam Cực|Antarctic Frozen City|city","Đảo kỳ diệu Berukando|Island of Miracles|island","Vương quốc robot|Robot Kingdom|landmark","Hành tinh Mechatopia|Mechatopia|landmark","Vương quốc dưới biển|Undersea Castle|landmark",
+"Thế giới ngầm khủng long|Underground Dinosaur Kingdom|landmark","Nhật Bản thời tiền sử|Ancient Japan|landmark","Hành tinh động vật|Animal Planet|landmark","Thành phố xoắn ốc|Spiral City|city","Đảo hải tặc|Pirate Island|island",
+"Thành phố đồ chơi Tin Labyrinth|Tin Labyrinth|city","Thế giới mộng du|Dream World of Swordsmen|landmark","Thế giới sáng thế|Creation Diary World|landmark","Ngôi sao Yummy|Planet Yummy|landmark","Hành tinh Koya Koya|Planet Koya Koya|landmark",
+"Vương quốc mặt trăng|Moon Rabbit Kingdom|landmark","Đảo kho báu|Treasure Island|island","Thiên đường trên mây Paradapia|Sky Utopia Paradapia|landmark","Hành tinh Pirika|Planet Pirika|landmark","Hành tinh Pokkoru|Planet Pokkoru|landmark",
+"Vương quốc mèo chó|Cat-Dog Planet|landmark","Thế giới âm nhạc|Music World|landmark","Kỷ Phấn trắng — thế giới khủng long|Cretaceous Dinosaur World|landmark","Rừng nguyên sinh thời tiền sử|Primeval Forest|forest","Bãi biển thời tiền sử|Prehistoric Beach|beach",
+"Núi lửa thời tiền sử|Prehistoric Volcano|volcano","Hang động tiền sử|Prehistoric Cave|cave","Thác nước trong rừng|Jungle Waterfall|waterfall","Hồ nước trong rừng|Jungle Lake|lake","Đồng cỏ dã ngoại|Picnic Meadow|field",
+"Biển xanh|Blue Sea|beach","Núi Phú Sĩ|Mount Fuji|peak","Cánh cửa thần kỳ|Anywhere Door|landmark","Thế giới trong gương|Mirror World|landmark","Thế giới tí hon|Gulliver Tunnel World|landmark",
+"Nhà trên cây|Treehouse|landmark","Đảo hoang|Desert Island|island","Kho bảo bối trong túi thần kỳ|Gadget Warehouse in the 4D Pocket|landmark","Hành tinh xanh|Green Planet|landmark","Vương quốc nghệ thuật|Art World|landmark",
+"Lâu đài quỷ|Devil's Castle|landmark","Cung điện băng|Ice Palace|palace","Thành phố ngầm|Underground City|city","Thế giới Tây Du Ký|Journey to the West World|landmark","Ốc đảo|Oasis|island",
+"Rừng tre|Bamboo Forest|forest","Vườn hoa anh đào|Cherry Blossom Garden|garden","Chợ đêm lễ hội|Festival Night Market|market","Dải ngân hà|Milky Way|landmark","Tàu vũ trụ|Spaceship|landmark",
+"Mặt trăng|The Moon|landmark","Vành đai tiểu hành tinh|Asteroid Belt|landmark","Thiên hà Andromeda|Andromeda Galaxy|landmark","Hố đen|Black Hole|landmark","Tinh vân|Nebula|landmark",
+"Trạm vũ trụ|Space Station|station","Vũ trụ song song|Parallel Universe|landmark","Tàu tốc hành ngân hà|Galaxy Express Train|landmark","Cổng thời gian|Time Gate|landmark","Trái Đất nhìn từ vũ trụ|Earth from Space|landmark"
+];
+const DORAEMON_SCENES = DORAEMON_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const GALAXY_SCENE_RAW = [
+"Sao Thủy|Mercury|landmark","Sao Kim|Venus|landmark","Trái Đất|Earth|landmark","Sao Hỏa|Mars|landmark","Sao Mộc|Jupiter|landmark",
+"Sao Thổ|Saturn|landmark","Sao Thiên Vương|Uranus|landmark","Sao Hải Vương|Neptune|landmark","Sao Diêm Vương|Pluto|landmark","Ceres|Ceres|landmark",
+"Eris|Eris|landmark","Haumea|Haumea|landmark","Makemake|Makemake|landmark","Mặt Trăng|The Moon|landmark","Europa|Europa|landmark",
+"Titan|Titan|landmark","Enceladus|Enceladus|landmark","Io|Io|landmark","Ganymede|Ganymede|landmark","Callisto|Callisto|landmark",
+"Triton|Triton|landmark","Phobos|Phobos|landmark","Deimos|Deimos|landmark","Charon|Charon|landmark","Rhea|Rhea|landmark",
+"Iapetus|Iapetus|landmark","Mimas|Mimas|landmark","Miranda|Miranda|landmark","Titania|Titania|landmark","Vành đai tiểu hành tinh|Asteroid Belt|landmark",
+"Vesta|Vesta|landmark","Pallas|Pallas|landmark","Hygiea|Hygiea|landmark","Bennu|Bennu|landmark","Ryugu|Ryugu|landmark",
+"Eros|Eros|landmark","Psyche|Psyche|landmark","Arrokoth|Arrokoth|landmark","Sao chổi Halley|Halley's Comet|landmark","Sao chổi Hale-Bopp|Comet Hale-Bopp|landmark",
+"Sao chổi NEOWISE|Comet NEOWISE|landmark","Mặt Trời|The Sun|landmark","Sirius|Sirius|landmark","Betelgeuse|Betelgeuse|landmark","Rigel|Rigel|landmark",
+"Sao Bắc Cực|Polaris|landmark","Vega|Vega|landmark","Arcturus|Arcturus|landmark","Antares|Antares|landmark","Proxima Centauri|Proxima Centauri|landmark",
+"Alpha Centauri|Alpha Centauri|landmark","Canopus|Canopus|landmark","Capella|Capella|landmark","Deneb|Deneb|landmark","Eta Carinae|Eta Carinae|landmark",
+"Tinh vân Orion|Orion Nebula|landmark","Tinh vân Đại Bàng|Eagle Nebula|landmark","Tinh vân Carina|Carina Nebula|landmark","Tinh vân Chiếc Nhẫn|Ring Nebula|landmark","Tinh vân Xoắn Ốc|Helix Nebula|landmark",
+"Tinh vân Con Cua|Crab Nebula|landmark","Tinh vân Đầu Ngựa|Horsehead Nebula|landmark","Tinh vân Đầm Phá|Lagoon Nebula|landmark","Tinh vân Ba Chạc|Trifid Nebula|landmark","Tinh vân Hoa Hồng|Rosette Nebula|landmark",
+"Tinh vân Trái Tim|Heart Nebula|landmark","Tinh vân Linh Hồn|Soul Nebula|landmark","Tinh vân Màn Che|Veil Nebula|landmark","Tinh vân Mắt Mèo|Cat's Eye Nebula|landmark","Tinh vân Nhện Khổng Lồ|Tarantula Nebula|landmark",
+"Tinh vân Omega|Omega Nebula|landmark","Thiên hà Andromeda|Andromeda Galaxy|landmark","Trung tâm Dải Ngân Hà|Milky Way Center|landmark","Thiên hà Tam Giác|Triangulum Galaxy|landmark","Thiên hà Xoáy Nước|Whirlpool Galaxy|landmark",
+"Thiên hà Mũ Rơm|Sombrero Galaxy|landmark","Thiên hà Chong Chóng|Pinwheel Galaxy|landmark","Thiên hà Xì Gà|Cigar Galaxy|landmark","Thiên hà Bánh Xe|Cartwheel Galaxy|landmark","Đám Mây Magellan Lớn|Large Magellanic Cloud|landmark",
+"Đám Mây Magellan Nhỏ|Small Magellanic Cloud|landmark","Thiên hà Messier 87|Messier 87|landmark","Thiên hà Mắt Đen|Black Eye Galaxy|landmark","Trạm Vũ trụ Quốc tế ISS|International Space Station|station","Trạm Thiên Cung|Tiangong Space Station|station",
+"Trạm Mir|Mir Space Station|station","Kính viễn vọng Hubble|Hubble Telescope|observatory","Kính viễn vọng James Webb|James Webb Telescope|observatory","Tàu Voyager 1|Voyager 1|landmark","Nơi Apollo 11 hạ cánh|Apollo 11 Landing Site|landmark",
+"Xe Perseverance trên Sao Hỏa|Perseverance on Mars|landmark","Xe Curiosity trên Sao Hỏa|Curiosity on Mars|landmark","Tên lửa Saturn V|Saturn V Rocket|landmark","Tàu con thoi|Space Shuttle|landmark","Nhật thực toàn phần|Total Solar Eclipse|landmark",
+"Nguyệt thực toàn phần|Total Lunar Eclipse|landmark","Mưa sao băng Perseids|Perseid Meteor Shower|landmark","Cực quang|Aurora|landmark","Đĩa bay UFO|UFO Flying Saucer|landmark","Vành đai Kuiper|Kuiper Belt|landmark"
+];
+const GALAXY_SCENES = GALAXY_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const DRAGONBALL_SCENE_RAW = [
+"Trụ sở Capsule Corp|Capsule Corporation Headquarters|landmark","Thành phố Tây Đô|West City|city","Thành phố Satan|Satan City|city","Thành phố Trung tâm|Central City|city","Thành phố Đông Đô|East City|city",
+"Thành phố Nam Đô|South City|city","Thành phố Bắc Đô|North City|city","Trường Trung học Orange Star|Orange Star High School|school","Bệnh viện Tây Đô|West City Hospital|landmark","Cung điện Nhà vua|King's Palace|palace",
+"Nhà của Mr. Satan|Mr. Satan's Mansion|landmark","Đài truyền hình ZTV|ZTV Television Station|landmark","Nhà Kame|Kame House|landmark","Đảo Quy Lão|Kame Island|island","Núi Paozu|Mount Paozu|mountain",
+"Nhà của Goku|Goku's House|landmark","Làng Penguin|Penguin Village|village","Làng Aru|Aru Village|village","Sa mạc Diablo|Diablo Desert|desert","Núi Lửa|Fire Mountain|volcano",
+"Lâu đài Ngưu Ma Vương|Ox-King's Castle|landmark","Tháp Karin|Korin Tower|tower","Rừng Paozu|Mount Paozu Forest|forest","Hang đá của Yamcha|Yamcha's Desert Hideout|cave","Làng của Nam|Nam's Village|village",
+"Làng Jingle|Jingle Village|village","Chùa Orin|Orin Temple|pagoda","Đảo của Android 17|Android 17's Island|island","Hang Cướp Biển|Pirate Cave|cave","Cung điện của Baba|Fortuneteller Baba's Palace|palace",
+"Vùng hoang dã của Gohan|Gohan's Wilderness|landmark","Hang đá của Gohan|Gohan's Cave|cave","Vùng tuyết phương Bắc|Northern Snow Fields|landmark","Làng của Uub|Uub's Village|village","Ruộng củ cải của Goku|Goku's Radish Field|landmark",
+"Nhà của Tenshinhan|Tien Shinhan's House|landmark","Bãi biển đảo Quy Lão|Kame Island Beach|beach","Cung điện Pilaf|Pilaf's Castle|palace","Tháp Cơ bắp|Muscle Tower|tower","Căn cứ Red Ribbon|Red Ribbon Army Headquarters|landmark",
+"Phòng thí nghiệm của Tiến sĩ Gero|Dr. Gero's Laboratory|laboratory","Trường Hạc|Crane School|school","Phòng trọng lực|Gravity Training Room|laboratory","Xưởng của Tiến sĩ Brief|Dr. Brief's Workshop|laboratory","Hành tinh Namek|Planet Namek|landmark",
+"Làng của Trưởng lão|Grand Elder's Village|village","Nhà của Trưởng lão|Grand Elder's House|landmark","Làng của Dende|Dende's Village|village","Làng của Moori|Moori's Village|village","Biển Namek|Namek's Seas|landmark",
+"Đồng cỏ Namek|Namek Grasslands|field","Hành tinh Namek mới|New Namek|landmark","Hành tinh Vegeta|Planet Vegeta|landmark","Hành tinh Plant|Planet Plant|landmark","Hành tinh Yardrat|Planet Yardrat|landmark",
+"Hành tinh Vampa|Planet Vampa|landmark","Hành tinh Arlia|Planet Arlia|landmark","Hành tinh Sadala|Planet Sadala|landmark","Hành tinh Konats|Planet Konats|landmark","Hành tinh Freeza 79|Planet Frieza 79|landmark",
+"Hành tinh của Zuno|Zuno's Planet|landmark","Phi thuyền của Babidi|Babidi's Spaceship|landmark","Hành tinh Wagashi|Planet Wagashi|landmark","Hành tinh Cereal|Planet Cereal|landmark","Ngôi sao Big Gete|Big Gete Star|landmark",
+"Căn cứ quân đoàn Freeza|Frieza Force Base|landmark","Phi thuyền của Cooler|Cooler's Spaceship|landmark","Phi thuyền của Slug|Lord Slug's Spaceship|landmark","Trụ sở Tuần tra Ngân hà|Galactic Patrol Headquarters|landmark","Hành tinh Kanassa|Planet Kanassa|landmark",
+"Hành tinh Meat|Planet Meat|landmark","Phi thuyền của Freeza|Frieza's Spaceship|landmark","Đền Kami|The Lookout|temple","Phòng Thời gian|Hyperbolic Time Chamber|landmark","Con đường Rắn|Snake Way|landmark",
+"Hành tinh của Kaiō Bắc|King Kai's Planet|landmark","Nhà của Kaiō|King Kai's House|landmark","Hành tinh của Đại Kaiō|Grand Kai's Planet|landmark","Cung điện của Enma|King Yemma's Palace|palace","Thiên đường|Heaven|landmark",
+"Địa ngục|Hell|landmark","Hành tinh của Beerus|Beerus's Planet|landmark","Cung điện của Zeno|Zeno's Palace|palace","Thế giới thiêng của Kaiōshin|Sacred World of the Kai|landmark","Vùng Chết|Dead Zone|landmark",
+"Hành tinh của Kaiō Nam|South Kai's Planet|landmark","Hành tinh của Kaiō Tây|West Kai's Planet|landmark","Hành tinh của Kaiō Đông|East Kai's Planet|landmark","Hồ máu Địa ngục|Hell's Blood Pond|landmark","Cây Kaiju|Kaiju Tree|landmark",
+"Cổng Địa ngục|Gates of Hell|landmark","Đấu trường Thiên Hạ Đệ Nhất|World Martial Arts Tournament Arena|school","Đấu trường Cell Games|Cell Games Arena|school","Đấu trường của Đại Kaiō|Grand Kai's Tournament Arena|school","Đấu trường Giải đấu Sức mạnh|Tournament of Power Arena|school",
+"Đấu trường Vũ trụ 6 – 7|Universe 6 Tournament Arena|school","Đấu trường Thế giới bên kia|Other World Tournament Arena|school","Sân tập của đền Kami|Lookout Training Ground|field","Võ đài của Baba|Baba's Fighting Arena|landmark","Sân bóng chày liên vũ trụ|Inter-Universe Baseball Stadium|arena"
+];
+const DRAGONBALL_SCENES = DRAGONBALL_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const NARUTO_SCENE_RAW = [
+"Cổng làng Lá|Konoha Main Gate|landmark","Vách núi tượng Hokage|Hokage Rock|statue","Tòa nhà Hokage|Hokage Residence|tower","Học viện Ninja|Ninja Academy|school","Quán mì Ichiraku|Ichiraku Ramen|landmark",
+"Sân tập Đội 7|Team 7 Training Ground|field","Rừng Chết|Forest of Death|forest","Thung lũng Tận Cùng|Valley of the End|valley","Sông Naka|Naka River|river","Đền thờ Naka|Naka Shrine|shrine",
+"Khu phố Uchiha|Uchiha District|city","Bệnh viện Konoha|Konoha Hospital|landmark","Đài tưởng niệm anh hùng|Memorial Stone|landmark","Đấu trường thi Chunin|Chunin Exam Arena|school","Rừng luyện tập Nara|Nara Clan Forest|forest",
+"Nhà của Naruto|Naruto's Apartment|landmark","Khu chợ Konoha|Konoha Market|city","Nhà Hyuga|Hyuga Compound|landmark","Suối nước nóng Konoha|Konoha Hot Springs|landmark","Tiệm hoa Yamanaka|Yamanaka Flower Shop|landmark",
+"Quán thịt nướng Yakiniku Q|Yakiniku Q|landmark","Trụ sở ANBU|ANBU Headquarters|landmark","Thư viện Konoha|Konoha Library|landmark","Sân tập Đội 10|Team 10 Training Ground|field","Cổng Torii làng Lá|Konoha Torii Gate|shrine",
+"Đài quan sát làng Lá|Konoha Watchtower|landmark","Nhà trọ Konoha|Konoha Inn|hotel","Sân tập ném kunai|Kunai Training Field|field","Khu nhà tộc Akimichi|Akimichi Compound|city","Công viên làng Lá|Konoha Park|park",
+"Làng Cát|Sunagakure|village","Tòa nhà Kazekage|Kazekage Residence|tower","Sa mạc Phong Quốc|Wind Country Desert|desert","Làng Sương Mù|Kirigakure|village","Tòa nhà Mizukage|Mizukage Residence|tower",
+"Làng Mây|Kumogakure|village","Tòa nhà Raikage|Raikage Office|tower","Thung lũng Mây và Sét|Valley of Clouds and Lightning|landmark","Làng Đá|Iwagakure|village","Tòa nhà Tsuchikage|Tsuchikage Residence|tower",
+"Làng Âm Thanh|Otogakure|village","Làng Thác Nước|Takigakure|waterfall","Cây nước Anh hùng|Hero Water Tree|landmark","Làng Cỏ|Kusagakure|village","Cầu Kannabi|Kannabi Bridge|bridge",
+"Làng Mưa|Amegakure|village","Tháp Amegakure|Amegakure Tower|tower","Làng Xoáy Nước, tàn tích|Uzushiogakure Ruins|village","Làng Tuyết|Yukigakure|village","Lâu đài Tuyết Quốc|Snow Country Castle|landmark",
+"Làng Sao|Hoshigakure|village","Hố thiên thạch làng Sao|Star Village Meteor Crater|landmark","Đất Sóng|Land of Waves|landmark","Cầu Naruto vĩ đại|Great Naruto Bridge|bridge","Nhà Tazuna|Tazuna's House|landmark",
+"Đất Trà|Land of Tea|landmark","Đất Nước Nóng|Land of Hot Water|landmark","Đất Chim|Land of Birds|landmark","Đất Quỷ|Land of Demons|landmark","Đất Trăng|Land of the Moon|landmark",
+"Lâu đài Trăng|Moon Country Castle|landmark","Đất Sắt|Land of Iron|landmark","Pháo đài samurai Đất Sắt|Iron Country Samurai Fortress|landmark","Đất Sông|Land of Rivers|river","Đảo Rùa|Turtle Island|island",
+"Đền thờ Lửa|Fire Temple|temple","Đền thờ Mặt nạ Uzumaki|Uzumaki Mask Temple|temple","Núi Myoboku|Mount Myoboku|mountain","Thác dầu Myoboku|Myoboku Oil Waterfall|waterfall","Hang Rồng Địa|Ryuchi Cave|cave",
+"Rừng Shikkotsu|Shikkotsu Forest|forest","Hang ẩn Akatsuki|Akatsuki Hideout Cave|cave","Căn cứ Orochimaru|Orochimaru's Hideout|landmark","Phòng thí nghiệm Orochimaru|Orochimaru's Laboratory|laboratory","Căn cứ phía Bắc|Northern Hideout|landmark",
+"Không gian Kamui|Kamui Dimension|landmark","Chiều không gian băng Kaguya|Kaguya's Ice Dimension|landmark","Chiều không gian dung nham Kaguya|Kaguya's Lava Dimension|landmark","Chiều không gian sa mạc Kaguya|Kaguya's Desert Dimension|desert","Lâu đài Kaguya|Kaguya's Castle|landmark",
+"Rừng tre Kaguya|Kaguya Bamboo Forest|forest","Rừng tộc Senju|Senju Clan Forest|forest","Hồ Konoha|Konoha Lake|lake","Thác nước Konoha|Konoha Waterfall|waterfall","Đồi hoa anh đào|Cherry Blossom Hill|garden",
+"Vườn hoa Hỏa Quốc|Fire Country Flower Garden|garden","Núi đá Hỏa Quốc|Fire Country Rocky Mountains|mountain","Rừng tre|Bamboo Forest|forest","Biển phía Đông|Eastern Sea|beach","Bến cảng Đất Sóng|Land of Waves Harbor|port",
+"Chợ làng Cát|Sunagakure Market|market","Chợ làng Mây|Kumogakure Market|market","Chợ làng Sương Mù|Kirigakure Market|market","Quảng trường làng Lá|Konoha Plaza|plaza","Quảng trường làng Cát|Sunagakure Plaza|plaza",
+"Cổng làng Cát|Sunagakure Gate|landmark","Cổng làng Mây|Kumogakure Gate|landmark","Cổng làng Sương Mù|Kirigakure Gate|landmark","Cổng làng Đá|Iwagakure Gate|landmark","Cổng làng Âm Thanh|Otogakure Gate|landmark"
+];
+const NARUTO_SCENES = NARUTO_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const HARRYPOTTER_SCENE_RAW = [
+"Lâu đài Hogwarts|Hogwarts Castle|castle","Sảnh Lớn|Great Hall|palace","Phòng Sinh hoạt chung Gryffindor|Gryffindor Common Room|landmark","Phòng Sinh hoạt chung Slytherin|Slytherin Common Room|landmark","Phòng Sinh hoạt chung Ravenclaw|Ravenclaw Common Room|landmark",
+"Phòng Sinh hoạt chung Hufflepuff|Hufflepuff Common Room|landmark","Tháp Thiên văn|Astronomy Tower|tower","Thư viện Hogwarts|Hogwarts Library|landmark","Khu vực Cấm|Restricted Section|landmark","Nhà kính|Greenhouses|landmark",
+"Bệnh xá|Hospital Wing|landmark","Cầu thang di động|Moving Staircases|landmark","Phòng Yêu cầu|Room of Requirement|landmark","Văn phòng Dumbledore|Dumbledore's Office|landmark","Sân Quidditch|Quidditch Pitch|landmark",
+"Hồ Đen|Black Lake|lake","Rừng Cấm|Forbidden Forest|forest","Lều của Hagrid|Hagrid's Hut|landmark","Tháp Cú|Owlery|landmark","Phòng chứa Bí mật|Chamber of Secrets|cave",
+"Hầm Độc dược|Potions Dungeon|cave","Tháp Tiên tri|Divination Tower|tower","Cây Liễu Roi|Whomping Willow|landmark","Cầu cạn Hogwarts|Hogwarts Viaduct|bridge","Nhà thuyền|Boathouse|landmark",
+"Sân tập bay|Flying Grounds|field","Phòng học Bùa chú|Charms Classroom|school","Phòng học Phòng chống Nghệ thuật Hắc ám|Defence Against the Dark Arts Classroom|school","Phòng học Biến hình|Transfiguration Classroom|school","Sân trong lâu đài|Castle Courtyard|plaza",
+"Làng Hogsmeade|Hogsmeade Village|village","Quán Ba Cây Chổi|The Three Broomsticks|hotel","Tiệm Kẹo Honeydukes|Honeydukes|market","Tiệm Đùa Zonko|Zonko's Joke Shop|market","Lều Hét|Shrieking Shack|landmark",
+"Nhà ga Hogsmeade|Hogsmeade Station|station","Quán Bà Puddifoot|Madam Puddifoot's|hotel","Bưu cục Cú|Owl Post Office|landmark","Tiệm Scrivenshaft|Scrivenshaft's Quill Shop|market","Tiệm Dervish and Banges|Dervish and Banges|market",
+"Hẻm Xéo|Diagon Alley|street","Quán Cái Vạc Lủng|The Leaky Cauldron|hotel","Ngân hàng Gringotts|Gringotts Bank|landmark","Tiệm đũa phép Ollivanders|Ollivanders|market","Hiệu sách Flourish and Blotts|Flourish and Blotts|market",
+"Tiệm Phù thủy Weasley|Weasleys' Wizard Wheezes|market","Hẻm Knockturn|Knockturn Alley|street","Tiệm Borgin and Burkes|Borgin and Burkes|market","Tiệm Thú cưng Huyền bí|Magical Menagerie|market","Tiệm Cú Eeylops|Eeylops Owl Emporium|market",
+"Tiệm áo choàng Madam Malkin|Madam Malkin's Robes|market","Tiệm kem Florean Fortescue|Florean Fortescue's Ice Cream Parlour|market","Sảnh Bộ Pháp thuật|Ministry of Magic Atrium|landmark","Đài phun nước Anh em Phép thuật|Fountain of Magical Brethren|landmark","Sở Bí ẩn|Department of Mysteries|landmark",
+"Phòng xử án số Mười|Courtroom Ten|landmark","Văn phòng Bộ trưởng|Minister's Office|landmark","Mạng lưới Bột Floo|Floo Network|landmark","Thang máy Bộ Pháp thuật|Ministry Lifts|landmark","Sở Thi hành Luật Pháp thuật|Department of Magical Law Enforcement|landmark",
+"Nhà tù Azkaban|Azkaban Prison|prison","Tháp canh Azkaban|Azkaban Watchtowers|tower","Xà lim Azkaban|Azkaban Cells|prison","Biển Bắc quanh Azkaban|North Sea|beach","Bến tàu Azkaban|Azkaban Dock|port",
+"Trường Beauxbatons|Beauxbatons Academy|school","Trường Durmstrang|Durmstrang Institute|school","Thung lũng Godric|Godric's Hollow|landmark","Nghĩa trang thung lũng Godric|Godric's Hollow Graveyard|tomb","Little Hangleton|Little Hangleton|village",
+"Nhà Riddle|Riddle House|landmark","Nhà Weasley|The Burrow|landmark","Trang viên Malfoy|Malfoy Manor|palace","Grimmauld Place số 12|12 Grimmauld Place|landmark","Nhà Shell Cottage|Shell Cottage|landmark",
+"Nhà Lovegood|Lovegood House|landmark","Bệnh viện St Mungo|St Mungo's Hospital|landmark","Sân vận động Quidditch World Cup|Quidditch World Cup Stadium|arena","Lâu đài Nurmengard|Nurmengard Castle|castle","Hang động ven biển|Seaside Cave|cave",
+"Lều Gaunt|Gaunt Shack|landmark","Nhà Spinner's End|Spinner's End|landmark","Thung lũng Ottery St Catchpole|Ottery St Catchpole|village","Làng Tinworth|Tinworth|village","Rừng Dean|Forest of Dean|forest",
+"Privet Drive số 4|4 Privet Drive|street","Ga Ngã Tư Vua|King's Cross Station|station","Sân ga 9¾|Platform Nine and Three-Quarters|station","Thị trấn Little Whinging|Little Whinging|village","Đường phố Muggle Luân Đôn|Muggle London Streets|street",
+"Trại trẻ Wool|Wool's Orphanage|landmark","Nhà thờ Little Hangleton|Little Hangleton Church|temple","Nghĩa trang Little Hangleton|Little Hangleton Graveyard|tomb","Vườn thú Luân Đôn|London Zoo|park","Bờ biển Cornwall|Cornwall Coast|beach",
+"Sông Thames|River Thames|river","Tháp Luân Đôn|Tower of London|castle","Quảng trường Trafalgar|Trafalgar Square|plaza","Công viên Hyde|Hyde Park|park","Cầu Tháp Luân Đôn|Tower Bridge|bridge"
+];
+const HARRYPOTTER_SCENES = HARRYPOTTER_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const STARWARS_SCENE_RAW = [
+"Mos Eisley|Mos Eisley Spaceport|port","Cantina Mos Eisley|Mos Eisley Cantina|hotel","Nhà Lars|Lars Homestead|landmark","Cung điện Jabba|Jabba's Palace|palace","Hố Sarlacc|Sarlacc Pit|cave",
+"Đấu trường Podracing Mos Espa|Mos Espa Podrace Arena|arena","Mos Espa|Mos Espa|landmark","Hoang mạc Jundland|Jundland Wastes|landmark","Trại Tusken Raider|Tusken Raider Camp|village","Tàu cát Jawa|Jawa Sandcrawler|landmark",
+"Anchorhead|Anchorhead|landmark","Hẻm núi Beggar|Beggar's Canyon|canyon","Căn cứ Echo|Echo Base|landmark","Hang Wampa|Wampa Cave|cave","Chiến trường Hoth|Battle of Hoth|landmark",
+"Máy phát khiên Hoth|Echo Base Shield Generator|landmark","Bãi đáp Hoth|Hoth Landing Platform|station","Hang băng Hoth|Hoth Ice Caves|cave","Sông băng Hoth|Hoth Glacier|glacier","Đài quan sát Hoth|Hoth Observation Post|landmark",
+"Làng Ewok Bright Tree|Bright Tree Village|village","Rừng Endor|Endor Forest|forest","Căn cứ khiên Endor|Shield Generator Bunker|landmark","Bãi đáp Endor|Endor Landing Platform|station","Sông Endor|Endor River|river",
+"Cây khổng lồ Endor|Endor Giant Trees|landmark","Đền Ewok|Ewok Shrine|shrine","Đài tưởng niệm Endor|Endor Memorial|landmark","Đền Jedi|Jedi Temple|temple","Thượng viện Galactic|Galactic Senate|landmark",
+"Quảng trường Senate|Senate Plaza|plaza","Văn phòng Thủ tướng|Chancellor's Office|landmark","Thư viện Jedi|Jedi Archives|landmark","Phòng Hội đồng Jedi|Jedi Council Chamber|landmark","Khu dân cư 500 Republica|500 Republica|landmark",
+"Chợ đêm Coruscant|Coruscant Night Market|market","Khu phố Outlander Club|Outlander Club District|street","Nhà máy droid Coruscant|Droid Factory|laboratory","Bãi đáp Coruscant|Coruscant Landing Platform|station","Tầng dưới Coruscant|Coruscant Underworld|street",
+"Cung điện Theed|Theed Palace|palace","Thành phố Theed|Theed City|city","Thành phố Gungan Otoh Gunga|Otoh Gunga|landmark","Đầm lầy Naboo|Naboo Swamp|landmark","Hồ Naboo|Naboo Lake|lake",
+"Thác nước Theed|Theed Waterfall|waterfall","Rừng Naboo|Naboo Forest|forest","Bãi đáp Theed|Theed Hangar|port","Đền Gungan|Gungan Sacred Place|landmark","Đồng cỏ Naboo|Naboo Plains|field",
+"Đầm lầy Dagobah|Dagobah Swamp|landmark","Hang tối Dagobah|Dark Side Cave|cave","Nhà Yoda|Yoda's Hut|landmark","Rừng Dagobah|Dagobah Forest|forest","Hồ Dagobah|Dagobah Lake|lake",
+"Cây khổng lồ Dagobah|Dagobah Giant Tree|landmark","Lâu đài Vader|Fortress Vader|castle","Sông dung nham Mustafar|Mustafar Lava River|river","Nhà máy khai thác Mustafar|Mustafar Mining Facility|laboratory","Bãi đáp Mustafar|Mustafar Landing Platform|station",
+"Thác dung nham|Lava Falls|waterfall","Cầu Mustafar|Mustafar Bridge|bridge","Death Star|Death Star|landmark","Cầu chỉ huy Death Star|Death Star Command Bridge|landmark","Họng pháo siêu laser|Superlaser Dish|landmark",
+"Hangar Death Star|Death Star Hangar|port","Phòng rác Death Star|Death Star Trash Compactor|landmark","Bến tàu Death Star|Death Star Docking Bay|port","Căn cứ Starkiller|Starkiller Base|landmark","Trạm vũ trụ Yavin|Yavin Space Station|landmark",
+"Căn cứ D'Qar|Resistance Base D'Qar|landmark","Trạm vũ trụ Bespin|Bespin Orbital Station|landmark","Tàu Millennium Falcon|Millennium Falcon|landmark","Tàu Star Destroyer|Star Destroyer|landmark","Tàu X-wing|X-wing Starfighter|landmark",
+"Tàu TIE Fighter|TIE Fighter|landmark","Tàu Slave I|Slave I|landmark","Tàu Tantive IV|Tantive IV|landmark","Tàu Ghost|Ghost|landmark","Tàu Razor Crest|Razor Crest|landmark",
+"Vành đai tiểu hành tinh|Asteroid Field|landmark","Siêu không gian|Hyperspace|landmark","Thành phố Mây|Cloud City|city","Mỏ khí Tibanna|Tibanna Gas Mine|laboratory","Bãi phế liệu Jakku|Jakku Scrapyard|landmark",
+"Chợ Niima|Niima Outpost|market","Đền Jedi đầu tiên|First Jedi Temple|temple","Làng ngư dân Ahch-To|Ahch-To Fishing Village|village","Bãi biển Scarif|Scarif Beach|beach","Tháp Citadel Scarif|Scarif Citadel Tower|tower",
+"Đấu trường Geonosis|Geonosis Arena|arena","Nhà máy droid Geonosis|Geonosis Droid Factory|laboratory","Thành phố Tipoca|Tipoca City|city","Bãi đáp Kamino|Kamino Landing Platform|station","Cung điện Aldera|Aldera Palace|palace",
+"Núi Alderaan|Alderaan Mountains|mountain","Đền Massassi|Massassi Temple|temple","Căn cứ Rebel Yavin 4|Rebel Base Yavin 4|landmark","Cây Wroshyr|Wroshyr Trees|forest","Làng Wookiee|Wookiee Village|village"
+];
+const STARWARS_SCENES = STARWARS_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const DC_SCENE_RAW = [
+"Thành phố Gotham|Gotham City|city","Hang Dơi|Batcave|cave","Biệt thự Wayne|Wayne Manor|palace","Nhà thương điên Arkham|Arkham Asylum|prison","Tháp Wayne|Wayne Tower|tower",
+"Nhà tù Blackgate|Blackgate Penitentiary|prison","Quán Iceberg|Iceberg Lounge|hotel","Tòa thị chính Gotham|Gotham City Hall|landmark","Hẻm Tội phạm|Crime Alley|street","Bến vui chơi Amusement Mile|Amusement Mile|park",
+"Nhà máy Ace Chemicals|Ace Chemicals|laboratory","Nhà thờ Gotham|Gotham Cathedral|temple","Tháp Đồng hồ Gotham|Gotham Clock Tower|tower","Cảng Gotham|Gotham Harbor|port","Sở Cảnh sát Gotham|GCPD Headquarters|landmark",
+"Ngân hàng Gotham|Gotham City Bank|landmark","Công viên Robinson|Robinson Park|park","Vườn Bách thảo Gotham|Gotham Botanical Gardens|garden","Bảo tàng Gotham|Gotham Museum|museum","Nghĩa trang Gotham|Gotham Cemetery|tomb",
+"Ga tàu điện ngầm Gotham|Gotham Subway Station|station","Cầu Robert Kane|Robert Kane Memorial Bridge|bridge","Bến tàu Gotham|Gotham Docks|port","Đại học Gotham|Gotham University|school","Vườn thú Gotham|Gotham Zoo|park",
+"Tòa án Gotham|Gotham City Courthouse|landmark","Hồ chứa Gotham|Gotham City Reservoir|lake","Khu Narrows|The Narrows|landmark","Khu phố cổ Gotham|Old Gotham|landmark","Sân vận động Gotham|Gotham Knights Stadium|arena",
+"Thành phố Metropolis|Metropolis|landmark","Tòa soạn Daily Planet|Daily Planet|landmark","Tháp LexCorp|LexCorp Tower|tower","Phòng thí nghiệm S.T.A.R.|S.T.A.R. Labs|laboratory","Tòa thị chính Metropolis|Metropolis City Hall|landmark",
+"Công viên Centennial|Centennial Park|park","Khu Suicide Slum|Suicide Slum|landmark","Pháo đài Cô độc|Fortress of Solitude|castle","Đại sảnh Công lý|Hall of Justice|palace","Bảo tàng Metropolis|Metropolis Museum|museum",
+"Đại học Metropolis|Metropolis University|school","Cảng Metropolis|Metropolis Harbor|port","Cầu New Troy|New Troy Bridge|bridge","Sân bay Metropolis|Metropolis Airport|port","Vườn thú Metropolis|Metropolis Zoo|park",
+"Vườn Bách thảo Metropolis|Metropolis Botanical Garden|garden","Bệnh viện Đa khoa Metropolis|Metropolis General Hospital|landmark","Ga tàu điện ngầm Metropolis|Metropolis Subway Station|station","Thư viện Trung tâm Metropolis|Metropolis Central Library|landmark","Sân vận động Metropolis|Metropolis Stadium|arena",
+"Thành phố Central|Central City|city","Bảo tàng Flash|Flash Museum|museum","Thành phố Keystone|Keystone City|city","Thành phố Star|Star City|city","Tháp Đồng hồ Star City|Star City Clock Tower|tower",
+"Tập đoàn Queen|Queen Industries|landmark","Thành phố Coast|Coast City|city","Thành phố Blüdhaven|Blüdhaven|city","Thị trấn Smallville|Smallville|village","Thành phố Fawcett|Fawcett City|city",
+"Thành phố Opal|Opal City|city","Thành phố Midway|Midway City|city","Thành phố Hub|Hub City|city","Thị trấn Ivy|Ivy Town|village","Tháp Titans|Titans Tower|tower",
+"Cảng Happy|Happy Harbor|port","Thành phố Gateway|Gateway City|city","Thành phố National|National City|city","Thành phố Dakota|Dakota City|city","Thành phố Evergreen|Evergreen City|city",
+"Đảo Themyscira|Themyscira|island","Vương quốc Atlantis|Atlantis|landmark","Hành tinh Apokolips|Apokolips|landmark","Hành tinh New Genesis|New Genesis|landmark","Hành tinh Oa|Oa|landmark",
+"Hành tinh Krypton|Krypton|landmark","Hành tinh Thanagar|Thanagar|landmark","Hành tinh Rann|Rann|landmark","Hành tinh Tamaran|Tamaran|landmark","Trạm Watchtower|Watchtower|tower",
+"Hành tinh Mogo|Mogo|landmark","Hành tinh Korugar|Korugar|landmark","Hành tinh Zamaron|Zamaron|landmark","Hành tinh Qward|Qward|landmark","Hành tinh Colu|Colu|landmark",
+"Vùng Phantom|Phantom Zone|landmark","Tảng đá Vĩnh cửu|Rock of Eternity|rocks","Thế giới Bizarro|Bizarro World|landmark","Dòng Speed Force|Speed Force|landmark","Vương quốc Gemworld|Gemworld|landmark",
+"Vùng đất Skartaris|Skartaris|landmark","Cõi Mộng|The Dreaming|landmark","Ngôi nhà Bí ẩn|House of Mystery|landmark","Vùng Limbo|Limbo|landmark","Thành phố Gorilla|Gorilla City|city",
+"Vương quốc Khandaq|Khandaq|landmark","Núi Nanda Parbat|Nanda Parbat|mountain","Đảo Khủng long|Dinosaur Island|island","Vương quốc Markovia|Markovia|landmark","Bức tường Nguồn|Source Wall|landmark"
+];
+const DC_SCENES = DC_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const GENSHIN_SCENE_RAW = [
+"Thành phố Mondstadt|Mondstadt City|city","Nhà thờ Tây Phong|Favonius Cathedral|temple","Quảng trường Mondstadt|Mondstadt Plaza|plaza","Cối xay gió Mondstadt|Mondstadt Windmills|landmark","Quán Rượu Người Buôn Chuyện|Angel's Share Tavern|hotel",
+"Hồ Cider|Cider Lake|lake","Rừng Thì Thầm|Whispering Woods|forest","Hồ Sao Rơi|Starfell Lake|lake","Rừng Sói|Wolvendom|forest","Đền Sói Bắc Phong|Temple of the Wolf|temple",
+"Núi Phong Long|Stormterror's Lair|mountain","Phế tích Phong Long|Stormterror Ruins|ruins","Đảo Không Tên|Nameless Island|island","Bờ biển Falcon|Falcon Coast|beach","Làng Thanh Tuyền|Springvale|village",
+"Cảng Liyue|Liyue Harbor|port","Nhà hàng Vạn Dân|Wanmin Restaurant|hotel","Làng Qingce|Qingce Village|village","Rừng đá Guyun|Guyun Stone Forest|forest","Núi Tuyệt Vân|Mt. Aocang|mountain",
+"Nhà trọ Vọng Thư|Wangshu Inn|hotel","Đỉnh Qingyun|Qingyun Peak|peak","Hồ Lộ Hoa|Luhua Pool|lake","Đầm Dihua|Dihua Marsh|landmark","Đồi Wuwang|Wuwang Hill|landmark",
+"Lăng mộ Đôn Ngọc|Dunyu Ruins|ruins","Sườn núi Cuijue|Cuijue Slope|landmark","Bến Yujing|Yujing Terrace|plaza","Trà quán Heyu|Heyu Tea House|hotel","Di tích Sal Terrae|Sal Terrae|ruins",
+"Thành Inazuma|Inazuma City|city","Đảo Narukami|Narukami Island|island","Đền Narukami|Grand Narukami Shrine|shrine","Núi Yougou|Mt. Yougou|mountain","Cây Anh Đào Thần|Sacred Sakura|landmark",
+"Đảo Seirai|Seirai Island|island","Đảo Watatsumi|Watatsumi Island|island","Cung điện Sangonomiya|Sangonomiya Shrine|shrine","Đảo Yashiori|Yashiori Island|island","Lò rèn Mikage|Mikage Furnace|laboratory",
+"Đảo Kannazuka|Kannazuka|landmark","Rừng Chinju|Chinju Forest|forest","Đảo Tsurumi|Tsurumi Island|island","Làng Bourou|Bourou Village|village","Đền Asase|Asase Shrine|shrine",
+"Thành phố Sumeru|Sumeru City|city","Cây Cổ Thụ Sumeru|Sumeru Great Tree|landmark","Làng Gandharva|Gandharva Ville|village","Làng Vanarana|Vanarana|village","Cảng Ormos|Port Ormos|port",
+"Rừng mưa Avidya|Avidya Forest|forest","Rừng Apam|Apam Woods|forest","Sa mạc Đỏ Lớn|Great Red Sand|desert","Kim tự tháp Khaj-Nisut|Khaj-Nisut|pyramid","Làng Aaru|Aaru Village|village",
+"Lăng mộ Vua Deshret|Tomb of King Deshret|tomb","Trại Tanit|Tanit Camps|village","Rừng Mawtiyima|Mawtiyima Forest|forest","Học viện Sumeru|Akademiya|school","Hẻm núi Chinvat|Chinvat Ravine|canyon",
+"Tòa án Fontaine|Court of Fontaine|landmark","Nhà hát Opera Epiclese|Opera Epiclese|theater","Bến cảng Romaritime|Romaritime Harbor|port","Đài phun nước Lucine|Fountain of Lucine|landmark","Tuyến xe nước Aquabus|Aquabus Line|landmark",
+"Làng Poisson|Poisson|village","Đảo Erinnyes|Erinnyes Island|hotel","Hồ Urania|Loch Urania|lake","Viện nghiên cứu Fontaine|Fontaine Research Institute|laboratory","Trạm Marcotte|Marcotte Station|station",
+"Núi Mont Esus|Mont Esus|mountain","Cây liễu khóc|Weeping Willow of the Lake|landmark","Sân vận động Thánh Hỏa|Stadium of the Sacred Flame|arena","Suối nước nóng Natlan|Natlan Hot Springs|landmark","Bộ tộc Suối Nước|People of the Springs|village",
+"Bộ tộc Vang Vọng|Children of Echoes|village","Bộ tộc Tán Lá|Scions of the Canopy|village","Bộ tộc Lông Vũ|Flower-Feather Clan|village","Bộ tộc Gió Đêm|Masters of the Night-Wind|village","Bộ tộc Sung Túc|Collective of Plenty|village",
+"Núi lửa Tollan|Tollan Volcano|volcano","Ochkanatlan|Ochkanatlan|ruins","Thành phố Nod-Krai|Nod-Krai|city","Đảo Hiisi|Hiisi Island|island","Hải đăng Nod-Krai|Nod-Krai Lighthouse|lighthouse",
+"Thành phố Snezhnaya|Snezhnaya City|city","Cung điện Zapolyarny|Zapolyarny Palace|palace","Hồ băng Snezhnaya|Snezhnaya Frozen Lake|lake","Thị trấn Nasha|Nasha Town|village","Đảo Lempo|Lempo Isle|island",
+"Enkanomiya|Enkanomiya|ruins","Vực Đá Sâu|The Chasm|canyon","Đảo Thiên Không Celestia|Celestia|landmark","Quần đảo Táo Vàng|Golden Apple Archipelago|island","Khaenri'ah|Khaenri'ah|ruins",
+"Vực Xoắn|Spiral Abyss|cave","Đền Ngàn Gió|Thousand Winds Temple|temple","Long Tích Tuyết Sơn|Dragonspine|mountain","Vườn hoa Cecilia|Cecilia Garden|garden","Quỳnh Đài Ngọc|Jade Chamber|palace"
+];
+const GENSHIN_SCENES = GENSHIN_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const MINECRAFT_SCENE_RAW = [
+"Đồng bằng hoa hướng dương|Sunflower Plains|field","Rừng sồi|Oak Forest|forest","Rừng bạch dương|Birch Forest|forest","Rừng tối|Dark Forest|forest","Rừng hoa anh đào|Cherry Grove|forest",
+"Đồng cỏ|Meadow|field","Thảo nguyên|Plains|field","Rừng hoa|Flower Forest|forest","Đồi gió|Windswept Hills|landmark","Cánh đồng bí ngô|Pumpkin Patch|field",
+"Rừng bạch dương cổ thụ|Tall Birch Forest|forest","Rừng hỗn hợp|Mixed Forest|forest","Vườn hoa hồng|Rose Garden|garden","Thung lũng hoa|Flower Valley|street","Rừng sồi cổ thụ|Old Growth Oak Forest|forest",
+"Đồng cỏ hoa cúc|Daisy Field|field","Đồi sồi|Oak Hills|landmark","Đồng bằng sông|River Plains|field","Bờ sông hoa|Flower Riverbank|river","Đồi hoa hướng dương|Sunflower Hills|landmark",
+"Sa mạc|Desert|desert","Đồi cát|Dunes|dunes","Ốc đảo sa mạc|Desert Oasis|desert","Sa mạc cát đỏ|Red Sand Desert|desert","Savanna|Savanna|field",
+"Cao nguyên savanna|Savanna Plateau|field","Đồng cỏ khô|Dry Grassland|field","Mesa|Badlands|desert","Hẻm núi mesa|Badlands Canyon|canyon","Cao nguyên mesa|Badlands Plateau|desert",
+"Rừng mesa|Wooded Badlands|forest","Bãi đá sa mạc|Desert Stone Field|desert","Rừng tuyết|Snowy Forest|forest","Đồng bằng tuyết|Snowy Plains|field","Rừng taiga|Taiga|forest",
+"Rừng taiga cổ thụ|Old Growth Pine Taiga|forest","Rừng taiga tuyết|Snowy Taiga|forest","Đồi tuyết|Snowy Hills|snow","Núi tuyết|Snowy Mountains|mountain","Hồ băng|Frozen Lake|lake",
+"Sông băng|Frozen River|river","Bãi biển tuyết|Snowy Beach|beach","Đại dương|Ocean|beach","Biển san hô|Coral Reef|reef","Biển ấm|Warm Ocean|beach",
+"Biển lạnh|Cold Ocean|beach","Bãi biển|Beach|beach","Đảo nhiệt đới|Tropical Island|island","Vịnh biển|Bay|bay","Rạn san hô sâu|Deep Coral Reef|reef",
+"Núi đá|Mountains|mountain","Đỉnh núi cao|Extreme Hills|peak","Hang động|Cave|cave","Hang thạch nhũ|Dripstone Cave|cave","Hang xanh|Lush Cave|cave",
+"Hang sâu tối|Deep Dark|cave","Mỏ bỏ hoang|Abandoned Mineshaft|cave","Hang dung nham|Lava Cave|cave","Hang băng|Ice Cave|cave","Hẻm núi|Ravine|canyon",
+"Hang pha lê|Amethyst Geode|cave","Hang hóa thạch|Fossil Cave|cave","Rừng rậm|Jungle|jungle","Rừng tre|Bamboo Jungle|jungle","Rừng rậm đồi|Jungle Hills|jungle",
+"Đầm lầy|Swamp|landmark","Đầm lầy ngập mặn|Mangrove Swamp|forest","Rừng đước|Mangrove Forest|forest","Đảo nấm|Mushroom Island|island","Đồng nấm|Mushroom Fields|field",
+"Bãi nấm khổng lồ|Giant Mushroom Grove|forest","Đầm lầy tối|Dark Swamp|landmark","Làng đồng bằng|Plains Village|village","Làng sa mạc|Desert Village|village","Làng tuyết|Snowy Village|village",
+"Làng taiga|Taiga Village|village","Làng savanna|Savanna Village|village","Đền sa mạc|Desert Temple|temple","Đền rừng|Jungle Temple|temple","Pháo đài biển|Ocean Monument|beach",
+"Woodland Mansion|Woodland Mansion|palace","Stronghold|Stronghold|castle","Nether Wastes|Nether Wastes|landmark","Rừng đỏ Nether|Crimson Forest|forest","Rừng xanh Nether|Warped Forest|forest",
+"Thung lũng cát linh hồn|Soul Sand Valley|street","Đồng bằng basalt|Basalt Deltas|landmark","Pháo đài Nether|Nether Fortress|castle","Bastion Remnant|Bastion Remnant|ruins","Cổng Nether|Nether Portal|port",
+"Hồ dung nham|Lava Lake|lake","Vách đá Nether|Nether Cliffs|cliff","Đảo End|The End Island|island","Thành phố End|End City|city","Cổng End|End Portal|port",
+"Đảo End xa|Outer End Islands|island","Tàu End|End Ship|landmark","Cột obsidian|Obsidian Pillars|landmark","Vườn chorus|Chorus Garden|garden","Cổng trở về|Exit Portal|port"
+];
+const MINECRAFT_SCENES = MINECRAFT_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const PANDORA_SCENE_RAW = [
+"Rừng Hometree|Hometree Forest|forest","Cây Hometree khổng lồ|Great Hometree|landmark","Rừng mưa Pandora|Pandoran Rainforest|forest","Rừng cây xoắn|Spiral Tree Forest|forest","Cây cổ thụ phát sáng|Glowing Ancient Tree|landmark",
+"Rừng nấm phát sáng|Glowing Mushroom Forest|forest","Rừng dây leo|Vine Forest|forest","Rừng hoa phát sáng|Glowing Flower Forest|forest","Đồng cỏ phát sáng|Glowing Meadow|field","Thung lũng hoa|Flower Valley|street",
+"Rừng tre Pandora|Pandoran Bamboo Forest|forest","Rừng cây khổng lồ|Giant Tree Forest|forest","Bụi cây phát sáng|Glowing Bushes|landmark","Rừng đom đóm phát sáng|Firefly Forest|forest","Đồng cỏ hoa dại|Wildflower Meadow|field",
+"Rừng cây ăn thịt|Carnivorous Plant Forest|forest","Rừng rêu phát sáng|Glowing Moss Forest|forest","Bờ suối rừng|Forest Stream Bank|forest","Rừng cây gai|Thorn Forest|forest","Đồi rừng Pandora|Pandoran Forest Hills|forest",
+"Núi Hallelujah|Hallelujah Mountains|mountain","Núi nổi|Floating Mountains|mountain","Đỉnh núi nổi|Floating Mountain Peak|mountain","Thung lũng núi nổi|Floating Mountain Valley|street","Vách đá núi nổi|Floating Cliff|cliff",
+"Cầu đá núi nổi|Floating Stone Bridge|bridge","Hang núi nổi|Floating Mountain Cave|cave","Hồ trên núi nổi|Floating Mountain Lake|lake","Rừng trên núi nổi|Floating Mountain Forest|forest","Thác núi nổi|Floating Mountain Waterfall|waterfall",
+"Đỉnh Hallelujah|Hallelujah Peak|peak","Vực núi nổi|Floating Mountain Chasm|canyon","Cây Linh Hồn|Tree of Souls|landmark","Gốc Cây Linh Hồn|Tree of Souls Roots|landmark","Vòng tròn Cây Linh Hồn|Tree of Souls Circle|landmark",
+"Cây Tiếng Nói|Tree of Voices|landmark","Rừng Cây Linh Hồn|Tree of Souls Forest|forest","Hồ Linh Hồn|Soul Lake|lake","Hang Linh Hồn|Soul Cave|cave","Đồi Linh Hồn|Soul Hills|landmark",
+"Thung lũng Linh Hồn|Soul Valley|street","Cây Mẹ|Mother Tree|landmark","Biển Pandora|Pandoran Ocean|beach","Rạn san hô Pandora|Pandoran Coral Reef|reef","Đảo san hô|Coral Island|island",
+"Bãi biển Pandora|Pandoran Beach|beach","Vịnh biển Pandora|Pandoran Bay|bay","Biển đêm phát sáng|Glowing Night Ocean|beach","Rạn san hô sâu|Deep Coral Reef|reef","Đảo nổi trên biển|Floating Sea Island|island",
+"Hang biển|Sea Cave|cave","Thác biển|Sea Waterfall|waterfall","Vùng nước nông|Shallow Waters|lagoon","Biển san hô đêm|Night Coral Sea|beach","Đảo san hô đêm|Night Coral Island|island",
+"Hang động phát sáng|Glowing Cave|cave","Hang pha lê|Crystal Cave|cave","Hang thác nước|Waterfall Cave|cave","Hang rêu phát sáng|Glowing Moss Cave|cave","Hang động ngầm|Underground Cave|cave",
+"Thác nước Pandora|Pandoran Waterfall|waterfall","Thác nước đôi|Twin Waterfalls|waterfall","Thác nước đêm|Night Waterfall|waterfall","Hồ thác|Waterfall Lake|lake","Suối phát sáng|Glowing Stream|river",
+"Hồ phát sáng|Glowing Lake|lake","Đồng cỏ đêm|Night Meadow|field","Rừng đêm phát sáng|Night Glowing Forest|forest","Vườn đêm|Night Garden|garden","Đồi đêm|Night Hills|landmark",
+"Thung lũng đêm|Night Valley|street","Rừng sao đêm|Night Star Forest|forest","Bãi cỏ phát sáng|Glowing Grass Field|field","Rừng nấm đêm|Night Mushroom Forest|forest","Đồng hoa đêm|Night Flower Field|field",
+"Vách đá đêm|Night Cliff|cliff","Làng Omaticaya|Omaticaya Village|village","Làng trên cây|Tree Village|village","Làng ven biển|Coastal Village|village","Làng Metkayina|Metkayina Village|village",
+"Nhà cây Na'vi|Na'vi Tree House|landmark","Cầu dây Na'vi|Na'vi Rope Bridge|bridge","Đền Na'vi|Na'vi Temple|temple","Bến thuyền Na'vi|Na'vi Boat Dock|port","Chợ Na'vi|Na'vi Market|market",
+"Vườn thảo dược Na'vi|Na'vi Herb Garden|garden","Cổng Địa Ngục|Hell's Gate|landmark","Khu mỏ unobtanium|Unobtanium Mine|landmark","Trạm khai thác|Mining Station|station","Sân bay trực thăng|Helipad|landmark",
+"Khu rừng bị đốn|Cleared Forest|forest","Đồn RDA|RDA Outpost|landmark","Vùng đất nổi xa|Far Floating Lands|landmark","Đảo mây|Cloud Island|island","Vùng cực Pandora|Pandoran Polar Region|snow",
+"Sa mạc Pandora|Pandoran Desert|desert","Núi lửa Pandora|Pandoran Volcano|volcano","Hồ núi lửa|Volcano Lake|lake","Rừng ngập mặn|Mangrove Forest|forest","Bờ biển hoàng hôn|Sunset Coast|beach"
+];
+const PANDORA_SCENES = PANDORA_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const AOT_SCENE_RAW = [
+"Tường Maria|Wall Maria|landmark","Tường Rose|Wall Rose|landmark","Tường Sina|Wall Sina|landmark","Quận Shiganshina|Shiganshina District|city","Quận Trost|Trost District|city",
+"Quận Karanes|Karanes District|city","Quận Utopia|Utopia District|city","Quận Stohess|Stohess District|city","Quận Ehrmich|Ehrmich District|city","Quận Orvud|Orvud District|city",
+"Quận Yarckel|Yarckel District|city","Quận Krolva|Krolva District|city","Thủ đô Mitras|Mitras, the Capital|city","Cổng Shiganshina|Shiganshina Gate|landmark","Cổng Trost|Trost Gate|landmark",
+"Đỉnh Tường Maria|Top of Wall Maria|peak","Tháp canh trên tường|Wall Watchtower|tower","Hầm trú ẩn Trost|Trost Shelter|landmark","Cầu thang lên tường|Wall Staircase|landmark","Tường thành nhìn từ đồng bằng|The Walls from the Plains|landmark",
+"Nhà của Eren ở Shiganshina|Eren's House, Shiganshina|landmark","Tầng hầm nhà Jaeger|Jaeger Basement|landmark","Chợ Shiganshina|Shiganshina Market|market","Sông chảy qua Shiganshina|Shiganshina River|river","Chỗ tường bị phá ở Shiganshina|The Breached Wall, Shiganshina|landmark",
+"Lâu đài cũ của Quân đoàn Trinh sát|Survey Corps Old Castle|castle","Trại huấn luyện khóa 104|104th Training Corps Grounds|school","Làng Ragako|Ragako Village|village","Làng Dauper|Dauper Village|village","Thị trấn Jinae|Jinae Town|village",
+"Trang trại của Historia|Historia's Farm|field","Lâu đài Utgard|Utgard Castle|castle","Rừng cây khổng lồ|Forest of Giant Trees|forest","Gốc cây khổng lồ|Giant Tree Trunk|landmark","Suối trong rừng cây khổng lồ|Stream in the Forest of Giant Trees|river",
+"Thành phố dưới lòng đất|The Underground City|city","Chợ đen dưới lòng đất|Underground Black Market|market","Nhà nguyện gia đình Reiss|Reiss Family Chapel|shrine","Hang động pha lê|Crystal Cave|cave","Tổng hành dinh Quân cảnh|Military Police Headquarters|landmark",
+"Tổng hành dinh Quân đồn trú|Garrison Headquarters|landmark","Trụ sở Quân đoàn Trinh sát|Survey Corps Headquarters|landmark","Nhà tù ngầm|Underground Prison|prison","Giáo đường Hội Tường|Church of the Walls|temple","Cung điện hoàng gia Mitras|Royal Palace, Mitras|palace",
+"Vườn thượng uyển Mitras|Mitras Royal Garden|garden","Trại trẻ mồ côi|Orphanage|landmark","Đường ray xe lửa Paradis|Paradis Railway|landmark","Cảng biển Paradis|Paradis Port|port","Bãi biển Paradis|Paradis Beach|beach",
+"Biển|The Sea|landmark","Bờ biển phía Đông|Eastern Coast|beach","Đồng bằng ngoài tường|Plains Beyond the Walls|field","Đồi cỏ xanh|Green Hills|field","Cây trên đồi|The Tree on the Hill|landmark",
+"Thung lũng hoa dại|Valley of Wildflowers|valley","Hồ nước ngoài tường|Lake Beyond the Walls|lake","Dãy núi phía Bắc|Northern Mountains|mountain","Rừng thông phía Bắc|Northern Pine Forest|forest","Con đường mòn qua rừng|Forest Trail|forest",
+"Bãi đất trống sau trận chiến|Open Field After Battle|field","Cánh đồng lúa mì|Wheat Field|field","Đồng cỏ chăn ngựa|Horse Pasture|field","Bến phà|Ferry Dock|port","Đèo núi|Mountain Pass|mountain",
+"Khu tập trung Liberio|Liberio Internment Zone|city","Quảng trường Liberio|Liberio Plaza|plaza","Sân khấu lễ hội Liberio|Liberio Festival Stage|theater","Cảng Liberio|Liberio Port|port","Nhà ga Liberio|Liberio Train Station|station",
+"Bệnh viện dã chiến Marley|Marley Field Hospital|landmark","Tổng hành dinh quân đội Marley|Marley Military Headquarters|landmark","Sân huấn luyện chiến binh|Warrior Training Ground|arena","Tường bao Liberio|Liberio Zone Wall|landmark","Phố trong khu Liberio|Streets of Liberio|street",
+"Chợ Liberio|Liberio Market|market","Quán rượu Liberio|Liberio Tavern|landmark","Nhà thờ Liberio|Liberio Church|temple","Bến khinh khí cầu Liberio|Liberio Airship Dock|port","Nhà máy đóng tàu Marley|Marley Shipyard|landmark",
+"Pháo đài Slava|Fort Slava|landmark","Chiến trường Slava|Slava Battlefield|field","Tiền tuyến Trung Đông|Mid-East Front|landmark","Thủ đô Marley|Marley Capital|city","Tòa nhà chính phủ Marley|Marley Government Building|landmark",
+"Cảng quân sự Marley|Marley Naval Port|port","Nhà máy vũ khí Marley|Marley Weapons Factory|landmark","Trại lính Marley|Marley Barracks|landmark","Sân bay quân sự Marley|Marley Airfield|landmark","Ga xe lửa quân sự|Military Rail Yard|station",
+"Con đường|The Paths|landmark","Tọa độ|The Coordinate|landmark","Nơi giao nhau của các con đường|Crossroads of the Paths|landmark","Cánh đồng hoa trong Con đường|Flower Field in the Paths|field","Cây khổng lồ trong Con đường|Giant Tree in the Paths|landmark",
+"Tàn tích Shiganshina sau Rung Chấn|Ruins of Shiganshina After the Rumbling|ruins","Đống đổ nát Liberio|Ruins of Liberio|ruins","Làng mới Paradis|New Paradis Village|village","Đảo Paradis nhìn từ biển|Paradis Island from the Sea|island","Thành phố hiện đại Paradis|Modern Paradis City|city"
+];
+const AOT_SCENES = AOT_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const ONEPUNCHMAN_SCENE_RAW = [
+"Khu chung cư của Saitama|Saitama's Apartment Building|city","Căn hộ của Saitama|Saitama's Apartment|landmark","Khu phố ma Thành phố Z|Z-City Ghost Town|street","Siêu thị Thành phố Z|Z-City Supermarket|market","Công viên Thành phố Z|Z-City Park|park",
+"Nhà ga Thành phố Z|Z-City Train Station|station","Cầu Thành phố Z|Z-City Bridge|bridge","Trường học Thành phố Z|Z-City School|school","Bệnh viện Thành phố Z|Z-City Hospital|landmark","Chợ Thành phố Z|Z-City Market|market",
+"Đường phố Thành phố Z|Z-City Streets|street","Khu dân cư Thành phố Z|Z-City Residential Area|city","Tòa nhà bỏ hoang Thành phố Z|Abandoned Building, Z-City|city","Cống ngầm Thành phố Z|Z-City Sewers|cave","Sân thượng chung cư Saitama|Saitama's Apartment Rooftop|landmark",
+"Cửa hàng tiện lợi Thành phố Z|Z-City Convenience Store|market","Quán mì Thành phố Z|Z-City Noodle Shop|city","Công viên giải trí bỏ hoang|Abandoned Amusement Park|park","Bãi đất trống Thành phố Z|Z-City Empty Lot|field","Đồi nhìn xuống Thành phố Z|Hill Overlooking Z-City|mountain",
+"Trụ sở Hiệp hội Anh hùng|Hero Association Headquarters|landmark","Quảng trường Thành phố A|A-City Plaza|plaza","Bệnh viện Hiệp hội Anh hùng|Hero Association Hospital|landmark","Đài quan sát Thành phố A|A-City Observatory|observatory","Tòa nhà cao tầng Thành phố A|A-City Skyscrapers|skyscraper",
+"Ga tàu Thành phố A|A-City Train Station|station","Cầu Thành phố A|A-City Bridge|bridge","Công viên Thành phố A|A-City Park|park","Chợ Thành phố A|A-City Market|market","Sân bay Thành phố A|A-City Airport|landmark",
+"Cảng Thành phố A|A-City Port|port","Trường đào tạo anh hùng|Hero Training School|school","Nhà thi đấu Thành phố A|A-City Arena|arena","Khu phố mua sắm Thành phố A|A-City Shopping District|street","Đỉnh tháp Hiệp hội Anh hùng|Top of Hero Association Tower|peak",
+"Trụ sở Nhóm Blizzard ở Thành phố B|Blizzard Group Headquarters, B-City|landmark","Sân vận động Thành phố C|C-City Stadium|arena","Nhà thi đấu Siêu Võ Thuật|Super Fight Tournament Arena|arena","Thành phố D|D-City|city","Thành phố E|E-City|city",
+"Thành phố F|F-City|city","Cảng Thành phố G|G-City Port|port","Thành phố H|H-City|city","Thành phố I|I-City|city","Thành phố J|J-City|city",
+"Bờ biển Thành phố J|J-City Coast|beach","Nơi trú ẩn Thành phố J|J-City Shelter|landmark","Thành phố K|K-City|city","Thành phố L|L-City|city","Căn hộ của King ở Thành phố M|King's Apartment, M-City|landmark",
+"Thành phố N|N-City|city","Thành phố O|O-City|city","Thành phố P|P-City|city","Thành phố Q|Q-City|city","Vùng Watchdog Man ở Thành phố Q|Watchdog Man's Territory, Q-City|city",
+"Thành phố R|R-City|city","Thành phố S|S-City|city","Thành phố T|T-City|city","Thành phố U|U-City|city","Thành phố V|V-City|city",
+"Thành phố W|W-City|city","Thành phố X|X-City|city","Lối vào căn cứ Hiệp hội Quái vật|Monster Association Base Entrance|landmark","Đường hầm quái vật|Monster Tunnels|cave","Đại sảnh Hiệp hội Quái vật|Monster Association Great Hall|palace",
+"Ngai vàng của Orochi|Orochi's Throne Room|palace","Phòng của Gyoro Gyoro|Gyoro Gyoro's Chamber|landmark","Xà lim quái vật|Monster Cells|prison","Thang máy xuống căn cứ|Elevator to the Base|landmark","Hang động dưới lòng đất|Underground Cavern|cave",
+"Hồ ngầm dưới lòng đất|Underground Lake|lake","Khu vực sụp đổ dưới Thành phố Z|Collapsed Zone Under Z-City|city","Phòng thí nghiệm quái vật|Monster Laboratory|laboratory","Kho vũ khí quái vật|Monster Armory|landmark","Lối ra lên mặt đất|Exit to the Surface|landmark",
+"Vùng đất hoang ngoài Thành phố Z|Wasteland Outside Z-City|field","Dãy núi Thành phố Z|Z-City Mountains|mountain","Rừng gần Thành phố Z|Forest Near Z-City|forest","Suối trong rừng|Forest Stream|river","Hồ nước vùng hoang|Wilderness Lake|lake",
+"Thung lũng hoa dại|Valley of Wildflowers|valley","Đồi cỏ xanh|Green Hills|field","Bãi biển hoang|Wild Beach|beach","Vách đá ven biển|Coastal Cliffs|cliff","Sa mạc vùng xa|Distant Desert|desert",
+"Đèo núi|Mountain Pass|mountain","Bến phà|Ferry Dock|port","Võ đường của Bang|Bang's Dojo|school","Phòng thí nghiệm Nhà Tiến hóa|House of Evolution Laboratory|laboratory","Núi Nhà Tiến hóa|House of Evolution Mountain|mountain",
+"Nhà tù Smelly Lid|Smelly Lid Prison|prison","Trạm nghiên cứu trên núi|Mountain Research Station|station","Đền thờ trên núi|Mountain Shrine|temple","Tháp phát sóng Thành phố Z|Z-City Broadcast Tower|tower","Khu công nghiệp Thành phố Z|Z-City Industrial Zone|city",
+"Nhà máy bỏ hoang|Abandoned Factory|landmark","Hố khổng lồ sau trận Garou|Giant Crater After the Garou Fight|landmark","Bãi chiến trường sau trận quái vật|Battlefield After Monster Attack|field","Thành phố Z nhìn từ trên cao|Z-City from Above|city","Bầu trời sau trận chiến|Sky After the Battle|landmark"
+];
+const ONEPUNCHMAN_SCENES = ONEPUNCHMAN_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const ALICE_SCENE_RAW = [
+"Hang thỏ|Rabbit Hole|cave","Đường hầm xoắn xuống Wonderland|The Tunnel Down|cave","Căn phòng nhỏ với nhiều cửa|The Hall of Many Doors|landmark","Cái bàn thủy tinh|The Glass Table|landmark","Chai thuốc \"UỐNG TÔI\"|The \"DRINK ME\" Bottle|landmark",
+"Bánh \"ĂN TÔI\"|The \"EAT ME\" Cake|landmark","Hồ nước mắt|The Pool of Tears|lake","Bờ hồ sau khi bơi|The Shore After the Swim|lake","Nhà Thỏ Trắng|The White Rabbit's House|landmark","Khu vườn nhà Thỏ Trắng|The White Rabbit's Garden|garden",
+"Khu rừng kỳ lạ|The Strange Forest|forest","Cây cổ thụ trong rừng|The Ancient Tree|forest","Con đường mòn trong rừng|The Forest Path|forest","Bụi hoa dại trong rừng|Wildflower Thicket|forest","Suối trong rừng|The Forest Stream|river",
+"Gốc cây rỗng|The Hollow Tree|landmark","Bãi cỏ xanh trong rừng|The Green Clearing|field","Cây nấm khổng lồ|The Giant Mushroom|landmark","Vòng nấm tiên|The Fairy Ring|landmark","Hang động pha lê dưới rừng|The Crystal Cave|cave",
+"Vườn hoa biết nói|The Talking Flower Garden|garden","Hoa hồng đỏ trong vườn|The Red Roses|garden","Hoa hồng trắng trong vườn|The White Roses|garden","Hoa cúc khổng lồ|The Giant Daisies|landmark","Hoa tulip biết hát|The Singing Tulips|landmark",
+"Bụi hoa oải hương|The Lavender Bush|garden","Đài phun nước trong vườn hoa|The Garden Fountain|garden","Băng ghế đá trong vườn|The Stone Bench|garden","Hàng rào hoa hồng|The Rose Hedge|garden","Cổng vòm hoa|The Flower Arch|landmark",
+"Bàn tiệc trà dài|The Long Tea Table|landmark","Ấm trà khổng lồ|The Giant Teapot|landmark","Tách trà xếp chồng|The Stacked Teacups|landmark","Đồng hồ treo trên cây|The Clock in the Tree|landmark","Chiếc ghế bành của Thỏ Tháng Ba|The March Hare's Armchair|landmark",
+"Nhà của Thỏ Tháng Ba|The March Hare's House|landmark","Khu vườn tiệc trà|The Tea Party Garden|garden","Cây sồi tiệc trà|The Tea Party Oak|landmark","Bãi cỏ tiệc trà|The Tea Party Lawn|field","Con đường tới bàn tiệc|The Path to the Tea Table|landmark",
+"Lâu đài Nữ hoàng Đỏ|The Red Queen's Castle|castle","Cổng lâu đài Nữ hoàng Đỏ|The Red Queen's Castle Gate|castle","Sân lâu đài Nữ hoàng Đỏ|The Red Queen's Courtyard|castle","Vườn hồng của Nữ hoàng Đỏ|The Red Queen's Rose Garden|garden","Sân chơi croquet|The Croquet Ground|park",
+"Khung croquet hình vòm|The Croquet Hoops|park","Hàng rào gai lâu đài đỏ|The Red Castle Thorn Hedge|castle","Tháp canh lâu đài đỏ|The Red Castle Watchtower|tower","Cầu thang lâu đài đỏ|The Red Castle Staircase|landmark","Ban công lâu đài đỏ|The Red Castle Balcony|castle",
+"Lâu đài Nữ hoàng Trắng|The White Queen's Castle|castle","Cổng lâu đài Nữ hoàng Trắng|The White Queen's Castle Gate|castle","Sân lâu đài Nữ hoàng Trắng|The White Queen's Courtyard|castle","Vườn trắng của Nữ hoàng Trắng|The White Queen's White Garden|garden","Đài phun nước trắng|The White Fountain|landmark",
+"Tháp trắng|The White Tower|tower","Phòng gương lâu đài trắng|The White Castle Mirror Hall|castle","Vườn tuyết lâu đài trắng|The White Castle Snow Garden|garden","Cầu trắng qua hào nước|The White Bridge|bridge","Ban công lâu đài trắng|The White Castle Balcony|castle",
+"Rừng nấm xanh|The Blue Mushroom Forest|forest","Rừng nấm đỏ|The Red Mushroom Forest|forest","Cây nấm phát sáng|The Glowing Mushroom|landmark","Bãi nấm nhỏ|The Little Mushroom Patch|field","Gốc nấm cổ thụ|The Ancient Mushroom Trunk|landmark",
+"Hang nấm dưới lòng đất|The Underground Mushroom Cave|cave","Con đường nấm|The Mushroom Path|landmark","Chiếc ghế nấm|The Mushroom Chair|landmark","Suối nấm|The Mushroom Stream|river","Đồi nấm|The Mushroom Hill|field",
+"Biển nước mắt|The Sea of Tears|landmark","Bãi biển nước mắt|The Tears Beach|beach","Đảo nhỏ giữa biển|The Tiny Island|island","Hang động biển|The Sea Cave|cave","Bến thuyền giấy|The Paper Boat Dock|port",
+"Dòng sông uốn khúc|The Winding River|river","Cầu gỗ qua sông|The Wooden Bridge|bridge","Thác nước trong Wonderland|The Wonderland Waterfall|waterfall","Hồ sen|The Lotus Pond|lake","Đầm lầy phát sáng|The Glowing Marsh|lagoon",
+"Khu vườn mê cung|The Garden Maze|maze","Lối vào mê cung|The Maze Entrance|maze","Hàng rào mê cung|The Maze Hedge Walls|maze","Trung tâm mê cung|The Maze Centre|maze","Đài phun nước mê cung|The Maze Fountain|maze",
+"Lối đi bí mật trong mê cung|The Secret Maze Path|maze","Cổng vòm mê cung|The Maze Archway|maze","Bãi cỏ mê cung|The Maze Lawn|maze","Tháp quan sát mê cung|The Maze Lookout Tower|maze","Lối thoát mê cung|The Maze Exit|maze",
+"Phòng gương|The Mirror Room|landmark","Cánh cửa nhỏ xíu|The Tiny Door|landmark","Cửa sổ nhìn ra vườn|The Window to the Garden|garden","Hành lang dài|The Long Corridor|landmark","Cầu thang xoắn ốc|The Spiral Staircase|landmark",
+"Gác mái kỳ lạ|The Strange Attic|landmark","Khu vườn sau nhà|The Back Garden|garden","Cánh đồng hoa dại Wonderland|The Wonderland Wildflower Field|field","Đồi hoa hướng dương|The Sunflower Hill|field","Hoàng hôn Wonderland|The Wonderland Sunset|landmark"
+];
+const ALICE_SCENES = ALICE_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const HTTYD_SCENE_RAW = [
+"Đảo Berk|Isle of Berk|island","Làng Berk|Village of Berk|village","Đại sảnh Berk|Great Hall of Berk|palace","Đấu trường huấn luyện rồng|Dragon Training Arena|arena","Vách đá Berk|Berk Cliffs|cliff",
+"Bãi biển Berk|Berk Beach|beach","Nhà của Hiccup|Hiccup's House|landmark","Lò rèn của Gobber|Gobber's Forge|landmark","Bến cảng Berk|Berk Harbor|port","Tháp canh Berk|Berk Lookout Tower|tower",
+"Chuồng rồng Berk|Dragon Stables|landmark","Rừng Berk|Berk Forest|forest","Hồ Berk|Berk Lake|lake","Thác Berk|Berk Waterfall|waterfall","Đồng cỏ cừu Berk|Berk Sheep Pasture|field",
+"Cối xay gió Berk|Berk Windmill|landmark","Chợ Berk|Berk Market|market","Bãi tập bay rồng|Dragon Flight Training Grounds|arena","Hang rồng Berk|Berk Dragon Cave|cave","Đỉnh núi Berk|Berk Mountain Peak|peak",
+"Đảo Rồng|Dragon Island|island","Tổ Rồng|Dragon's Nest|landmark","Miệng núi lửa Rồng|Dragon Volcano Crater|volcano","Hang dung nham|Lava Cave|cave","Hang pha lê|Crystal Cave|cave",
+"Hang băng|Ice Cave|cave","Hang rồng Night Fury|Night Fury Cave|cave","Hang Gronckle|Gronckle Cave|cave","Hang Zippleback|Hideous Zippleback Cave|cave","Tổ Deadly Nadder|Deadly Nadder Nest|landmark",
+"Hang Monstrous Nightmare|Monstrous Nightmare Cave|cave","Hang Terrible Terror|Terrible Terror Cave|cave","Hang Changewing|Changewing Cave|cave","Thánh địa của Valka|Valka's Dragon Sanctuary|landmark","Ngai băng Bewilderbeast|Bewilderbeast's Ice Throne|palace",
+"Tháp băng Bewilderbeast|Bewilderbeast Ice Spire|tower","Nghĩa địa rồng|Dragon Graveyard|tomb","Hang Thunderdrum|Thunderdrum Cave|cave","Hang Whispering Death|Whispering Death Cave|cave","Hang xương rồng|Dragon Bone Cave|cave",
+"Đảo Outcast|Outcast Island|island","Làng Outcast|Outcast Village|village","Đảo Berserker|Berserker Island|island","Làng Berserker|Berserker Village|village","Dragon's Edge|Dragon's Edge|landmark",
+"Núi lửa Dragon's Edge|Dragon's Edge Volcano|volcano","Bãi biển Dragon's Edge|Dragon's Edge Beach|beach","Đầm Breakneck|Breakneck Bog|lagoon","Đảo Băng|Glacier Island|glacier","Biển Bắc|North Sea|landmark",
+"Cột đá biển|Sea Stacks|rocks","Nghĩa địa tàu|Ship Graveyard|tomb","Đảo Lươn|Eel Island|island","Vực Tối|Dark Deep|landmark","Đảo Vanaheim|Vanaheim|island",
+"Đảo Melody|Melody Island|island","Đảo Hobblegrunt|Hobblegrunt Island|island","Vịnh Rồng|Dragon Bay|bay","Biển Băng Trôi|Iceberg Sea|glacier","Eo biển Rồng|Dragon Strait|landmark",
+"Thế giới Ẩn|Hidden World|landmark","Thác Thế giới Ẩn|Hidden World Waterfall|waterfall","Hang pha lê Thế giới Ẩn|Hidden World Crystal Cavern|cave","Đầm phá Thế giới Ẩn|Hidden World Lagoon|lagoon","Rừng phát sáng Thế giới Ẩn|Hidden World Bioluminescent Forest|forest",
+"Tổ Light Fury|Light Fury's Nest|landmark","Cổng Thế giới Ẩn|Hidden World Entrance|landmark","Đảo Berk Mới|New Berk|island","Làng Berk Mới|New Berk Village|village","Đại sảnh Berk Mới|New Berk Great Hall|palace",
+"Vách đá Berk Mới|New Berk Cliffs|cliff","Bãi biển Berk Mới|New Berk Beach|beach","Thung lũng Rồng|Dragon Valley|valley","Hồ pha lê|Crystal Lake|lake","Rừng Rồng|Dragon Forest|forest",
+"Núi Rồng|Dragon Mountain|mountain","Hang Ánh Sáng|Light Cave|cave","Suối nước nóng rồng|Dragon Hot Springs|river","Đỉnh Thế giới Ẩn|Hidden World Peak|peak","Biển Thế giới Ẩn|Hidden World Sea|landmark",
+"Trường huấn luyện rồng|Dragon Training School|school","Sân bay rồng|Dragon Flight Field|landmark","Berk mùa đông|Berk in Winter|snow","Berk mùa hè|Berk in Summer|landmark","Berk lúc hoàng hôn|Berk at Sunset|landmark",
+"Berk lúc bình minh|Berk at Sunrise|landmark","Berk dưới ánh trăng|Berk under Moonlight|landmark","Berk trong bão tuyết|Berk in Snowstorm|snow","Berk trong mưa|Berk in Rain|landmark","Berk trong đêm sao|Berk under Starry Night|landmark",
+"Xưởng đóng thuyền Viking|Viking Shipyard|landmark","Vịnh Berk|Berk Bay|bay","Rạn san hô Bắc|Northern Coral Reef|reef","Tàu của Grimmel|Grimmel's Ship|landmark","Tàu của Eret|Eret's Ship|landmark",
+"Tàu săn rồng|Dragon Hunter Ship|landmark","Làng chài Viking|Viking Fishing Village|village","Đền thờ Odin|Odin's Temple|temple","Tượng rồng Berk|Berk Dragon Statue|statue","Cánh đồng hoa Berk|Berk Flower Field|field"
+];
+const HTTYD_SCENES = HTTYD_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const MARIO_SCENE_RAW = [
+"Lâu đài Peach|Peach's Castle|castle","Thị trấn Toad|Toad Town|village","Chiến trường Bob-omb|Bob-omb Battlefield|field","Pháo đài Whomp|Whomp's Fortress|landmark","Đồng cỏ Nấm|Grass Land|field",
+"Vườn lâu đài Peach|Peach's Castle Garden|garden","Cảng Toad|Toad Harbor|port","Thành phố Nấm|Mushroom City|city","Đồi Donut|Donut Plains|mountain","Vòm Vanilla|Vanilla Dome|landmark",
+"Cầu Đôi|Twin Bridges|bridge","Đồi Sao|Star Hill|mountain","Cánh đồng Hoa|Flower Fields|field","Làng Goomba|Goomba Village|village","Hộp đồ chơi Shy Guy|Shy Guy's Toy Box|landmark",
+"Vùng đất Sa mạc|Desert Land|desert","Đất Cát Dịch chuyển|Shifting Sand Land|desert","Vương quốc Cát|Sand Kingdom|desert","Thị trấn Tostarena|Tostarena Town|village","Kim tự tháp Đảo ngược|Inverted Pyramid|pyramid",
+"Sa mạc Khô Khô|Dry Dry Desert|desert","Tàn tích Khô Khô|Dry Dry Ruins|ruins","Sa mạc Kalimari|Kalimari Desert|desert","Cồn cát Xương khô|Bone-Dry Dunes|dunes","Hoang mạc Hoàng hôn|Sunset Wilds|desert",
+"Vịnh Jolly Roger|Jolly Roger Bay|bay","Bến tàu Dire Dire|Dire Dire Docks|port","Thế giới Ướt-Khô|Wet-Dry World|landmark","Vương quốc Hồ|Lake Kingdom|lake","Vương quốc Biển|Seaside Kingdom|beach",
+"Đảo Delfino|Isle Delfino|island","Quảng trường Delfino|Delfino Plaza|plaza","Bãi biển Gelato|Gelato Beach|beach","Đảo Pinna|Pinna Park|island","Vịnh Noki|Noki Bay|bay",
+"Núi Tall Tall|Tall Tall Mountain|mountain","Hang Mê cung Hazy|Hazy Maze Cave|maze","Đảo Tiny-Huge|Tiny-Huge Island|island","Núi Shiver|Shiver Mountain|mountain","Hang Boo Lớn|Big Boo's Haunt|cave",
+"Vùng đất Ống|Pipe Land|landmark","Mê cung Ống|Pipe Maze|maze","Núi Đá Rock|Rock Rock Mountain|mountain","Mỏ vàng Wario|Wario's Gold Mine|landmark","Núi Wario|Mount Wario|mountain",
+"Rừng Ảo ảnh|Forest of Illusion|forest","Vương quốc Rừng|Wooded Kingdom|forest","Vườn Hơi nước|Steam Gardens|garden","Vương quốc Mất tích|Lost Kingdom|landmark","Rừng Vĩnh cửu|Forever Forest|forest",
+"Rừng Ngọc|Jade Jungle|forest","Đảo Yoshi|Yoshi's Island|island","Rừng Donkey Kong|DK Jungle|forest","Cây Khổng lồ|Big Tree|landmark","Mê cung Rừng|Forest Maze|maze",
+"Vùng đất Băng|Ice Land|snow","Núi Cool Cool|Cool, Cool Mountain|mountain","Vùng đất Người tuyết|Snowman's Land|snow","Vương quốc Tuyết|Snow Kingdom|snow","Thị trấn Shiveria|Shiveria Town|village",
+"Thành phố Shiver|Shiver City|city","Vùng đất Sherbet|Sherbet Land|snow","Thiên hà Băng Lửa|Freezeflame Galaxy|landmark","Trạm Băng|Ice Ice Outpost|station","Đỉnh DK|DK Summit|peak",
+"Vùng đất Lửa|Lethal Lava Land|volcano","Vùng đất Tối|Dark Land|volcano","Thung lũng Bowser|Valley of Bowser|valley","Lâu đài Bowser|Bowser's Castle|castle","Vương quốc Bowser|Bowser's Kingdom|landmark",
+"Vương quốc Bữa trưa|Luncheon Kingdom|landmark","Núi Volbono|Mount Volbono|mountain","Thiên hà Dung nham|Melty Molten Galaxy|landmark","Bowser trên Bầu trời|Bowser in the Sky|landmark","Đường đua Lâu đài Bowser|Bowser's Castle Circuit|arena",
+"Vùng đất Bầu trời|Sky Land|landmark","Thế giới Sao|Star World|landmark","Vùng Đặc biệt|Special Zone|landmark","Chuyến đi Cầu vồng|Rainbow Ride|landmark","Đồng hồ Tick Tock|Tick Tock Clock|landmark",
+"Vương quốc Mây|Cloud Kingdom|landmark","Vùng đất Nimbus|Nimbus Land|landmark","Thiên hà Trứng Tốt|Good Egg Galaxy|landmark","Thiên hà Mật ong|Honeyhive Galaxy|landmark","Đường Cầu vồng|Rainbow Road|landmark",
+"Thế giới Nấm Khổng lồ|Giant Land|landmark","Vương quốc Mặt trăng|Moon Kingdom|landmark","Vương quốc Mũ|Cap Kingdom|landmark","Vương quốc Đô thị|Metro Kingdom|city","Thành phố New Donk|New Donk City|city",
+"Vương quốc Tàn tích|Ruined Kingdom|ruins","Mặt Tối|Dark Side|landmark","Mặt Tối hơn|Darker Side|landmark","Vương quốc Nấm Odyssey|Mushroom Kingdom|landmark","Đường đua Mario|Mario Circuit|arena",
+"Đường đua Luigi|Luigi Circuit|arena","Trường đua Moo Moo|Moo Moo Farm|arena","Đảo Choco|Chocolate Island|island","Vương quốc Ngọt ngào|Sweet Sweet Kingdom|landmark","Đài quan sát Sao chổi|Comet Observatory|observatory"
+];
+const MARIO_SCENES = MARIO_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const JURASSIC_SCENE_RAW = [
+"Cổng Jurassic Park|Jurassic Park Gate|landmark","Trung tâm Khách thăm quan|Visitor Center|landmark","Chuồng T. rex|T. rex Paddock|landmark","Chuồng Velociraptor|Velociraptor Paddock|landmark","Thung lũng Gallimimus|Gallimimus Valley|valley",
+"Lãnh địa Triceratops|Triceratops Territory|landmark","Chuồng Brachiosaurus|Brachiosaurus Enclosure|landmark","Chuồng Dilophosaurus|Dilophosaurus Paddock|landmark","Chuồng Stegosaurus|Stegosaurus Enclosure|landmark","Bãi cỏ Parasaurolophus|Parasaurolophus Meadow|field",
+"Sân bay trực thăng|Helipad|landmark","Bến tàu phía Đông|East Dock|port","Đường mòn Rừng|Jungle Trail|forest","Trạm quan sát|Observation Deck|station","Khu vực Cấm|Restricted Area|landmark",
+"Chuồng Ankylosaurus|Ankylosaurus Paddock|landmark","Chuồng Pachycephalosaurus|Pachycephalosaurus Paddock|landmark","Vườn Bách thảo|Botanical Garden|garden","Hồ Nước ngọt|Freshwater Lagoon|lake","Đồi Quan sát|Lookout Hill|mountain",
+"Đảo Isla Sorna|Isla Sorna|island","Khu vực B|Site B|landmark","Trạm Nghiên cứu Sorna|Sorna Research Station|station","Làng Công nhân|Worker Village|village","Thung lũng Raptor|Raptor Valley|valley",
+"Tổ Stegosaurus|Stegosaurus Nesting Grounds|landmark","Đồng cỏ Sorna|Sorna Grasslands|field","Sông Sorna|Sorna River|river","Hang Spinosaurus|Spinosaurus Lair|cave","Bãi biển Sorna|Sorna Beach|beach",
+"Rừng Sorna|Sorna Jungle|forest","Vách đá Sorna|Sorna Cliffs|cliff","Đầm lầy Sorna|Sorna Swamp|lagoon","Đồi Sorna|Sorna Hills|mountain","Trạm Liên lạc|Communications Center|station",
+"Rừng Nhiệt đới|Tropical Jungle|jungle","Sông Jungle|Jungle River|river","Thác Jungle|Jungle Waterfall|waterfall","Cầu Treo Tán rừng|Canopy Bridge|bridge","Hang Dơi|Bat Cave|cave",
+"Đầm lầy|Swamp|lagoon","Rừng Dương xỉ|Fern Forest|forest","Bờ Sông|Riverbank|river","Thung lũng Sông|River Valley|river","Rừng Mưa|Rainforest|jungle",
+"Suối Đá|Rocky Stream|river","Khu Rừng Cấm|Forbidden Jungle|forest","Hang Đá Vôi|Limestone Cave|cave","Thung lũng Ẩm ướt|Humid Valley|valley","Cây Cổ thụ|Ancient Tree|landmark",
+"Đồng cỏ Khủng long|Dinosaur Plains|field","Núi Sibo|Mount Sibo|mountain","Sườn Núi lửa|Volcano Slope|volcano","Thung lũng Núi lửa|Volcanic Valley|volcano","Đồng cỏ Núi lửa|Volcanic Grasslands|field",
+"Hồ Dung nham|Lava Lake|lake","Đồi Tro|Ash Hills|mountain","Cánh đồng Xương|Bone Field|field","Thung lũng Tro|Ash Valley|valley","Đỉnh Sibo|Sibo Summit|peak",
+"Rừng Tro|Ash Forest|forest","Đồng cỏ Hoang|Wild Grasslands|field","Bãi Đá Núi lửa|Volcanic Rock Field|volcano","Suối Nước nóng|Hot Springs|river","Thung lũng Xương|Bone Valley|valley",
+"Bãi biển Isla Nublar|Nublar Beach|beach","Đầm Mosasaurus|Mosasaurus Lagoon|lagoon","Vách đá Biển|Sea Cliffs|cliff","Bờ biển Phía Bắc|North Shore|beach","Vịnh Cá mập|Shark Bay|bay",
+"Đảo San hô|Coral Island|island","Bến tàu Phía Bắc|North Dock|port","Hang Biển|Sea Cave|cave","Bãi Cát Trắng|White Sand Beach|beach","Mũi Đá|Rocky Point|cape",
+"Trung tâm Đổi mới|Innovation Center|landmark","Phòng Lab Phôi|Embryonics Lab|laboratory","Phòng Điều khiển|Control Room|landmark","Khu Lưu trữ DNA|DNA Storage|laboratory","Phòng Nuôi ấp|Hatchery|laboratory",
+"Trạm Nghiên cứu|Research Station|station","Phòng Thí nghiệm Di truyền|Genetics Lab|laboratory","Khu Cách ly|Quarantine Zone|landmark","Kho Hóa thạch|Fossil Storage|landmark","Trạm Y tế Khủng long|Dinosaur Veterinary Station|station",
+"Đảo Isla Muerta|Isla Muerta|island","Đảo Isla Matanceros|Isla Matanceros|island","Đảo Isla Tacaño|Isla Tacaño|island","Đảo Isla Pena|Isla Pena|island","Hang Hổ phách|Amber Mine|cave",
+"Mỏ Hổ phách|Amber Quarry|landmark","Thác Nước|Waterfall|waterfall","Hang Khủng long|Dinosaur Cave|cave","Di tích Cổ|Ancient Ruins|ruins","Đền Cổ|Ancient Temple|temple",
+"Hồ Nước xanh|Blue Lagoon|lake","Thung lũng Ẩn|Hidden Valley|valley","Đỉnh Núi lửa Tắt|Dormant Volcano Peak|peak","Bãi Trứng|Egg Beach|beach","Khu Bảo tồn Khủng long|Dinosaur Sanctuary|field"
+];
+const JURASSIC_SCENES = JURASSIC_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const ICEAGE_SCENE_RAW = [
+"Thung lũng bầy thú|Herd Valley|valley","Nơi trú ẩn của bầy thú|Herd Shelter|landmark","Đồng cỏ băng giá|Frozen Meadow|field","Đồi tuyết trắng|Snowy Hills|snow","Bãi hạt dẻ|Acorn Field|field",
+"Đường mòn băng giá|Frozen Trail|street","Thung lũng hoa tuyết|Snowflake Valley|valley","Bãi đá băng|Ice Boulder Field|rocks","Thung lũng gió bấc|Northwind Valley|valley","Nơi bầy thú qua đông|Wintering Grounds|landmark",
+"Sông băng lớn|Great Glacier|glacier","Hồ băng xanh|Blue Ice Lake|lake","Dòng sông băng tan|Melting Glacier River|glacier","Hồ băng vỡ|Cracked Ice Lake|lake","Thác băng|Frozen Waterfall|waterfall",
+"Khe nứt sông băng|Glacier Crevasse|glacier","Đập băng tan|Meltdown Ice Dam|landmark","Vũng băng tan|Meltwater Pool|lagoon","Sông băng trôi|Drifting Glacier Stream|glacier","Hồ băng đêm cực quang|Aurora Ice Lake|lake",
+"Hang băng lớn|Great Ice Cave|cave","Hang tranh đá cổ|Ancient Cave Paintings|cave","Hang pha lê băng|Crystal Ice Cave|cave","Hang băng xanh|Blue Ice Grotto|cave","Hang động băng giá|Frozen Cavern|cave",
+"Hang gia đình Sid|Sid's Family Cave|cave","Hang voi ma mút|Mammoth Cave|cave","Hang băng pha lê tím|Purple Crystal Ice Cave|cave","Hang băng dưới sông băng|Subglacial Ice Cave|glacier","Hang băng ánh sáng|Ice Light Cave|cave",
+"Đỉnh Half-Peak|Half-Peak Mountain|peak","Đèo sông băng|Glacier Pass|glacier","Vách đá băng|Ice Cliff|cliff","Núi tuyết trắng|Snowcapped Mountain|mountain","Đỉnh băng giá|Frozen Summit|peak",
+"Dãy núi băng|Ice Mountain Range|mountain","Vách đá tuyết|Snow Cliff|cliff","Đỉnh núi tuyết đêm|Snowy Night Peak|peak","Sườn núi băng|Icy Mountainside|mountain","Vực thẳm tử thần|Chasm of Death|canyon",
+"Rừng lá kim tuyết|Snowy Pine Forest|forest","Rừng thông băng giá|Frozen Pinewood|forest","Đồng cỏ tuyết|Snowy Grassland|field","Rừng bạch dương tuyết|Snowy Birch Forest|forest","Bãi cỏ voi ma mút|Mammoth Grazing Field|field",
+"Rừng tuyết đêm|Snowy Night Forest|forest","Rừng lá kim già|Old Pine Forest|forest","Đồng cỏ hoa băng|Ice Flower Meadow|field","Rừng thông ven hồ băng|Lakeside Pine Forest|lake","Bãi tuyết rừng thông|Pine Snow Clearing|forest",
+"Biển băng|Frozen Sea|bay","Đảo băng trôi|Drifting Ice Island|island","Tảng băng trôi của Manny|Manny's Iceberg Raft|landmark","Bờ biển băng|Icy Shore|beach","Vịnh băng trôi|Iceberg Bay|bay",
+"Đảo Siren|Siren Island|island","Tàu băng hải tặc|Pirate Ice Ship|landmark","Biển băng đêm|Frozen Night Sea|bay","Vách băng biển|Sea Ice Cliff|cliff","Đảo băng nhỏ|Small Ice Floe|island",
+"Suối nước nóng|Hot Springs|river","Mạch nước phun|Geyser Field|landmark","Hồ nước nóng|Hot Spring Pool|lake","Suối khoáng nóng|Thermal Spring|river","Vũng bùn nóng|Hot Mud Pool|lagoon",
+"Thác nước nóng|Hot Waterfall|waterfall","Suối nước nóng đêm|Night Hot Spring|river","Mạch phun hơi|Steam Vent|landmark","Hồ suối nóng ven rừng|Forest Hot Spring|lake","Suối nước nóng băng tuyết|Snowy Hot Spring|river",
+"Thế giới khủng long|Dinosaur World|landmark","Thác dung nham|Lava Falls|waterfall","Đĩa đá khốn khổ|Plates of Woe|rocks","Tổ khủng long|Dinosaur Nesting Grounds|landmark","Rừng nhiệt đới ngầm|Underground Jungle|forest",
+"Hang dung nham|Lava Cave|cave","Sông dung nham|Lava River|river","Vách đá khủng long|Dinosaur Cliff|cliff","Thung lũng khủng long|Dinosaur Valley|valley","Cửa hang thế giới ngầm|Dino World Entrance|cave",
+"Geotopia|Geotopia|landmark","Hang pha lê Geotopia|Geotopia Crystal Cave|cave","Thác pha lê|Crystal Falls|waterfall","Hố thiên thạch|Meteor Crater|landmark","Nơi thiên thạch rơi|Meteor Impact Site|landmark",
+"Núi pha lê|Crystal Mountain|mountain","Đồng pha lê|Crystal Field|field","Hồ pha lê|Crystal Lake|lake","Vườn pha lê Geotopia|Geotopia Crystal Garden|garden","Bầu trời thiên thạch|Meteor Sky|landmark",
+"Vùng đất mới|New Land|landmark","Bờ biển vùng đất mới|New Land Shore|beach","Cầu đất liền|Land Bridge|bridge","Đại dương băng|Icy Ocean|bay","Bãi biển băng giá|Frozen Beach|beach",
+"Vịnh đất mới|New Land Bay|bay","Rừng ven biển mới|New Coastal Forest|forest","Đồng cỏ đất mới|New Land Meadow|field","Đỉnh đồi đất mới|New Land Hilltop|peak","Nơi bầy thú định cư|Herd's New Home|landmark"
+];
+const ICEAGE_SCENES = ICEAGE_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const GREEK_SCENE_RAW = [
+"Đỉnh Olympus|Mount Olympus Peak|peak","Ngai vàng Zeus|Throne of Zeus|palace","Đại sảnh các vị thần|Hall of the Gods|palace","Vườn hoa Olympus|Olympus Flower Garden|garden","Suối tiên Olympus|Olympus Spring|river",
+"Cổng mây Olympus|Cloud Gate of Olympus|landmark","Đền Zeus trên đỉnh|Temple of Zeus on the Peak|temple","Bàn tiệc thần|Gods' Feast Table|landmark","Thung lũng Olympus|Olympus Valley|valley","Đỉnh Olympus lúc bình minh|Olympus Peak at Dawn|peak",
+"Đền Parthenon|Parthenon|temple","Đền Delphi|Temple of Apollo at Delphi|temple","Đền Olympia|Temple of Zeus at Olympia|temple","Đền Artemis ở Ephesus|Temple of Artemis|temple","Đền Erechtheion|Erechtheion|temple",
+"Đền Hephaestus|Temple of Hephaestus|temple","Đền Poseidon ở Sounion|Temple of Poseidon at Sounion|temple","Đền Hera ở Samos|Temple of Hera|temple","Đền Apollo ở Delos|Temple of Apollo at Delos|temple","Thánh địa Dodona|Sanctuary of Dodona|shrine",
+"Đảo Crete|Island of Crete|island","Đảo Santorini|Santorini|island","Đảo Delos|Island of Delos|island","Đảo Naxos|Island of Naxos|island","Đảo Ithaca|Ithaca|island",
+"Đảo Corfu|Corfu|island","Đảo Rhodes|Rhodes|island","Đảo Lesbos|Lesbos|island","Bãi biển Aegean|Aegean Beach|beach","Vịnh biển xanh|Blue Aegean Bay|bay",
+"Thành Athens|Ancient Athens|city","Thành Sparta|Sparta|city","Thành Corinth|Corinth|city","Thành Troy|Troy|city","Thành Thebes|Thebes|city",
+"Thành Mycenae|Mycenae|city","Thành Argos|Argos|city","Quảng trường Agora|Agora Square|plaza","Đấu trường Olympia|Olympia Stadium|arena","Cảng Piraeus|Port of Piraeus|port",
+"Mê cung Minotaur|Labyrinth of the Minotaur|maze","Hang Minotaur|Minotaur's Cave|cave","Hang Zeus ở Crete|Cave of Zeus|cave","Hang Oracle ở Delphi|Oracle's Cave|cave","Hang Sibyl|Sibyl's Cave|cave",
+"Cửa địa ngục Tartarus|Gates of Tartarus|landmark","Hang Cyclops|Cyclops' Cave|cave","Hang Medusa|Medusa's Lair|cave","Hang động biển|Sea Cave|cave","Hang pha lê Olympus|Olympus Crystal Cave|cave",
+"Sông Styx|River Styx|river","Sông Acheron|River Acheron|river","Sông Lethe|River Lethe|river","Cánh đồng Asphodel|Asphodel Fields|field","Cánh đồng Elysium|Elysian Fields|field",
+"Cổng Hades|Gates of Hades|landmark","Cung điện Hades|Palace of Hades|palace","Sông Phlegethon|River Phlegethon|river","Hồ Avernus|Lake Avernus|lake","Đồng cỏ địa ngục|Underworld Meadow|field",
+"Núi Parnassus|Mount Parnassus|mountain","Rừng Dodona|Dodona Forest|forest","Núi Pelion|Mount Pelion|mountain","Rừng Nemea|Nemean Forest|forest","Núi Ida|Mount Ida|mountain",
+"Thung lũng Tempe|Vale of Tempe|valley","Rừng Arcadia|Arcadia Forest|forest","Núi Taygetus|Mount Taygetus|mountain","Đồng cỏ Arcadia|Arcadian Meadow|field","Suối Castalia|Castalian Spring|river",
+"Biển Siren|Sea of the Sirens|bay","Đảo Circe|Isle of Circe|island","Eo biển Scylla và Charybdis|Strait of Scylla and Charybdis|bay","Đảo Calypso|Isle of Calypso|island","Đảo Aeolus|Isle of Aeolus|island",
+"Biển quái vật Cetus|Sea of Cetus|bay","Vịnh Corinth|Gulf of Corinth|bay","Đảo Phaiacia|Isle of the Phaeacians|island","Bãi đá Siren|Siren Rocks|rocks","Biển Aegean lúc hoàng hôn|Aegean Sea at Sunset|bay",
+"Vườn Hesperides|Garden of the Hesperides|garden","Vườn Olympus|Olympus Garden|garden","Cây táo vàng|Golden Apple Tree|landmark","Vườn nho Dionysus|Vineyard of Dionysus|garden","Đảo vàng|Golden Isle|island",
+"Vườn hoa hồng Aphrodite|Rose Garden of Aphrodite|garden","Suối tiên Aphrodite|Fountain of Aphrodite|river","Đài phun nước Olympus|Olympus Fountain|waterfall","Vườn ô-liu Athena|Olive Grove of Athena|garden","Đền thờ tình yêu|Temple of Love|temple",
+"Đèo Thermopylae|Thermopylae Pass|canyon","Đồng Marathon|Marathon Plain|field","Đồng bằng Troy|Plains of Troy|field","Bãi chiến trường Plataea|Battlefield of Plataea|landmark","Đồi Salamis|Salamis Hill|landmark",
+"Tường thành Troy|Walls of Troy|city","Cổng Sư tử Mycenae|Lion Gate of Mycenae|landmark","Đấu trường Nemea|Nemea Stadium|arena","Đền thờ chiến thắng|Temple of Victory|temple","Hoàng hôn Olympus|Sunset over Olympus|landmark"
+];
+const GREEK_SCENES = GREEK_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const EGYPT_SCENE_RAW = [
+"Kim tự tháp lớn Khufu|Great Pyramid of Khufu|pyramid","Kim tự tháp Khafre|Pyramid of Khafre|pyramid","Kim tự tháp Menkaure|Pyramid of Menkaure|pyramid","Tượng Nhân sư lớn|Great Sphinx of Giza|statue","Đền Thung lũng Khafre|Valley Temple of Khafre|temple",
+"Hố thuyền mặt trời|Solar Boat Pit|landmark","Đường đắp cao Giza|Giza Causeway|street","Nghĩa địa phía Tây Giza|Giza Western Cemetery|tomb","Làng công nhân Giza|Giza Workers' Village|village","Kim tự tháp Hoàng hậu|Queens' Pyramids|pyramid",
+"Khúc quanh sông Nile|Nile River Bend|river","Đầm sậy châu thổ Nile|Nile Delta Papyrus Marsh|lagoon","Bến thuyền buồm Nile|Nile Felucca Harbor|port","Đồng lúa ven Nile|Nile Riverside Fields|field","Hồ sen Nile|Nile Lotus Pond|lake",
+"Kênh đào Nile cổ|Ancient Nile Canal|river","Bờ sông Nile lúc bình minh|Nile Shore at Dawn|river","Thác ghềnh Nile|Nile Cataract Rapids|waterfall","Làng chài ven Nile|Nile Fishing Village|village","Cánh đồng lúa mì Nile|Nile Wheat Fields|field",
+"Đại sảnh cột Karnak|Great Hypostyle Hall|palace","Cặp tháp nhọn Karnak|Karnak Obelisks|tower","Hồ thiêng Karnak|Karnak Sacred Lake|lake","Đại lộ Nhân sư|Avenue of Sphinxes|street","Đền Luxor|Luxor Temple|temple",
+"Hàng cột đền Luxor|Luxor Temple Colonnade|temple","Cổng tháp đền Luxor|Luxor Temple Pylon|temple","Điện thờ Amun|Sanctuary of Amun|shrine","Đền Khonsu|Temple of Khonsu|temple","Cổng vào Karnak|Karnak Entrance Pylon|landmark",
+"Lối vào lăng Tutankhamun|Tomb of Tutankhamun Entrance|tomb","Lăng Seti I|Tomb of Seti I|tomb","Lăng Ramses V & VI|Tomb of Ramses V and VI|tomb","Làng thợ Deir el-Medina|Deir el-Medina Village|village","Đền Hatshepsut|Temple of Hatshepsut|temple",
+"Hai tượng Memnon|Colossi of Memnon|statue","Ramesseum|Ramesseum|temple","Đền Medinet Habu|Medinet Habu Temple|temple","Thung lũng các Hoàng hậu|Valley of the Queens|valley","Vách đá Deir el-Bahari|Deir el-Bahari Cliffs|cliff",
+"Đền lớn Abu Simbel|Great Temple of Abu Simbel|temple","Đền nhỏ Nefertari|Small Temple of Nefertari|temple","Bờ hồ Nasser|Lake Nasser Shore|lake","Đền Kalabsha|Temple of Kalabsha|temple","Đền Beit el-Wali|Beit el-Wali Temple|temple",
+"Đền Amada|Temple of Amada|temple","Đền Wadi es-Sebua|Wadi es-Sebua Temple|temple","Vách đá sa thạch Nubia|Nubian Sandstone Cliffs|cliff","Làng Nubia cổ|Ancient Nubian Village|village","Đền Dakka|Temple of Dakka|temple",
+"Ốc đảo Siwa|Siwa Oasis|desert","Ốc đảo Bahariya|Bahariya Oasis|desert","Sa mạc Trắng|White Desert|desert","Sa mạc Đen|Black Desert|desert","Cồn cát Sahara|Sahara Sand Dunes|dunes",
+"Đường đoàn lạc đà sa mạc|Desert Caravan Route|desert","Rừng cọ ốc đảo|Oasis Palm Grove|forest","Suối nước sa mạc|Desert Spring|desert","Khối đá sa thạch sa mạc|Desert Sandstone Formations|desert","Sa mạc đêm đầy sao|Starry Desert Night|desert",
+"Đền Isis Philae|Temple of Isis, Philae|temple","Kiosk của Trajan|Kiosk of Trajan|landmark","Mỏ đá granite Aswan|Aswan Granite Quarries|rocks","Đảo Elephantine|Elephantine Island|island","Tháp nhọn chưa hoàn thành|Unfinished Obelisk|tower",
+"Thác ghềnh Aswan|Aswan Cataract|waterfall","Đảo Sehel|Sehel Island|island","Cột đo mực nước Nile|Nilometer|landmark","Đền Hathor Philae|Hathor Temple, Philae|temple","Cảng cổ Aswan|Ancient Aswan Harbor|port",
+"Kim tự tháp bậc thang Saqqara|Step Pyramid of Saqqara|pyramid","Tàn tích Memphis|Ruins of Memphis|ruins","Kim tự tháp cong Dahshur|Bent Pyramid of Dahshur|pyramid","Kim tự tháp Đỏ|Red Pyramid|pyramid","Kim tự tháp Meidum|Meidum Pyramid|pyramid",
+"Đền Seti I Abydos|Temple of Seti I, Abydos|temple","Đền Hathor Dendera|Temple of Hathor, Dendera|temple","Thành Tanis|Tanis|city","Thành Bubastis|Bubastis|city","Mê cung Hawara|Labyrinth of Hawara|maze",
+"Bờ san hô Biển Đỏ|Red Sea Coral Shore|bay","Cảng cổ Biển Đỏ|Ancient Red Sea Port|port","Wadi Hammamat|Wadi Hammamat|valley","Mỏ đá Mons Claudianus|Mons Claudianus Quarry|rocks","Cảng Berenike|Berenike Port|port",
+"Rạn san hô Biển Đỏ|Red Sea Coral Reef|reef","Đồi cát ven biển|Coastal Sand Dunes|dunes","Núi Sinai|Mount Sinai|mountain","Ốc đảo Wadi Feiran|Wadi Feiran Oasis|desert","Bến thuyền Biển Đỏ|Red Sea Harbor|port",
+"Đền Edfu|Temple of Edfu|temple","Đền Kom Ombo|Temple of Kom Ombo|temple","Đền Esna|Temple of Esna|temple","Trần nhà chiêm tinh Dendera|Dendera Zodiac Ceiling|landmark","Kim tự tháp lớn lúc hoàng hôn|Great Pyramid at Sunset|pyramid",
+"Tượng Nhân sư lúc bình minh|Sphinx at Dawn|statue","Đền Abu Simbel lúc bình minh|Abu Simbel at Sunrise|temple","Sông Nile lúc hoàng hôn|Nile at Sunset|river","Sa mạc vàng lúc hoàng hôn|Golden Desert at Sunset|desert","Bầu trời sao trên kim tự tháp|Starry Sky over the Pyramids|pyramid"
+];
+const EGYPT_SCENES = EGYPT_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const WALLE_SCENE_RAW = [
+"Tháp khối rác nén|Trash Cube Towers|tower","Bãi rác vô tận|Endless Junkyard|landmark","Núi ti-vi cũ|Old Television Mountain|mountain","Đống xe hơi gỉ|Rusted Car Pile|landmark","Cầu vượt sập|Collapsed Highway Overpass|bridge",
+"Trạm xăng bỏ hoang|Abandoned Gas Station|station","Siêu thị bỏ hoang|Abandoned Supermarket|market","Bãi phế liệu kim loại|Scrap Metal Yard|landmark","Sân vận động bỏ hoang|Abandoned Stadium|arena","Biển quảng cáo BnL khổng lồ|Giant BnL Billboard|landmark",
+"Đường phố thành phố chết|Dead City Street|city","Tòa nhà chọc trời đổ nát|Ruined Skyscraper|ruins","Cầu thành phố gãy|Broken City Bridge|bridge","Công viên khô cằn|Parched City Park|park","Ga tàu điện bỏ hoang|Abandoned Metro Station|station",
+"Bãi đỗ xe bỏ hoang|Abandoned Parking Lot|landmark","Nhà máy bỏ hoang|Abandoned Factory|landmark","Thư viện bỏ hoang|Abandoned Library|landmark","Bệnh viện bỏ hoang|Abandoned Hospital|landmark","Quảng trường thành phố chết|Dead City Square|plaza",
+"Xe tải nhà Wall-E|Wall-E's Truck Home|landmark","Kệ đồ lưu niệm của Wall-E|Wall-E's Souvenir Shelf|landmark","Trạm sạc năng lượng mặt trời|Solar Charging Station|station","Cánh đồng tua-bin gió|Wind Turbine Field|field","Bếp lửa trại của Wall-E|Wall-E's Campfire|landmark",
+"Hộp nhạc Wall-E|Wall-E's Music Box|landmark","Sân thượng xe tải lúc hoàng hôn|Truck Rooftop at Sunset|landmark","Gara sửa chữa của Wall-E|Wall-E's Repair Garage|landmark","Bãi đất trống trước xe tải|Open Lot before the Truck|landmark","Đêm sao trên bãi rác|Starry Night over the Junkyard|landmark",
+"Thân tàu Axiom ngoài không gian|Axiom Hull in Space|landmark","Khoang lái Axiom|Axiom Bridge|landmark","Ghế thuyền trưởng|Captain's Chair|landmark","Cửa sập rác Axiom|Axiom Trash Airlock|landmark","Khoang thoát hiểm|Escape Pods Bay|landmark",
+"Đài quan sát Axiom|Axiom Observation Deck|observatory","Vòng neo tàu Axiom|Axiom Docking Ring|landmark","Ăng-ten liên lạc Axiom|Axiom Communication Antenna|tower","Động cơ phản lực Axiom|Axiom Thrusters|landmark","Boong ngoài Axiom lúc bình minh vũ trụ|Axiom Outer Deck at Space Dawn|landmark",
+"Đại lộ ghế bay|Hoverchair Promenade|street","Khu ẩm thực Axiom|Axiom Food Court|market","Trung tâm mua sắm Axiom|Axiom Shopping Mall|market","Làn ghế bay|Hoverchair Lanes|landmark","Khu vực trẻ em Axiom|Axiom Childcare Center|landmark",
+"Phòng y tế Axiom|Axiom Medical Bay|laboratory","Hành lang hành khách|Passenger Corridor|landmark","Phòng chiếu phim Axiom|Axiom Cinema|theater","Sảnh chờ Axiom|Axiom Waiting Lounge|plaza","Ban công nhìn ra vũ trụ|Space-View Balcony|landmark",
+"Nhà kính Axiom|Axiom Greenhouse|garden","Cây non trong nhà kính|The Plant in the Greenhouse|garden","Vườn rau Axiom|Axiom Vegetable Garden|garden","Vườn hoa Axiom|Axiom Flower Garden|garden","Thác nước trong nhà kính|Greenhouse Waterfall|garden",
+"Hồ cá Axiom|Axiom Fish Pond|lake","Khu ươm mầm|Seedling Nursery|garden","Vườn treo Axiom|Axiom Hanging Garden|garden","Đồng cỏ nhân tạo|Artificial Meadow|field","Nhà kính lúc bình minh|Greenhouse at Dawn|garden",
+"Khoang robot EVE|EVE Robot Bay|laboratory","Khoang robot M-O|M-O Cleaning Bay|laboratory","Xưởng sửa robot|Robot Repair Workshop|laboratory","Trạm sạc robot|Robot Charging Station|station","Kho hàng Axiom|Axiom Cargo Hold|landmark",
+"Phòng máy Axiom|Axiom Engine Room|laboratory","Hệ thống tái chế Axiom|Axiom Recycling System|landmark","Khoang điều khiển AUTO|AUTO Control Room|laboratory","Băng chuyền rác|Trash Conveyor Belt|landmark","Thang máy Axiom|Axiom Elevator Shaft|cave",
+"Hồ bơi Axiom|Axiom Swimming Pool|lake","Bể sục Axiom|Axiom Hot Tub|landmark","Khu trượt nước|Axiom Water Slide|waterfall","Sân golf Axiom|Axiom Golf Course|field","Sân tennis Axiom|Axiom Tennis Court|field",
+"Rạp hát Axiom|Axiom Theater|theater","Phòng trò chơi Axiom|Axiom Game Room|landmark","Quán cà phê trên cao|Axiom Sky Café|market","Sân thượng ngắm sao|Axiom Stargazing Deck|landmark","Hồ bơi lúc hoàng hôn nhân tạo|Pool at Artificial Sunset|lake",
+"Trái Đất nhìn từ Axiom|Earth from the Axiom|landmark","Vành đai vệ tinh|Satellite Belt|landmark","Trạm vũ trụ cũ|Old Space Station|station","Mưa sao băng|Meteor Shower|landmark","Tinh vân xa|Distant Nebula|landmark",
+"Mặt trăng nhìn từ Axiom|The Moon from the Axiom|landmark","Vành đai tiểu hành tinh|Asteroid Belt|landmark","Cực quang vũ trụ|Space Aurora|landmark","Trạm tiếp nhiên liệu|Refueling Station|station","Đường về Trái Đất|The Way Home to Earth|street",
+"Cây non mọc trên Trái Đất|The Plant on Earth|landmark","Trái Đất hồi sinh|Earth Reborn|landmark","Bãi biển mới|New Beach|beach","Rừng non mọc lại|Young Forest Regrown|forest","Suối nước trong|Clear Spring|river",
+"Đồng hoa dại|Wildflower Field|field","Thung lũng xanh|Green Valley|valley","Hoàng hôn trên Trái Đất mới|Sunset over the New Earth|landmark","Bầu trời sao trên Trái Đất mới|Starry Sky over the New Earth|landmark","Bình minh trên Trái Đất hồi sinh|Dawn over the Reborn Earth|landmark"
+];
+const WALLE_SCENES = WALLE_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const WILDWEST_SCENE_RAW = [
+"Thung lũng Monument|Monument Valley|valley","Cặp đá Mitten Buttes|Mitten Buttes|rocks","Đá Three Sisters|Three Sisters|rocks","Đá đỏ Sedona|Red Rocks of Sedona|rocks","Thung lũng đá đỏ|Red Rock Valley|valley",
+"Hẻm đá Antelope|Antelope Canyon|canyon","Vách đá đỏ|Red Cliff Wall|cliff","Cầu đá tự nhiên|Natural Stone Arch|bridge","Đồi đá sa thạch|Sandstone Hills|rocks","Thung lũng Monument lúc hoàng hôn|Monument Valley at Sunset|valley",
+"Hẻm núi Grand Canyon|Grand Canyon|canyon","Sông Colorado|Colorado River|river","Cầu treo sông Colorado|Colorado River Suspension Bridge|bridge","Vách đá Grand Canyon|Grand Canyon Cliff|cliff","Thác Havasu|Havasu Falls|waterfall",
+"Bờ sông Colorado lúc bình minh|Colorado River at Dawn|river","Hẻm núi Horseshoe Bend|Horseshoe Bend|canyon","Ghềnh sông Colorado|Colorado River Rapids|river","Bến thuyền sông Colorado|Colorado River Boat Landing|river","Thung lũng sông Colorado|Colorado River Valley|valley",
+"Thị trấn Tombstone|Tombstone|city","Quán saloon|Saloon|landmark","Phố chính thị trấn cao bồi|Cowboy Town Main Street|city","Cửa hàng tổng hợp|General Store|market","Nhà tù thị trấn|Town Jail|prison",
+"Ngân hàng thị trấn|Town Bank|city","Khách sạn thị trấn|Town Hotel|city","Tiệm rèn|Blacksmith Shop|market","Nhà thờ thị trấn|Town Church|shrine","Quảng trường thị trấn|Town Square|plaza",
+"Nhà ga xe lửa|Train Station|station","Đường sắt xuyên lục địa|Transcontinental Railroad|station","Cầu cạn đường sắt|Railroad Trestle Bridge|station","Đầu máy hơi nước|Steam Locomotive|landmark","Ga Promontory Summit|Promontory Summit Station|station",
+"Kho than nhà ga|Coal Depot|station","Tháp nước ga xe lửa|Water Tower|station","Bến ga lúc hoàng hôn|Station at Sunset|station","Đường ray qua sa mạc|Desert Railroad|station","Nhà kho ga xe lửa|Railway Warehouse|station",
+"Mỏ vàng|Gold Mine|landmark","Thị trấn ma Bodie|Bodie Ghost Town|city","Mỏ vàng bỏ hoang|Abandoned Gold Mine|landmark","Thị trấn ma Calico|Calico Ghost Town|city","Giếng mỏ vàng|Mine Shaft|landmark",
+"Trại đào vàng|Gold Rush Camp|landmark","Sông đãi vàng|Gold Panning River|river","Thị trấn ma Rhyolite|Rhyolite Ghost Town|city","Lò rèn mỏ vàng|Mine Blacksmith|landmark","Đồi mỏ vàng lúc hoàng hôn|Gold Mine Hills at Sunset|landmark",
+"Sa mạc Mojave|Mojave Desert|desert","Thung lũng Chết|Death Valley|valley","Ốc đảo sa mạc|Desert Oasis|desert","Cồn cát sa mạc|Desert Sand Dunes|dunes","Sa mạc đêm đầy sao|Starry Desert Night|desert",
+"Đường mòn sa mạc|Desert Trail|desert","Suối nước sa mạc|Desert Spring|desert","Đá sa thạch sa mạc|Desert Sandstone Formations|desert","Sa mạc lúc bình minh|Desert at Dawn|desert","Hồ muối sa mạc|Desert Salt Lake|lake",
+"Hẻm núi Bryce|Bryce Canyon|canyon","Cầu gỗ qua hẻm núi|Wooden Canyon Bridge|bridge","Hẻm núi Zion|Zion Canyon|canyon","Cầu gỗ bắc qua sông|Wooden River Bridge|bridge","Vách đá hẻm núi|Canyon Cliff Wall|canyon",
+"Cầu gỗ cũ|Old Wooden Bridge|bridge","Hẻm núi Palo Duro|Palo Duro Canyon|canyon","Thác trong hẻm núi|Canyon Waterfall|waterfall","Đường mòn hẻm núi|Canyon Trail|canyon","Hẻm núi lúc hoàng hôn|Canyon at Sunset|canyon",
+"Đồn điền bông|Cotton Plantation|field","Trang trại bò|Cattle Ranch|field","Chuồng ngựa|Horse Stable|landmark","Kho thóc|Barn|landmark","Đồng cỏ khô|Hay Fields|field",
+"Giếng dầu|Oil Well|landmark","Vườn cây ăn quả|Orchard|garden","Hàng rào trang trại|Ranch Fence|field","Nhà gỗ trang trại|Ranch House|field","Đồng cỏ lúc hoàng hôn|Prairie at Sunset|field",
+"Rừng xương rồng Saguaro|Saguaro Cactus Forest|forest","Đồi xương rồng|Cactus Hills|landmark","Xương rồng khổng lồ|Giant Saguaro|landmark","Rừng xương rồng lúc hoàng hôn|Cactus Forest at Sunset|forest","Đồi cỏ khô|Hay Hills|field",
+"Núi đá sa mạc|Desert Mountains|mountain","Thung lũng xương rồng|Cactus Valley|valley","Đồi cát ven núi|Sand Hills|dunes","Rừng cây bách xù|Juniper Forest|forest","Đỉnh núi sa mạc|Desert Mountain Peak|peak",
+"Sông Rio Grande|Rio Grande|river","Thung lũng Rio Grande|Rio Grande Valley|valley","Thị trấn cao bồi lúc bình minh|Cowboy Town at Dawn|city","Sa mạc lúc hoàng hôn|Desert at Sunset|desert","Hẻm núi lúc bình minh|Canyon at Dawn|canyon",
+"Rừng xương rồng lúc bình minh|Cactus Forest at Dawn|forest","Ga xe lửa lúc bình minh|Station at Dawn|station","Thung lũng Monument lúc bình minh|Monument Valley at Dawn|valley","Sông Colorado lúc hoàng hôn|Colorado River at Sunset|river","Bầu trời sao trên sa mạc|Starry Sky over the Desert|desert"
+];
+const WILDWEST_SCENES = WILDWEST_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
+const BACKROOMS_SCENE_RAW = [
+"Phòng vàng vô tận|Endless Yellow Rooms|landmark","Hành lang vàng dài|Long Yellow Hallway|landmark","Góc phòng vàng|Yellow Room Corner|landmark","Trần nhà ẩm mốc|Damp Ceiling|landmark","Thảm ướt lấp lánh|Wet Carpet Shine|landmark",
+"Cửa vàng đóng kín|Closed Yellow Door|landmark","Phòng vàng trống rỗng|Empty Yellow Room|landmark","Lối rẽ hành lang vàng|Yellow Hallway Turn|landmark","Đèn huỳnh quang cháy|Burning Fluorescent Light|landmark","Vết cào trên tường vàng|Scratch Marks on Yellow Wall|landmark",
+"Nhà kho bê tông tối|Dark Concrete Warehouse|landmark","Hành lang bê tông dài|Long Concrete Hallway|landmark","Bãi đỗ xe trống|Empty Parking Garage|landmark","Trung tâm thương mại bỏ hoang|Abandoned Shopping Mall|market","Cầu thang bê tông tối|Dark Concrete Stairwell|landmark",
+"Phòng máy tối|Dark Machine Room|laboratory","Hành lang kho hàng|Storage Corridor|landmark","Cửa cuốn sắt đóng|Closed Metal Shutter|landmark","Phòng chứa đồ bỏ hoang|Abandoned Storage Room|landmark","Lối thoát hiểm tối|Dark Emergency Exit|landmark",
+"Hành lang ống nước nóng|Hot Pipe Hallway|landmark","Phòng lò hơi|Boiler Room|landmark","Đường ống chằng chịt|Tangled Pipes|landmark","Trạm điện tối|Dark Electrical Station|laboratory","Bảng điện cũ|Old Electrical Panel|landmark",
+"Hành lang dây cáp|Cable Hallway|landmark","Phòng máy phát điện|Generator Room|laboratory","Cầu thang kim loại nóng|Hot Metal Staircase|landmark","Hành lang hơi nước|Steam Hallway|landmark","Cửa kim loại rỉ|Rusted Metal Door|landmark",
+"Hành lang cửa sổ|Window Hallway|landmark","Phòng cửa sổ lớn|Big Window Room|landmark","Cầu thang cửa sổ|Window Staircase|landmark","Ban công nhìn ra đồi|Balcony Overlooking Hills|landmark","Đồi cỏ vô tận|Endless Grass Hills|field",
+"Cây đơn độc trên đồi|Lonely Tree on the Hill|landmark","Hồ nước trên đồi|Hilltop Pond|lake","Con đường mòn qua đồi|Trail Through the Hills|street","Mặt trời giả trên đồi|False Sun over the Hills|landmark","Hoàng hôn trên đồi|Sunset over the Hills|landmark",
+"Biển nước vô tận|Endless Water Sea|bay","Mặt nước phẳng lặng|Still Water Surface|lake","Cột trụ giữa biển|Pillar in the Sea|bay","Bầu trời trên biển nước|Sky over the Water Sea|bay","Hành lang cửa vô tận|Endless Door Corridor|landmark",
+"Trung tâm Hub|The Hub Center|landmark","Cửa ra vào vô số|Countless Doors|landmark","Sảnh trung chuyển|Transit Hall|plaza","Cầu thang lên Hub|Staircase to the Hub|landmark","Cửa thoát hiểm sáng|Bright Exit Door|landmark",
+"Hành lang Site-19|Site-19 Corridor|landmark","Phòng thí nghiệm trắng|White Laboratory|laboratory","Thang máy Site-19|Site-19 Elevator|cave","Cầu thang vô tận|Endless Stairwell|landmark","Phòng quan sát|Observation Room|laboratory",
+"Phòng khử trùng|Decontamination Chamber|laboratory","Kho lưu trữ hồ sơ|Archive Storage|landmark","Phòng họp bỏ trống|Empty Meeting Room|landmark","Hành lang an ninh|Security Corridor|landmark","Cửa thép an ninh|Security Steel Door|landmark",
+"Buồng giam SCP-173|SCP-173 Containment Cell|prison","Buồng giam SCP-096|SCP-096 Containment Cell|prison","Buồng giam SCP-049|SCP-049 Containment Cell|prison","Buồng giam SCP-682|SCP-682 Containment Cell|prison","Buồng giam SCP-106|SCP-106 Containment Cell|prison",
+"Buồng giam SCP-079|SCP-079 Containment Cell|prison","Buồng giam SCP-999|SCP-999 Containment Cell|prison","Buồng giam SCP-914|SCP-914 Containment Cell|prison","Buồng giam SCP-294|SCP-294 Containment Cell|prison","Cầu thang SCP-087|SCP-087 Stairwell|landmark",
+"Hồ bơi trong nhà|Indoor Poolrooms|lake","Hồ bơi trắng vô tận|Endless White Pools|lake","Phòng thay đồ hồ bơi|Pool Changing Room|lake","Hành lang hồ bơi|Pool Corridor|lake","Văn phòng bỏ hoang|Abandoned Office|landmark",
+"Phòng họp văn phòng|Office Meeting Room|landmark","Hành lang văn phòng tối|Dark Office Corridor|landmark","Khách sạn Terror|Terror Hotel|hotel","Phòng khách sạn bỏ trống|Empty Hotel Room|hotel","Sảnh khách sạn tối|Dark Hotel Lobby|hotel",
+"Bóng tối Level 6|Level 6 Darkness|landmark","Biển Level 7|Level 7 Ocean|bay","Hang động Level 8|Level 8 Cave System|cave","Ngoại ô tối Level 9|Level 9 Darkened Suburbs|landmark","Cánh đồng lúa mì Level 10|Level 10 Wheat Field|field",
+"Thành phố vô tận Level 11|Level 11 Endless City|city","Hành lang vô tận Level 33|Level 33 Endless Halls|landmark","Đường cao tốc Level 69|Level 69 Highway|street","Nhà tiệc Level 974|Level 974 Party House|landmark","Thành phố neon Level 3999|Level 3999 Neon City|city",
+"The End - Lối Ra|The End Exit|landmark","Frontrooms - Căn Phòng Quen Thuộc|The Frontrooms|landmark","Căn cứ M.E.G. Alpha|M.E.G. Base Alpha|landmark","Cửa ra Level 0|Level 0 Exit Door|landmark","Phòng trắng vô tận|Endless White Rooms|landmark",
+"Thư viện vô tận|Endless Library|landmark","Bệnh viện bỏ hoang|Abandoned Hospital|landmark","Nhà ga bỏ hoang|Abandoned Train Station|station","Rạp chiếu phim bỏ hoang|Abandoned Cinema|theater","Bình minh sau Backrooms|Dawn After the Backrooms|landmark"
+];
+const BACKROOMS_SCENES = BACKROOMS_SCENE_RAW.map((s,i)=>{ const p=s.split("|"); return { vi:p[0], en:p[1], type:p[2], seed:i*97+13 }; });
 
 
 
@@ -1098,7 +1674,31 @@ const MAP_DEFS = [
   { id:"blackwhite", vi:"Thế Giới Đen Trắng", en:"Black & White World", price:2000, scenes:BLACKWHITE_SCENES, imgs:BLACKWHITE_SCENE_IMGS },
   { id:"crayon", vi:"Thế Giới Sáp Màu", en:"Crayon World", price:2000, scenes:CRAYON_SCENES, imgs:CRAYON_SCENE_IMGS },
   { id:"coin", vi:"Thế Giới Đồng Xu", en:"Coin World", price:2000, scenes:COIN_SCENES, imgs:COIN_SCENE_IMGS },
-  { id:"neon", vi:"Thế Giới Đèn Neon", en:"Neon World", price:2000, scenes:NEON_SCENES, imgs:NEON_SCENE_IMGS }
+  { id:"neon", vi:"Thế Giới Đèn Neon", en:"Neon World", price:2000, scenes:NEON_SCENES, imgs:NEON_SCENE_IMGS },
+  { id:"marvel", vi:"Marvel", en:"Marvel", price:2000, scenes:MARVEL_SCENES, imgs:MARVEL_SCENE_IMGS },
+  { id:"onepiece", vi:"One Piece", en:"One Piece", price:2000, scenes:ONEPIECE_SCENES, imgs:ONEPIECE_SCENE_IMGS },
+  { id:"doraemon", vi:"Doraemon", en:"Doraemon", price:2000, scenes:DORAEMON_SCENES, imgs:DORAEMON_SCENE_IMGS },
+  { id:"galaxy", vi:"Galaxy", en:"Galaxy", price:2000, scenes:GALAXY_SCENES, imgs:GALAXY_SCENE_IMGS },
+  { id:"dragonball", vi:"Dragon Ball", en:"Dragon Ball", price:2000, scenes:DRAGONBALL_SCENES, imgs:DRAGONBALL_SCENE_IMGS },
+  { id:"naruto", vi:"Naruto", en:"Naruto", price:2000, scenes:NARUTO_SCENES, imgs:NARUTO_SCENE_IMGS },
+  { id:"harrypotter", vi:"Harry Potter", en:"Harry Potter", price:2000, scenes:HARRYPOTTER_SCENES, imgs:HARRYPOTTER_SCENE_IMGS },
+  { id:"starwars", vi:"Star Wars", en:"Star Wars", price:2000, scenes:STARWARS_SCENES, imgs:STARWARS_SCENE_IMGS },
+  { id:"dc", vi:"DC", en:"DC", price:2000, scenes:DC_SCENES, imgs:DC_SCENE_IMGS },
+  { id:"genshin", vi:"Genshin Impact", en:"Genshin Impact", price:2000, scenes:GENSHIN_SCENES, imgs:GENSHIN_SCENE_IMGS },
+  { id:"minecraft", vi:"Minecraft", en:"Minecraft", price:2000, scenes:MINECRAFT_SCENES, imgs:MINECRAFT_SCENE_IMGS },
+  { id:"pandora", vi:"Pandora", en:"Pandora", price:2000, scenes:PANDORA_SCENES, imgs:PANDORA_SCENE_IMGS },
+  { id:"aot", vi:"Attack on Titan", en:"Attack on Titan", price:2000, scenes:AOT_SCENES, imgs:AOT_SCENE_IMGS },
+  { id:"onepunchman", vi:"One Punch Man", en:"One Punch Man", price:2000, scenes:ONEPUNCHMAN_SCENES, imgs:ONEPUNCHMAN_SCENE_IMGS },
+  { id:"alice", vi:"Alice in Wonderland", en:"Alice in Wonderland", price:2000, scenes:ALICE_SCENES, imgs:ALICE_SCENE_IMGS },
+  { id:"httyd", vi:"How to Train Your Dragon", en:"How to Train Your Dragon", price:2000, scenes:HTTYD_SCENES, imgs:HTTYD_SCENE_IMGS },
+  { id:"mario", vi:"Mario", en:"Mario", price:2000, scenes:MARIO_SCENES, imgs:MARIO_SCENE_IMGS },
+  { id:"jurassic", vi:"Jurassic", en:"Jurassic", price:2000, scenes:JURASSIC_SCENES, imgs:JURASSIC_SCENE_IMGS },
+  { id:"iceage", vi:"Kỷ Băng Hà", en:"Ice Age", price:2000, scenes:ICEAGE_SCENES, imgs:ICEAGE_SCENE_IMGS },
+  { id:"greek", vi:"Thần Thoại Hy Lạp", en:"Greek Mythology", price:2000, scenes:GREEK_SCENES, imgs:GREEK_SCENE_IMGS },
+  { id:"egypt", vi:"Ai Cập Cổ", en:"Ancient Egypt", price:2000, scenes:EGYPT_SCENES, imgs:EGYPT_SCENE_IMGS },
+  { id:"walle", vi:"Wall-E", en:"Wall-E", price:2000, scenes:WALLE_SCENES, imgs:WALLE_SCENE_IMGS },
+  { id:"wildwest", vi:"Miền Tây Hoang Dã", en:"Wild West", price:2000, scenes:WILDWEST_SCENES, imgs:WILDWEST_SCENE_IMGS },
+  { id:"backrooms", vi:"Backrooms & SCP", en:"Backrooms & SCP", price:2000, scenes:BACKROOMS_SCENES, imgs:BACKROOMS_SCENE_IMGS }
 ];
 function mapDef(id){ return MAP_DEFS.find(m => m.id === id) || MAP_DEFS[0]; }
 function curMapDef(){ return mapDef(save.map); }
@@ -1140,29 +1740,30 @@ const STR = {
     tap:"Chạm để bay", selTitle:"Cửa hàng", choose:"Chọn", chosen:"Đang chọn", buy:"Mua",
     tabChars:"Nhân vật", tabMaps:"Bản đồ", mapFree:"Miễn phí", mapPlaying:"Đang chơi", mapTapPlay:"Chạm để chơi map này",
     mapBuyT:"Mua bản đồ?", mapBought:"Đã mở bản đồ mới!", offline:"Không kết nối được máy chủ, thử lại sau nhé.",
-    chestT:"Hòm ngẫu nhiên", chestS:"Mở ra 1 nhân vật bất kỳ trong 193 nhân vật", notEnough:"Không đủ xu!",
+    chestT:"Hòm ngẫu nhiên", chestS:"Mở ra 1 nhân vật bất kỳ trong 195 nhân vật", notEnough:"Không đủ xu!",
     confirmT:"Mua nhân vật?", yes:"Mua", no:"Huỷ", rewardT:"Thưởng ngày", claim:"Nhận thưởng",
     gotNew:"Nhân vật mới! Đã chọn để chơi.", gotDup:"Trùng nhân vật đã có — đổi lại 200 xu.",
-    allDone:"Đã mở đủ 193 nhân vật!", runCoins:"Xu trận này", totalBest:"Kỷ lục",
+    allDone:"Đã mở đủ 195 nhân vật!", runCoins:"Xu trận này", totalBest:"Kỷ lục",
     days:["Chủ Nhật","Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy"], daysShort:["CN","T2","T3","T4","T5","T6","T7"], shareName:"Diem-P-Phoenix.png" },
   en:{ play:"PLAY", chars:"Shop", best:"Best", paused:"Paused", resume:"Resume", home:"Home",
     over:"Game Over!", again:"Play Again", change:"Change Character", share:"Share", newRec:"New Record!",
     tap:"Tap to fly", selTitle:"Shop", choose:"Select", chosen:"Selected", buy:"Buy",
     tabChars:"Characters", tabMaps:"Maps", mapFree:"Free", mapPlaying:"Playing", mapTapPlay:"Tap to play this map",
     mapBuyT:"Buy this map?", mapBought:"New map unlocked!", offline:"Can't reach the server — please try again.",
-    chestT:"Mystery Chest", chestS:"Opens 1 random character out of 193", notEnough:"Not enough coins!",
+    chestT:"Mystery Chest", chestS:"Opens 1 random character out of 195", notEnough:"Not enough coins!",
     confirmT:"Buy this character?", yes:"Buy", no:"Cancel", rewardT:"Daily Reward", claim:"Claim",
     gotNew:"New character! Selected for play.", gotDup:"Already owned — converted to 200 coins.",
-    allDone:"All 193 characters unlocked!", runCoins:"Coins this run", totalBest:"Best",
+    allDone:"All 195 characters unlocked!", runCoins:"Coins this run", totalBest:"Best",
     days:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], daysShort:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], shareName:"P-Phoenix-score.png" }
 };
 const REWARD_BY_DAY = {0:100, 1:20, 2:30, 3:40, 4:50, 5:60, 6:70}; // CN=100, T2..T7 tăng dần
 const CHEST_PRICE = 2000, BUY_PRICE = 5000, DUP_REFUND = 200;
-/* Nhân vật mở sẵn MIỄN PHÍ cho mọi người chơi (chốt 5/12): Ronaldo (0),
-   Messi (1), Lukaku (2) và N-TP (100). N-TP giữ nguyên chỉ số roster 100 —
-   không bán, không nằm trong hòm ngẫu nhiên; chỉ ở TẦNG HIỂN THỊ lưới chọn
-   nhân vật nó đứng ngay sau Lukaku (xem DISPLAY_ORDER ở buildGrid). */
-const FREE_CHAR_IDX = [0, 1, 2, 100];
+/* Nhân vật mở sẵn MIỄN PHÍ cho mọi người chơi (chốt 5/12, thêm 2 nhân vật
+   6/12; Parker bỏ 6/12): Ronaldo (0), Messi (1), Lukaku (2), N-TP (100),
+   Anh Phong (193) và Oppa (194). Nhóm miễn phí giữ nguyên chỉ số roster —
+   không bán, không nằm trong hòm ngẫu nhiên; ở TẦNG HIỂN THỊ lưới chọn
+   nhân vật chúng đứng ngay sau Lukaku (xem DISPLAY_ORDER ở buildGrid). */
+const FREE_CHAR_IDX = [0, 1, 2, 100, 193, 194];
 
 /* ---------- lưu trữ trên máy ---------- */
 const SAVE_KEY = "pphoenix_save_v1";
@@ -30055,6 +30656,3197 @@ function neCross(speed, off, span){
   const total = W + span;
   return (((timeNow*speed + off) % total) + total) % total - span/2;
 }
+const UNI_MAP_IDS = ["marvel", "onepiece", "doraemon", "galaxy", "dragonball", "naruto", "harrypotter", "starwars", "dc", "genshin", "minecraft", "pandora", "aot", "onepunchman", "alice", "httyd", "mario", "jurassic", "iceage", "greek", "egypt", "walle", "wildwest", "backrooms"];
+const MARVEL_FX = [
+  [["mvRepulsor", ""], ["glowpulse", ""], ["plane", "heli"]],
+  [["neon", "avengers"], ["vehicle", "taxi"], ["neon", ""]],
+  [["glowpulse", ""], ["mvWeb", ""], ["clouds", ""]],
+  [["boat", "swan"], ["animal", "squirrel"], ["mvWeb", ""]],
+  [["cables", ""], ["boat", "sail"], ["mvWeb", ""]],
+  [["flame", ""], ["boat", "ferry"], ["flag", "usa"]],
+  [["mvPortal", "orange"], ["glowpulse", "magic"], ["beam", ""]],
+  [["glowpulse", ""], ["mvShip", "fantasticar"], ["beam", "blue"]],
+  [["flag", "avengers"], ["vehicle", "car"], ["glowpulse", ""]],
+  [["glowpulse", "gold"], ["dust", "smoke"], ["vehicle", "car"]],
+  [["sparkle", "notes"], ["neon", "bar"], ["vehicle", "bus"]],
+  [["vehicle", "train"], ["mvWeb", ""], ["birds", "dove"]],
+  [["dust", "paper"], ["flash", "camera"], ["plane", "heli"]],
+  [["glowpulse", "green"], ["sparkle", "pumpkin"], ["glowpulse", ""]],
+  [["glowpulse", ""], ["vehicle", "train"], ["shafts", "dome"]],
+  [["waves", ""], ["mvRepulsor", ""], ["glowpulse", ""]],
+  [["mvRepulsor", ""], ["vehicle", "car"], ["glowpulse", ""]],
+  [["glowpulse", "gate"], ["birds", ""], ["dust", "leaves"]],
+  [["plane", "heli"], ["glowpulse", ""], ["flag", "shield"]],
+  [["flag", "usa"], ["vehicle", "military"], ["dust", "leaves"]],
+  [["boat", "patrol"], ["waves", ""], ["glowpulse", ""]],
+  [["beam", "blue"], ["plane", "satellite"], ["glowpulse", ""]],
+  [["dust", "desert"], ["mvLightning", ""], ["mvRaven", ""]],
+  [["beam", "red"], ["animal", "ants"], ["glowpulse", ""]],
+  [["flag", "world"], ["vehicle", "diplomat"], ["birds", "dove"]],
+  [["waterfall", "drip"], ["glowpulse", ""], ["dust", "steam"]],
+  [["mvShip", "talon"], ["glowpulse", "gold"], ["mvVibrate", ""]],
+  [["waterfall", ""], ["sparkle", "rainbow"], ["birds", ""]],
+  [["clouds", ""], ["mvVibrate", ""], ["birds", "eagle"]],
+  [["beam", "blue"], ["sparkle", "vibranium"], ["dust", "cold"]],
+  [["animal", "gorilla"], ["dust", "snow"], ["beam", "sunrise"]],
+  [["boat", "canoe"], ["waves", "river"], ["animal", "fish"]],
+  [["glowpulse", ""], ["mvShip", "talon"], ["flag", "wakanda"]],
+  [["flame", "blue"], ["mvPanther", ""], ["sparkle", "fireflies"]],
+  [["flag", "cloth"], ["birds", ""], ["beam", "sunset"]],
+  [["mvBifrost", ""], ["mvShip", "asgard"], ["glowpulse", "gold"]],
+  [["mvBifrost", ""], ["mvBifrost", ""], ["animal", "pegasus"]],
+  [["flame", "gold"], ["mvRaven", ""], ["beam", "gold"]],
+  [["dust", "leaves"], ["birds", ""], ["shafts", "leaves"]],
+  [["dust", "blizzard"], ["animal", "wolf"], ["sparkle", "ice"]],
+  [["sparkle", "blackstone"], ["animal", "bat"], ["dust", "cold"]],
+  [["flame", "lava"], ["flame", ""], ["dust", "embers"]],
+  [["dust", "snow"], ["sparkle", "ice"], ["mvRaven", ""]],
+  [["sparkle", "flowers"], ["sparkle", "butterflies"], ["shafts", ""]],
+  [["sparkle", "bloom"], ["birds", ""], ["waterfall", "stream"]],
+  [["flame", "blue"], ["mvRaven", ""], ["sparkle", "ice"]],
+  [["mvShip", ""], ["glowpulse", ""], ["sparkle", "meteor"]],
+  [["mvShip", "nova"], ["glowpulse", ""], ["sparkle", "meteor"]],
+  [["boat", ""], ["mvLightning", "red"], ["dust", "rocks"]],
+  [["flash", "fireworks"], ["flag", "arena"], ["mvLightning", "red"]],
+  [["mvShip", ""], ["beam", "moonrise"], ["dust", "rocks"]],
+  [["sparkle", "energybloom"], ["beam", "blue"], ["clouds", "energy"]],
+  [["sparkle", "meteor"], ["beam", "orange"], ["clouds", "wind"]],
+  [["beam", "purple"], ["sparkle", "meteor"], ["sparkle", "relic"]],
+  [["plane", "patrol"], ["glowpulse", ""], ["beam", "laser"]],
+  [["mvShip", "gold"], ["beam", "gold"], ["sparkle", "meteor"]],
+  [["mvShip", "kree"], ["glowpulse", "blue"], ["beam", "blue"]],
+  [["sparkle", "vortex"], ["dust", "rocks"], ["beam", "purple"]],
+  [["mvQuantum", ""], ["sparkle", "energyring"], ["beam", "red"]],
+  [["mvLightning", "red"], ["dust", "rocks"], ["sparkle", "vortex"]],
+  [["mvShip", ""], ["beam", "red"], ["dust", "rocks"]],
+  [["mvShip", "shiar"], ["glowpulse", ""], ["sparkle", "meteor"]],
+  [["sparkle", "tv"], ["neon", "color"], ["sparkle", "meteor"]],
+  [["mvLightning", ""], ["dust", "rocks"], ["flag", "regions"]],
+  [["sparkle", "stars"], ["beam", "red"], ["mvShip", ""]],
+  [["plane", "satellite"], ["glowpulse", ""], ["beam", "laserblue"]],
+  [["mvPortal", "orange"], ["dust", "leaves"], ["flag", "prayer"]],
+  [["mvPortal", "orange"], ["dust", "drizzle"], ["glowpulse", ""]],
+  [["mvPortal", "orange"], ["glowpulse", "red"], ["dust", "rain"]],
+  [["sparkle", "shards"], ["mvPortal", "orange"], ["reflect", ""]],
+  [["beam", "orange"], ["sparkle", "soul"], ["sparkle", "energyring"]],
+  [["beam", "blue"], ["sparkle", "spirit"], ["sparkle", "energyring"]],
+  [["bubbles", ""], ["beam", "purple"], ["sparkle", "stars"]],
+  [["dust", "petals"], ["mvPortal", "blue"], ["glowpulse", "red"]],
+  [["mvKoi", ""], ["dust", "petals"], ["shafts", "green"]],
+  [["dust", "hourglass"], ["beam", "gold"], ["sparkle", "time"]],
+  [["boat", ""], ["mvLightning", "purple"], ["dust", "rocks"]],
+  [["mvTva", ""], ["sparkle", "clock"], ["dust", "papers"]],
+  [["flag", "mutant"], ["birds", ""], ["waves", ""]],
+  [["sparkle", "krakoa"], ["dust", "vines"], ["birds", ""]],
+  [["animal", "dinosaur"], ["waterfall", ""], ["birds", ""]],
+  [["dust", "snow"], ["animal", "goat"], ["clouds", ""]],
+  [["beam", "laserred"], ["glowpulse", ""], ["dust", "cold"]],
+  [["bubbles", ""], ["animal", "fish"], ["beam", "underwater"]],
+  [["animal", "ray"], ["bubbles", ""], ["beam", "underwater"]],
+  [["beam", "gold"], ["birds", ""], ["glowpulse", ""]],
+  [["beam", "blue"], ["mvShip", ""], ["glowpulse", ""]],
+  [["mvShip", ""], ["beam", "earthrise"], ["sparkle", "meteor"]],
+  [["mvRaven", ""], ["glowpulse", ""], ["dust", "snow"]],
+  [["mvLightning", "blue"], ["mvRaven", ""], ["flame", "blue"]],
+  [["vehicle", "military"], ["flag", "sokovia"], ["birds", ""]],
+  [["neon", ""], ["boat", ""], ["dust", "rain"]],
+  [["neon", "red"], ["dust", "smoke"], ["vehicle", "car"]],
+  [["beam", "laserred"], ["dust", "snow"], ["plane", "heli"]],
+  [["sparkle", "mushrooms"], ["sparkle", "butterflies"], ["beam", "color"]],
+  [["flame", "red"], ["dust", "embers"], ["mvLightning", "red"]],
+  [["plane", "jet"], ["boat", ""], ["clouds", ""]],
+  [["beam", "gold"], ["glowpulse", ""], ["plane", "heli"]],
+  [["glowpulse", "red"], ["mvShuriken", ""], ["dust", "maple"]],
+  [["beam", "earthrise"], ["mvShip", ""], ["beam", "white"]]
+];
+const ONEPIECE_FX = [
+  [["waves", ""], ["opSeagull", ""], ["flag", "village"]],
+  [["flag", "kingdom"], ["birds", ""], ["beam", "sunset"]],
+  [["flag", "navy"], ["opShip", "navy"], ["opSeagull", ""]],
+  [["flag", "orange"], ["animal", "dog"], ["beam", "sunset"]],
+  [["dust", "leaves"], ["birds", ""], ["flag", "village"]],
+  [["waves", ""], ["opSeagull", ""], ["opSmoke", "kitchen"]],
+  [["dust", "drizzle"], ["flag", "navy"], ["glowpulse", ""]],
+  [["birds", "crow"], ["flag", "black"], ["opLightning", ""]],
+  [["waves", ""], ["dust", "citrus"], ["opSeagull", ""]],
+  [["animal", "shark"], ["waves", ""], ["flag", "arlong"]],
+  [["opSakura", ""], ["birds", ""], ["dust", "bamboo"]],
+  [["birds", "rare"], ["dust", "leaves"], ["animal", "monkey"]],
+  [["waterfall", "reverse"], ["clouds", ""], ["birds", ""]],
+  [["waves", ""], ["opSeagull", ""], ["glowpulse", ""]],
+  [["opFlag", "skull"], ["dust", "sandstorm"], ["glowpulse", ""]],
+  [["animal", "dinosaur"], ["opSmoke", "volcano"], ["birds", ""]],
+  [["opFire", "lava"], ["opSmoke", ""], ["dust", "embers"]],
+  [["opSnow", ""], ["birds", ""], ["flag", "kingdom"]],
+  [["opSnow", ""], ["glowpulse", ""], ["birds", ""]],
+  [["opSakura", ""], ["sparkle", "melt"], ["birds", ""]],
+  [["flag", "kingdom"], ["dust", "sand"], ["birds", "eagle"]],
+  [["glowpulse", ""], ["fountain", ""], ["dust", "sand"]],
+  [["flag", "cloth"], ["boat", ""], ["waves", ""]],
+  [["dust", "sand"], ["clouds", "hotwind"], ["dust", "cactus"]],
+  [["opFlag", "pirate"], ["opShip", "pirate"], ["opSeagull", ""]],
+  [["clouds", "white"], ["sparkle", "angelwings"], ["shafts", ""]],
+  [["dust", "vines"], ["birds", ""], ["dust", "leaves"]],
+  [["beam", "gold"], ["birds", ""], ["dust", "vines"]],
+  [["clouds", "white"], ["beam", "white"], ["birds", ""]],
+  [["boat", "sail"], ["fountain", ""], ["flag", "city"]],
+  [["opSmoke", "factory"], ["opShip", "new"], ["flag", "workshop"]],
+  [["waterfall", ""], ["flag", "justice"], ["opSeagull", ""]],
+  [["waves", ""], ["clouds", ""], ["birds", ""]],
+  [["sparkle", "fireflies"], ["birds", "crow"], ["opLantern", "ghost"]],
+  [["opBubbles", ""], ["dust", "roots"], ["birds", ""]],
+  [["opBubbles", ""], ["glowpulse", ""], ["birds", ""]],
+  [["waves", ""], ["animal", "seasnake"], ["flag", "kuja"]],
+  [["flag", "kuja"], ["animal", "snake"], ["birds", ""]],
+  [["waves", ""], ["opShip", "navy"], ["glowpulse", ""]],
+  [["opWave", ""], ["flag", "navy"], ["opSeagull", ""]],
+  [["flag", "navy"], ["opShip", "warship"], ["waves", ""]],
+  [["flag", "navy"], ["birds", "dove"], ["beam", "sunset"]],
+  [["opBubbles", ""], ["animal", "fish"], ["beam", "underwater"]],
+  [["opBubbles", ""], ["animal", "royalfish"], ["glowpulse", ""]],
+  [["animal", "fish"], ["opBubbles", ""], ["beam", "blue"]],
+  [["opCoral", ""], ["animal", "fish"], ["opBubbles", ""]],
+  [["shafts", ""], ["opBubbles", ""], ["opFish", ""]],
+  [["opFire", "lava"], ["opSnow", ""], ["opSmoke", ""]],
+  [["beam", "laserblue"], ["dust", "cold"], ["glowpulse", ""]],
+  [["flag", "kingdom"], ["sparkle", "bloom"], ["birds", ""]],
+  [["flag", "kingdom"], ["sparkle", "bloom"], ["birds", ""]],
+  [["flag", "arena"], ["opFire", "torch"], ["birds", "eagle"]],
+  [["sparkle", "bloom"], ["sparkle", "butterflies"], ["shafts", ""]],
+  [["dust", "vines"], ["sparkle", "bloom"], ["birds", ""]],
+  [["sparkle", "bloom"], ["sparkle", "butterflies"], ["dust", "vines"]],
+  [["fountain", ""], ["birds", ""], ["clouds", ""]],
+  [["birds", ""], ["dust", "leaves"], ["waterfall", "stream"]],
+  [["flag", "mokomo"], ["birds", ""], ["glowpulse", ""]],
+  [["sparkle", "candy"], ["waterfall", "chocolate"], ["birds", ""]],
+  [["sparkle", "candy"], ["glowpulse", ""], ["birds", ""]],
+  [["opFire", "candle"], ["sparkle", "candy"], ["flag", ""]],
+  [["dust", "candy"], ["sparkle", "butterflies"], ["beam", "color"]],
+  [["waterfall", "chocolate"], ["sparkle", "candy"], ["birds", ""]],
+  [["sparkle", "cheese"], ["animal", "mouse"], ["birds", ""]],
+  [["opLantern", "red"], ["opSakura", ""], ["flag", "wano"]],
+  [["opSakura", ""], ["waterfall", "stream"], ["birds", ""]],
+  [["sparkle", "horns"], ["opFire", ""], ["birds", "crow"]],
+  [["opSnow", ""], ["clouds", ""], ["birds", "eagle"]],
+  [["opSmoke", "prison"], ["opSnow", ""], ["glowpulse", ""]],
+  [["opSnow", ""], ["opSakura", ""], ["birds", ""]],
+  [["beam", ""], ["opShip", "future"], ["glowpulse", ""]],
+  [["dust", "gianttree"], ["birds", ""], ["opSnow", ""]],
+  [["clouds", "white"], ["opBubbles", "weather"], ["opLightning", ""]],
+  [["sparkle", "roses"], ["sparkle", "butterflies"], ["shafts", ""]],
+  [["opSnow", ""], ["sparkle", "gears"], ["birds", ""]],
+  [["birds", "giant"], ["dust", "leaves"], ["waterfall", "stream"]],
+  [["birds", "crow"], ["dust", "dryleaves"], ["clouds", ""]],
+  [["sparkle", "bloom"], ["sparkle", "butterflies"], ["birds", ""]],
+  [["waves", ""], ["clouds", ""], ["birds", ""]],
+  [["animal", "beast"], ["dust", "leaves"], ["birds", ""]],
+  [["opLightning", ""], ["dust", "embers"], ["birds", "crow"]],
+  [["birds", ""], ["dust", "sand"], ["beam", "sunset"]],
+  [["flag", "revolution"], ["birds", "crow"], ["waves", ""]],
+  [["clouds", "white"], ["beam", "white"], ["birds", ""]],
+  [["flag", "celestial"], ["birds", ""], ["beam", "sun"]],
+  [["opShip", "navy"], ["flag", "navy"], ["waves", ""]],
+  [["opLightning", ""], ["dust", "rocks"], ["clouds", "dark"]],
+  [["waves", ""], ["opShip", "pirate"], ["opSeagull", ""]],
+  [["opFlag", "pirate"], ["opShip", "pirate"], ["glowpulse", ""]],
+  [["sparkle", "compass"], ["beam", "red"], ["waves", ""]],
+  [["beam", "gold"], ["birds", ""], ["sparkle", "rainbow"]],
+  [["opFlag", "pirate"], ["opShip", "pirate"], ["glowpulse", ""]],
+  [["opShip", "snail"], ["flag", "germa"], ["waves", ""]],
+  [["opSnow", ""], ["birds", ""], ["waves", ""]],
+  [["dust", "tree"], ["dust", "leaves"], ["birds", ""]],
+  [["glowpulse", "white"], ["birds", ""], ["beam", "sunset"]],
+  [["beam", "gold"], ["birds", ""], ["clouds", ""]],
+  [["opSnow", ""], ["birds", ""], ["flag", "kingdom"]],
+  [["flag", "kingdom"], ["birds", ""], ["beam", "sunset"]],
+  [["flag", "kingdom"], ["birds", ""], ["dust", "leaves"]]
+];
+const DORAEMON_FX = [
+  [["drCopter", ""], ["glowpulse", ""], ["drSakura", ""]],
+  [["drCopter", ""], ["shafts", "window"], ["drPaper", ""]],
+  [["drTime", ""], ["shafts", ""], ["dust", "hourglass"]],
+  [["drCopter", ""], ["birds", ""], ["dust", "leaves"]],
+  [["drSakura", ""], ["drMusic", ""], ["glowpulse", ""]],
+  [["drMusic", ""], ["glowpulse", ""], ["sparkle", "ball"]],
+  [["glowpulse", ""], ["vehicle", "car"], ["dust", "petals"]],
+  [["glowpulse", ""], ["drPaper", "books"], ["birds", ""]],
+  [["drCopter", ""], ["dust", "pipes"], ["sparkle", "ball"]],
+  [["drBell", "school"], ["flag", "school"], ["birds", ""]],
+  [["sparkle", "ball"], ["dust", "leaves"], ["flag", "school"]],
+  [["clouds", ""], ["birds", ""], ["sparkle", "wildflowers"]],
+  [["dust", "swing"], ["drSakura", ""], ["birds", ""]],
+  [["waves", ""], ["animal", "fish"], ["boat", "paper"]],
+  [["vehicle", "bike"], ["glowpulse", ""], ["dust", "leaves"]],
+  [["drLantern", "red"], ["drSakura", ""], ["birds", ""]],
+  [["glowpulse", ""], ["vehicle", "cart"], ["flag", "ads"]],
+  [["glowpulse", ""], ["drPaper", "books"], ["birds", ""]],
+  [["glowpulse", ""], ["sparkle", "bloom"], ["birds", ""]],
+  [["vehicle", "train"], ["glowpulse", ""], ["birds", ""]],
+  [["boat", ""], ["glowpulse", ""], ["plane", "flyingship"]],
+  [["glowpulse", ""], ["sparkle", "robot"], ["sparkle", "futureflowers"]],
+  [["sparkle", "robot"], ["beam", "blue"], ["glowpulse", ""]],
+  [["glowpulse", ""], ["drCopter", ""], ["dust", "petals"]],
+  [["boat", ""], ["glowpulse", ""], ["flag", "future"]],
+  [["glowpulse", ""], ["sparkle", "robot"], ["sparkle", "ads"]],
+  [["drTime", ""], ["glowpulse", ""], ["boat", ""]],
+  [["drTime", ""], ["sparkle", "clocks"], ["beam", ""]],
+  [["drTime", ""], ["beam", "blue"], ["sparkle", "time"]],
+  [["sparkle", "futureflowers"], ["sparkle", "robot"], ["fountain", ""]],
+  [["glowpulse", ""], ["sparkle", "gadgets"], ["drCopter", ""]],
+  [["boat", ""], ["glowpulse", ""], ["drStar", "meteor"]],
+  [["flag", "kingdom"], ["animal", "dog"], ["glowpulse", ""]],
+  [["beam", "sun"], ["flag", "sun"], ["birds", ""]],
+  [["clouds", ""], ["drRainbow", ""], ["birds", ""]],
+  [["sparkle", "windmill"], ["dust", "leaves"], ["drKite", ""]],
+  [["birds", ""], ["dust", "feathers"], ["drRainbow", ""]],
+  [["drBubble", ""], ["animal", "fish"], ["beam", "underwater"]],
+  [["sparkle", "magic"], ["drStar", ""], ["sparkle", "wands"]],
+  [["drLantern", "gold"], ["sparkle", "carpet"], ["drStar", ""]],
+  [["drSnow", ""], ["sparkle", "ice"], ["animal", "penguin"]],
+  [["sparkle", "bloom"], ["sparkle", "butterflies"], ["waterfall", "stream"]],
+  [["sparkle", "robot"], ["glowpulse", ""], ["beam", ""]],
+  [["boat", ""], ["beam", "red"], ["dust", "rocks"]],
+  [["drBubble", ""], ["animal", "fish"], ["sparkle", "coral"]],
+  [["animal", "dinosaur"], ["sparkle", "stones"], ["waterfall", ""]],
+  [["dust", "smoke"], ["birds", ""], ["sparkle", "wildflowers"]],
+  [["animal", "beasts"], ["birds", ""], ["sparkle", "bloom"]],
+  [["glowpulse", ""], ["vehicle", "flyingcar"], ["drRainbow", ""]],
+  [["flag", ""], ["waves", ""], ["birds", "seagull"]],
+  [["sparkle", "toys"], ["glowpulse", ""], ["sparkle", "ball"]],
+  [["beam", "sword"], ["flag", ""], ["drStar", ""]],
+  [["clouds", ""], ["beam", "white"], ["sparkle", "bloom"]],
+  [["drStar", "meteor"], ["beam", "gold"], ["boat", ""]],
+  [["sparkle", "bloom"], ["birds", ""], ["waterfall", "stream"]],
+  [["animal", "rabbit"], ["beam", "white"], ["drStar", ""]],
+  [["flag", ""], ["waves", ""], ["sparkle", "chest"]],
+  [["clouds", ""], ["drRainbow", ""], ["birds", ""]],
+  [["boat", ""], ["glowpulse", ""], ["drStar", "meteor"]],
+  [["boat", ""], ["sparkle", "bloom"], ["beam", "blue"]],
+  [["animal", "cat"], ["animal", "dog"], ["sparkle", "bloom"]],
+  [["drMusic", ""], ["glowpulse", ""], ["sparkle", "bloom"]],
+  [["animal", "dinosaur"], ["birds", ""], ["dust", "leaves"]],
+  [["birds", ""], ["waterfall", ""], ["shafts", "leaves"]],
+  [["waves", ""], ["birds", "seagull"], ["animal", "crab"]],
+  [["flame", "lava"], ["dust", "smoke"], ["dust", "embers"]],
+  [["flame", "torch"], ["animal", "bat"], ["sparkle", "stones"]],
+  [["waterfall", ""], ["drRainbow", ""], ["birds", ""]],
+  [["boat", "paper"], ["animal", "fish"], ["animal", "dragonfly"]],
+  [["sparkle", "wildflowers"], ["sparkle", "butterflies"], ["drKite", ""]],
+  [["waves", ""], ["boat", "sail"], ["birds", "seagull"]],
+  [["clouds", ""], ["drSnow", ""], ["birds", ""]],
+  [["drDoor", "pink"], ["drCopter", ""], ["beam", ""]],
+  [["reflect", ""], ["beam", "blue"], ["sparkle", "shards"]],
+  [["sparkle", "giantflowers"], ["animal", "ants"], ["sparkle", "dew"]],
+  [["dust", "leaves"], ["birds", ""], ["glowpulse", ""]],
+  [["waves", ""], ["dust", "coconuts"], ["birds", "seagull"]],
+  [["sparkle", "gadgets"], ["drCopter", ""], ["beam", ""]],
+  [["sparkle", "bloom"], ["sparkle", "butterflies"], ["waterfall", "stream"]],
+  [["sparkle", "brushes"], ["beam", "color"], ["drStar", ""]],
+  [["animal", "bat"], ["flame", "purple"], ["clouds", "dark"]],
+  [["drSnow", ""], ["sparkle", "ice"], ["birds", "icebird"]],
+  [["glowpulse", ""], ["vehicle", "train"], ["dust", "steam"]],
+  [["clouds", ""], ["flag", ""], ["animal", "monkey"]],
+  [["drWave", ""], ["dust", "palms"], ["birds", ""]],
+  [["dust", "bamboo"], ["clouds", "wind"], ["birds", ""]],
+  [["drSakura", ""], ["sparkle", "butterflies"], ["birds", ""]],
+  [["drLantern", "red"], ["flash", "fireworks"], ["flag", "festival"]],
+  [["drStar", "meteor"], ["beam", "white"], ["boat", ""]],
+  [["boat", ""], ["boat", ""], ["drStar", "meteor"]],
+  [["beam", "earthrise"], ["beam", "white"], ["drStar", "meteor"]],
+  [["dust", "rocks"], ["beam", ""], ["boat", ""]],
+  [["drStar", ""], ["beam", "purple"], ["boat", ""]],
+  [["sparkle", "vortex"], ["beam", "purple"], ["dust", "rocks"]],
+  [["clouds", "nebula"], ["drStar", ""], ["beam", "color"]],
+  [["plane", "satellite"], ["glowpulse", ""], ["beam", "laserblue"]],
+  [["beam", "blue"], ["reflect", ""], ["drStar", ""]],
+  [["drTrain", "galaxy"], ["drStar", "meteor"], ["boat", ""]],
+  [["drTime", ""], ["beam", "blue"], ["sparkle", "clocks"]],
+  [["clouds", ""], ["beam", "white"], ["plane", "satellite"]]
+];
+const GALAXY_FX = [
+  [["gxCrater", ""], ["gxSolar", "sunrise"], ["plane", "ship"]],
+  [["clouds", "gold"], ["flash", "lightning"], ["plane", "ship"]],
+  [["clouds", "white"], ["sparkle", "ocean"], ["gxSatellite", ""]],
+  [["gxDust", "red"], ["sparkle", "olympus"], ["gxRover", ""]],
+  [["sparkle", "redspot"], ["clouds", "bands"], ["gxMoon", "io"]],
+  [["gxRing", ""], ["clouds", "gold"], ["gxMoon", "titan"]],
+  [["clouds", "blue"], ["gxRing", ""], ["gxAurora", "green"]],
+  [["sparkle", "darkspot"], ["clouds", "wind"], ["gxMoon", "triton"]],
+  [["sparkle", "ice"], ["sparkle", "ice"], ["gxMoon", "charon"]],
+  [["gxCrater", "volcano"], ["sparkle", "salt"], ["plane", "dawn"]],
+  [["sparkle", "ice"], ["gxMoon", "dysnomia"], ["gxStar", "far"]],
+  [["sparkle", "egg"], ["gxRing", "thin"], ["sparkle", "ice"]],
+  [["sparkle", "redice"], ["gxMoon", "small"], ["gxStar", "far"]],
+  [["sparkle", "sea"], ["gxCrater", ""], ["gxMoon", "earthrise"]],
+  [["sparkle", "ice"], ["fountain", ""], ["gxMoon", "jupiter"]],
+  [["clouds", "orange"], ["sparkle", "lakes"], ["gxDust", "methane"]],
+  [["fountain", "ice"], ["sparkle", "snow"], ["gxMoon", "saturn"]],
+  [["gxFlare", "sulfur"], ["sparkle", "lava"], ["gxMoon", "jupiter"]],
+  [["gxCrater", ""], ["sparkle", "grayice"], ["gxAurora", ""]],
+  [["gxCrater", "dense"], ["sparkle", "darkice"], ["gxMoon", "jupiter"]],
+  [["fountain", "nitrogen"], ["sparkle", "blueice"], ["gxMoon", "neptune"]],
+  [["gxCrater", "stickney"], ["dust", "rocks"], ["gxMoon", "mars"]],
+  [["dust", "rocks"], ["gxCrater", "small"], ["gxMoon", "mars"]],
+  [["sparkle", "ice"], ["sparkle", "ice"], ["gxMoon", "pluto"]],
+  [["gxCrater", ""], ["sparkle", "ice"], ["gxMoon", "saturn"]],
+  [["sparkle", "halves"], ["sparkle", "ridge"], ["gxMoon", "saturn"]],
+  [["gxCrater", "herschel"], ["sparkle", "ice"], ["gxMoon", "saturn"]],
+  [["dust", "rocks"], ["sparkle", "blueice"], ["gxMoon", "uranus"]],
+  [["sparkle", "canyon"], ["sparkle", "ice"], ["gxMoon", "uranus"]],
+  [["dust", "rocks"], ["gxMeteor", ""], ["plane", "ship"]],
+  [["sparkle", "rheasilvia"], ["dust", "rocks"], ["plane", "dawn"]],
+  [["dust", "rocks"], ["gxCrater", ""], ["gxMeteor", ""]],
+  [["dust", "rocks"], ["gxDust", ""], ["plane", "ship"]],
+  [["gxDust", "debris"], ["plane", "osiris"], ["gxDust", ""]],
+  [["dust", "rocks"], ["plane", "hayabusa"], ["gxDust", "pebbles"]],
+  [["dust", "rocks"], ["plane", "near"], ["dust", "rocks"]],
+  [["sparkle", "metal"], ["plane", "psyche"], ["gxDust", "metal"]],
+  [["dust", "rocks"], ["sparkle", "redice"], ["plane", "horizons"]],
+  [["gxComet", "tail"], ["sparkle", "ice"], ["gxMeteor", ""]],
+  [["gxComet", "twintails"], ["gxDust", ""], ["gxStar", ""]],
+  [["gxComet", "tail"], ["gxMeteor", ""], ["gxMoon", "earthrise"]],
+  [["gxFlare", ""], ["gxFlare", "sunspot"], ["gxFlare", "corona"]],
+  [["gxStar", "brightest"], ["sparkle", "bluewhite"], ["gxMeteor", ""]],
+  [["gxStar", "redgiant"], ["gxFlare", "red"], ["gxStar", ""]],
+  [["gxStar", "blue"], ["sparkle", "blue"], ["gxDust", "stardust"]],
+  [["gxStar", "north"], ["sparkle", "gold"], ["gxOrbit", ""]],
+  [["gxStar", "bluewhite"], ["gxDust", ""], ["gxMeteor", ""]],
+  [["gxStar", "orangegiant"], ["sparkle", "orange"], ["gxStar", ""]],
+  [["gxStar", "red"], ["gxFlare", "red"], ["gxDust", "red"]],
+  [["gxStar", "dimred"], ["plane", "planet"], ["gxStar", ""]],
+  [["gxOrbit", "binary"], ["sparkle", "yellowwhite"], ["gxMeteor", ""]],
+  [["gxStar", "white"], ["sparkle", "white"], ["gxStar", ""]],
+  [["gxOrbit", "quad"], ["sparkle", "gold"], ["gxDust", "stardust"]],
+  [["gxStar", "whiteblue"], ["sparkle", "blue"], ["gxMeteor", ""]],
+  [["gxStar", "supergiant"], ["gxNebula", "homunculus"], ["beam", ""]],
+  [["gxNebula", "pink"], ["gxStar", "newborn"], ["gxDust", "stardust"]],
+  [["sparkle", "pillars"], ["gxNebula", "gold"], ["gxStar", "newborn"]],
+  [["gxNebula", "redorange"], ["gxStar", "giant"], ["gxDust", ""]],
+  [["gxRing", "blue"], ["gxStar", "center"], ["gxNebula", ""]],
+  [["gxNebula", "eye"], ["gxNebula", "swirl"], ["gxStar", ""]],
+  [["gxNebula", "red"], ["gxStar", "pulsar"], ["beam", "xray"]],
+  [["sparkle", "horsehead"], ["gxNebula", "red"], ["gxStar", ""]],
+  [["gxNebula", "pink"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["gxNebula", "red"], ["gxStar", "newborn"], ["gxDust", "stardust"]],
+  [["gxNebula", "rose"], ["gxStar", "center"], ["gxNebula", ""]],
+  [["gxNebula", "red"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["gxNebula", "redorange"], ["gxStar", "newborn"], ["gxDust", "stardust"]],
+  [["gxNebula", "blue"], ["gxStar", ""], ["gxDust", ""]],
+  [["gxNebula", "cateye"], ["gxStar", "center"], ["gxNebula", ""]],
+  [["gxNebula", "red"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["gxNebula", "red"], ["gxStar", "newborn"], ["gxDust", "stardust"]],
+  [["sparkle", "spiral"], ["gxStar", ""], ["gxDust", "stardust"]],
+  [["gxBlackHole", ""], ["gxStar", "dense"], ["gxNebula", "swirl"]],
+  [["sparkle", "bluespiral"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["sparkle", "twogalaxies"], ["gxStar", ""], ["gxDust", "stardust"]],
+  [["sparkle", "ringwhite"], ["gxDust", "darklane"], ["gxStar", ""]],
+  [["sparkle", "pinwheel"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["gxNebula", "red"], ["gxStar", "newborn"], ["gxDust", ""]],
+  [["gxRing", "blue"], ["gxStar", "newborn"], ["gxNebula", ""]],
+  [["gxNebula", "pink"], ["gxStar", "newborn"], ["gxDust", "stardust"]],
+  [["gxStar", ""], ["gxNebula", "blue"], ["gxDust", ""]],
+  [["beam", "plasma"], ["gxBlackHole", ""], ["gxStar", ""]],
+  [["gxDust", "darklane"], ["gxStar", ""], ["gxNebula", "swirl"]],
+  [["gxSolar", "panels"], ["gxMoon", "earthrise"], ["plane", "supply"]],
+  [["sparkle", "modules"], ["gxMoon", "earthrise"], ["plane", "shenzhou"]],
+  [["sparkle", "oldmodules"], ["gxMoon", "earthrise"], ["gxStar", ""]],
+  [["sparkle", "mirror"], ["gxStar", ""], ["gxMoon", "earthrise"]],
+  [["sparkle", "honeycomb"], ["sparkle", "sunshield"], ["gxStar", "far"]],
+  [["sparkle", "golddisk"], ["sparkle", "antenna"], ["gxStar", "far"]],
+  [["sparkle", "sea"], ["gxDust", "footprints"], ["gxMoon", "earthrise"]],
+  [["gxDust", "red"], ["plane", "heli"], ["sparkle", "jezero"]],
+  [["gxRover", "wheels"], ["gxDust", "red"], ["sparkle", "sharp"]],
+  [["gxFlare", "launch"], ["gxDust", "smoke"], ["gxStar", ""]],
+  [["gxShuttle", "wings"], ["gxMoon", "earthrise"], ["gxStar", ""]],
+  [["gxEclipse", "corona"], ["gxEclipse", "dark"], ["gxStar", ""]],
+  [["gxEclipse", "bloodmoon"], ["gxStar", ""], ["gxEclipse", "shadow"]],
+  [["gxMeteor", "shower"], ["gxMeteor", "streaks"], ["gxStar", ""]],
+  [["gxAurora", "green"], ["gxStar", ""], ["beam", "color"]],
+  [["gxUfo", "lights"], ["gxUfo", "beam"], ["gxStar", ""]],
+  [["dust", "rocks"], ["gxMeteor", ""], ["gxSolar", "distant"]]
+];
+const DRAGONBALL_FX = [
+  [["dbCapsule", ""], ["glowpulse", ""], ["vehicle", "car"]],
+  [["vehicle", "flyingcar"], ["neon", ""], ["dbNimbus", ""]],
+  [["flag", "satan"], ["vehicle", "car"], ["glowpulse", ""]],
+  [["vehicle", "car"], ["flag", "world"], ["birds", "dove"]],
+  [["glowpulse", ""], ["vehicle", "car"], ["dust", "leaves"]],
+  [["waves", ""], ["boat", ""], ["flag", ""]],
+  [["dust", "snow"], ["glowpulse", ""], ["vehicle", "car"]],
+  [["dust", "leaves"], ["sparkle", "schoolbell"], ["birds", ""]],
+  [["glowpulse", ""], ["vehicle", "ambulance"], ["birds", "dove"]],
+  [["flag", "royal"], ["birds", ""], ["glowpulse", ""]],
+  [["flag", "satan"], ["vehicle", "car"], ["glowpulse", ""]],
+  [["sparkle", "antenna"], ["glowpulse", ""], ["plane", "heli"]],
+  [["waves", ""], ["animal", "turtle"], ["dust", "palmleaves"]],
+  [["waves", ""], ["birds", "seagull"], ["clouds", ""]],
+  [["clouds", ""], ["birds", "eagle"], ["dust", "leaves"]],
+  [["dbSmoke", "kitchen"], ["birds", ""], ["dust", "leaves"]],
+  [["animal", "penguin"], ["dust", "snow"], ["dbSmoke", "kitchen"]],
+  [["dust", "desert"], ["animal", "boar"], ["flag", "village"]],
+  [["dust", "sand"], ["dust", "cactus"], ["birds", "vulture"]],
+  [["dbFlame", "lava"], ["dbFlame", ""], ["dust", "embers"]],
+  [["dbFlame", ""], ["birds", "crow"], ["glowpulse", ""]],
+  [["clouds", ""], ["birds", ""], ["dbSenzu", ""]],
+  [["dust", "leaves"], ["birds", ""], ["shafts", ""]],
+  [["animal", "bat"], ["dust", "fallingrocks"], ["dbKi", ""]],
+  [["dust", "desert"], ["flag", "village"], ["beam", "sunset"]],
+  [["dust", "snow"], ["dbSmoke", "kitchen"], ["birds", ""]],
+  [["sparkle", "templebell"], ["dust", "leaves"], ["dust", "incense"]],
+  [["animal", "deer"], ["birds", ""], ["waves", ""]],
+  [["animal", "bat"], ["waterfall", "drip"], ["flame", "torch"]],
+  [["dbCrystal", ""], ["birds", "crow"], ["dbKi", ""]],
+  [["animal", "dinosaur"], ["birds", ""], ["dust", "leaves"]],
+  [["sparkle", "fireflies"], ["waterfall", "drip"], ["animal", "bat"]],
+  [["dust", "snow"], ["animal", "wolf"], ["clouds", "snowwind"]],
+  [["dust", "field"], ["animal", "buffalo"], ["flag", "village"]],
+  [["sparkle", "butterflies"], ["dust", "leaves"], ["beam", "sunset"]],
+  [["dust", "leaves"], ["birds", ""], ["dbSmoke", "kitchen"]],
+  [["waves", ""], ["animal", "crab"], ["birds", "seagull"]],
+  [["animal", "bat"], ["glowpulse", ""], ["dbKi", "purple"]],
+  [["dust", "snow"], ["glowpulse", ""], ["plane", "heli"]],
+  [["vehicle", "military"], ["flag", "redribbon"], ["glowpulse", ""]],
+  [["dbBlast", "blue"], ["dust", "cold"], ["glowpulse", ""]],
+  [["birds", "crane"], ["dust", "leaves"], ["sparkle", "schoolbell"]],
+  [["dbBlast", "red"], ["dbKi", "vortex"], ["glowpulse", ""]],
+  [["dbSpark", "welding"], ["sparkle", "robot"], ["glowpulse", ""]],
+  [["beam", "threesuns"], ["clouds", ""], ["dbFish", "namek"]],
+  [["flag", "namek"], ["birds", ""], ["beam", "sunset"]],
+  [["glowpulse", ""], ["dbFrog", ""], ["dust", "leaves"]],
+  [["dbFish", ""], ["bubbles", ""], ["birds", ""]],
+  [["waves", ""], ["boat", ""], ["animal", "fish"]],
+  [["waves", ""], ["dbFish", "namek"], ["clouds", ""]],
+  [["dust", "grass"], ["sparkle", "butterflies"], ["sparkle", "wildflowers"]],
+  [["clouds", ""], ["dbFish", ""], ["beam", "threesuns"]],
+  [["beam", "redmoon"], ["dbBlast", "red"], ["dust", "rocks"]],
+  [["dust", "redleaves"], ["birds", ""], ["beam", "twinsuns"]],
+  [["dbFish", ""], ["beam", "purple"], ["bubbles", ""]],
+  [["dust", "sandstorm"], ["dust", "rocks"], ["flash", "lightning"]],
+  [["animal", "giantinsects"], ["dust", "leaves"], ["beam", "sunrise"]],
+  [["boat", ""], ["flag", "saiyan"], ["dbStar", ""]],
+  [["dbPetal", "glow"], ["sparkle", "butterflies"], ["beam", "gold"]],
+  [["plane", "ship"], ["glowpulse", ""], ["beam", "laser"]],
+  [["dbFish", "space"], ["beam", "blue"], ["dbStar", ""]],
+  [["dbBlast", "purple"], ["dust", "rocks"], ["sparkle", "vortex"]],
+  [["sparkle", "candy"], ["bubbles", ""], ["beam", "pink"]],
+  [["dust", "grains"], ["dust", "leaves"], ["beam", "sunset"]],
+  [["dbBlast", "purple"], ["dust", "metal"], ["glowpulse", ""]],
+  [["plane", "ship"], ["glowpulse", ""], ["beam", "laserred"]],
+  [["dbBlast", "purple"], ["plane", "ship"], ["dbStar", ""]],
+  [["dbBlast", "blue"], ["dust", "rocks"], ["dbStar", ""]],
+  [["plane", "patrol"], ["glowpulse", ""], ["plane", "satellite"]],
+  [["beam", "moonrise"], ["beam", "red"], ["birds", ""]],
+  [["dust", "bones"], ["dbBlast", "red"], ["birds", "crow"]],
+  [["dbBlast", "purple"], ["plane", "ship"], ["boat", ""]],
+  [["clouds", ""], ["dbHalo", ""], ["birds", ""]],
+  [["beam", "white"], ["sparkle", "time"], ["sparkle", "energy"]],
+  [["clouds", ""], ["flash", "lightning"], ["birds", ""]],
+  [["clouds", ""], ["dbFish", ""], ["dbHalo", ""]],
+  [["dbSmoke", "kitchen"], ["birds", ""], ["dust", "leaves"]],
+  [["clouds", ""], ["beam", "gold"], ["birds", ""]],
+  [["flame", "red"], ["birds", "crow"], ["flag", "hell"]],
+  [["clouds", "white"], ["dbHalo", ""], ["dbPetal", ""]],
+  [["dbFlame", "red"], ["dust", "embers"], ["flash", "lightning"]],
+  [["dbBlast", "purple"], ["dbFish", ""], ["dbStar", ""]],
+  [["beam", "white"], ["bubbles", ""], ["dbHalo", ""]],
+  [["dust", "leaves"], ["birds", ""], ["shafts", "leaves"]],
+  [["sparkle", "vortex"], ["dust", "rocks"], ["flash", "lightning"]],
+  [["clouds", ""], ["birds", ""], ["beam", "blue"]],
+  [["clouds", ""], ["flash", "lightning"], ["birds", ""]],
+  [["clouds", ""], ["dbPetal", ""], ["beam", "pink"]],
+  [["bubbles", ""], ["dbFlame", "red"], ["birds", "crow"]],
+  [["sparkle", "glowfruit"], ["dust", "leaves"], ["birds", ""]],
+  [["flame", "red"], ["dbFlame", "blue"], ["birds", "crow"]],
+  [["flag", "arena"], ["flash", "fireworks"], ["birds", "dove"]],
+  [["dbBlast", ""], ["flag", "arena"], ["clouds", ""]],
+  [["dbHalo", ""], ["flag", "arena"], ["beam", "gold"]],
+  [["dbBlast", ""], ["dbHalo", ""], ["dust", "rocks"]],
+  [["dbBlast", ""], ["flag", "universes"], ["dbStar", ""]],
+  [["dbHalo", ""], ["flag", "arena"], ["clouds", ""]],
+  [["dbKi", "vortex"], ["dust", "leaves"], ["birds", ""]],
+  [["dbCrystal", ""], ["flame", "torch"], ["birds", "crow"]],
+  [["sparkle", "baseball"], ["flag", "universes"], ["birds", ""]]
+];
+const NARUTO_FX = [
+  [["nrLeaf", ""], ["nrFlag", "leaf"], ["nrBird", ""]],
+  [["nrCloud", ""], ["nrLeaf", ""], ["nrHawk", ""]],
+  [["glowpulse", ""], ["nrLeaf", ""], ["nrFlag", "leaf"]],
+  [["nrLeaf", ""], ["nrBell", "school"], ["nrBird", ""]],
+  [["nrSteam", ""], ["nrLantern", "red"], ["nrLeaf", ""]],
+  [["nrShuriken", ""], ["nrLeaf", ""], ["nrTarget", "post"]],
+  [["nrLeaf", "dense"], ["nrSnake", ""], ["nrGlow", ""]],
+  [["nrFall", ""], ["nrBird", ""], ["nrRainbow", ""]],
+  [["nrWave", ""], ["nrFish", ""], ["nrLeaf", "river"]],
+  [["glowpulse", ""], ["nrMaple", ""], ["nrGlow", ""]],
+  [["nrMaple", ""], ["nrCrow", ""], ["nrLantern", ""]],
+  [["glowpulse", ""], ["nrDove", ""], ["nrLeaf", ""]],
+  [["nrPetal", ""], ["nrGlow", ""], ["nrLeaf", ""]],
+  [["nrFlag", "villages"], ["nrLeaf", ""], ["nrBird", ""]],
+  [["nrDeer", ""], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["glowpulse", ""], ["nrLeaf", ""], ["nrBird", ""]],
+  [["nrFlag", "cloth"], ["nrLantern", "red"], ["nrBird", ""]],
+  [["nrLeaf", ""], ["nrBell", ""], ["nrBird", ""]],
+  [["nrSteam", ""], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["nrPetal", ""], ["nrButter", ""], ["shafts", ""]],
+  [["nrSteam", ""], ["nrLantern", "red"], ["nrLeaf", ""]],
+  [["nrCrow", ""], ["glowpulse", ""], ["nrLeaf", ""]],
+  [["nrLeaf", ""], ["nrBird", ""], ["shafts", ""]],
+  [["nrButter", ""], ["nrLeaf", ""], ["nrShuriken", ""]],
+  [["nrLeaf", ""], ["nrBell", ""], ["nrBird", ""]],
+  [["nrFlag", "leaf"], ["nrLeaf", ""], ["nrHawk", ""]],
+  [["nrLantern", ""], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["nrKunai", ""], ["nrLeaf", ""], ["nrTarget", ""]],
+  [["nrButter", ""], ["nrLeaf", ""], ["nrBird", ""]],
+  [["nrLeaf", ""], ["nrButter", ""], ["nrBird", ""]],
+  [["nrSand", ""], ["nrFlag", "sand"], ["nrHawk", ""]],
+  [["nrSand", ""], ["glowpulse", ""], ["nrFlag", "sand"]],
+  [["nrSand", "streaks"], ["nrCactus", ""], ["nrHawk", ""]],
+  [["nrRainFall", "drizzle"], ["nrWave", ""], ["nrFish", ""]],
+  [["nrRainFall", "drizzle"], ["glowpulse", ""], ["nrWave", ""]],
+  [["nrCloud", ""], ["nrBolt", "far"], ["nrBird", ""]],
+  [["nrCloud", ""], ["nrBolt", ""], ["nrFlag", "cloud"]],
+  [["nrCloud", ""], ["nrBolt", ""], ["nrBird", ""]],
+  [["nrRock", "rolling"], ["nrBird", ""], ["nrFlag", "stone"]],
+  [["nrRock", ""], ["nrBird", ""], ["nrFlag", "stone"]],
+  [["nrSnake", ""], ["nrLeaf", ""], ["nrCrow", ""]],
+  [["nrFall", ""], ["nrRainbow", ""], ["nrBird", ""]],
+  [["sparkle", "waterdrops"], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["dust", "grass"], ["nrButter", ""], ["nrLeaf", ""]],
+  [["nrWave", "river"], ["nrLeaf", ""], ["nrBird", ""]],
+  [["nrRainFall", "heavy"], ["glowpulse", ""], ["nrBolt", ""]],
+  [["nrRainFall", ""], ["glowpulse", ""], ["nrBolt", "far"]],
+  [["nrWave", ""], ["nrVortex", ""], ["nrBird", "sea"]],
+  [["nrSnow", ""], ["nrIce", ""], ["nrBird", ""]],
+  [["nrSnow", ""], ["nrRainbow", "ice"], ["nrFlag", ""]],
+  [["nrStar", "meteor"], ["nrStar", ""], ["nrGlow", ""]],
+  [["nrStar", ""], ["nrRock", "purple"], ["nrGlow", ""]],
+  [["nrWave", ""], ["nrBoat", "sail"], ["nrBird", "sea"]],
+  [["nrWave", ""], ["nrBird", "sea"], ["nrFlag", ""]],
+  [["nrWave", ""], ["glowpulse", ""], ["nrBird", "sea"]],
+  [["nrTea", ""], ["nrButter", ""], ["nrBird", ""]],
+  [["nrSteam", ""], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["nrBird", "flock"], ["nrLeaf", ""], ["nrWave", "lake"]],
+  [["nrTorch", ""], ["nrCrow", ""], ["nrLeaf", ""]],
+  [["nrMoon", ""], ["nrGlow", ""], ["nrWave", ""]],
+  [["nrMoon", ""], ["nrGlow", ""], ["nrFlag", ""]],
+  [["nrSnow", ""], ["nrFlag", "samurai"], ["nrCrow", ""]],
+  [["nrSnow", ""], ["nrTorch", ""], ["nrFlag", ""]],
+  [["nrWave", "river"], ["nrBoat", ""], ["nrBird", ""]],
+  [["nrWave", ""], ["nrTurtle", ""], ["nrBird", "sea"]],
+  [["nrTorch", ""], ["nrLeaf", ""], ["sparkle", "templebell"]],
+  [["nrLeaf", ""], ["nrGlow", ""], ["glowpulse", ""]],
+  [["nrToad", ""], ["nrFall", "oil"], ["nrLeaf", ""]],
+  [["nrFrogOil", ""], ["nrToad", ""], ["nrLeaf", ""]],
+  [["nrSnake", ""], ["nrRock", "glow"], ["nrGlow", ""]],
+  [["nrSlug", ""], ["nrLeaf", ""], ["nrGlow", ""]],
+  [["nrTorch", ""], ["nrCrow", ""], ["nrRock", "glow"]],
+  [["nrSnake", ""], ["glowpulse", ""], ["nrLeaf", ""]],
+  [["beam", "blue"], ["nrSnake", ""], ["glowpulse", ""]],
+  [["nrSnow", ""], ["nrSnake", ""], ["nrCrow", ""]],
+  [["nrFloat", ""], ["sparkle", "vortex"], ["beam", ""]],
+  [["nrSnow", "heavy"], ["nrIce", ""], ["nrBird", ""]],
+  [["nrLava", ""], ["nrFire", ""], ["dust", "embers"]],
+  [["nrSand", ""], ["beam", "blazingsun"], ["nrBird", ""]],
+  [["nrLeaf", ""], ["nrGlow", ""], ["nrMoon", ""]],
+  [["nrBamboo", ""], ["nrGlow", ""], ["nrBird", ""]],
+  [["nrLeaf", ""], ["nrDeer", ""], ["nrGlow", ""]],
+  [["nrWave", ""], ["nrFish", ""], ["nrLeaf", "lake"]],
+  [["nrFall", ""], ["nrRainbow", ""], ["nrBird", ""]],
+  [["nrSakura", ""], ["nrButter", ""], ["nrBird", ""]],
+  [["nrPetal", ""], ["nrButter", ""], ["nrBee", ""]],
+  [["nrCloud", ""], ["nrHawk", ""], ["nrLeaf", ""]],
+  [["nrBamboo", ""], ["nrGlow", ""], ["nrBird", ""]],
+  [["nrWave", ""], ["nrBoat", ""], ["nrBird", "sea"]],
+  [["nrBoat", ""], ["nrWave", ""], ["nrBird", "sea"]],
+  [["nrFlag", "cloth"], ["nrSand", ""], ["nrBird", ""]],
+  [["nrCloud", ""], ["nrFlag", "cloth"], ["nrBird", ""]],
+  [["nrRainFall", "drizzle"], ["nrLantern", ""], ["nrFish", ""]],
+  [["nrFlag", "leaf"], ["nrLeaf", ""], ["nrDove", ""]],
+  [["nrSand", ""], ["nrFlag", ""], ["nrBird", ""]],
+  [["nrSand", ""], ["nrFlag", "sand"], ["nrHawk", ""]],
+  [["nrCloud", ""], ["nrBolt", ""], ["nrBird", ""]],
+  [["nrRainFall", "drizzle"], ["nrWave", ""], ["nrFish", ""]],
+  [["nrRock", ""], ["nrBird", ""], ["nrFlag", "stone"]],
+  [["nrSnake", ""], ["nrLeaf", ""], ["nrCrow", ""]]
+];
+const HARRYPOTTER_FX = [
+  [["hpOwl", ""], ["hpCandle", ""], ["hpSpark", ""]],
+  [["hpCandle", ""], ["hpStar", "ceiling"], ["hpSpark", ""]],
+  [["hpFire", "hearth"], ["sway", "portrait"], ["hpSpark", ""]],
+  [["glowpulse", "lake"], ["hpCandle", "green"], ["hpBubble", ""]],
+  [["hpStar", ""], ["hpBook", ""], ["flash", "blue"]],
+  [["hpFlower", "yellow"], ["animal", "bee"], ["shafts", ""]],
+  [["swirl", "telescope"], ["hpStar", "meteor"], ["hpSpark", ""]],
+  [["hpBook", ""], ["dust", "book"], ["toplights", ""]],
+  [["hpBook", "chained"], ["hpSpell", "purple"], ["smoke", "cold"]],
+  [["hpMandrake", ""], ["hpFlower", ""], ["hpPotion", ""]],
+  [["hpPotion", "vial"], ["hpPotion", "heal"], ["hpCandle", "white"]],
+  [["swirl", "stairs"], ["sway", "portrait"], ["hpSpark", ""]],
+  [["hpVeil", "door"], ["hpSpell", "transform"], ["flash", "gold"]],
+  [["hpPhoenix", ""], ["swirl", "silver"], ["hpStar", ""]],
+  [["hpSnitch", ""], ["hpBroom", ""], ["swirl", "hoop"]],
+  [["sway", "tentacle"], ["waves", "lap"], ["hpBubble", ""]],
+  [["sparkle", "firefly-blue"], ["hpSpider", ""], ["sway", "leaf-magic"]],
+  [["hpPumpkin", ""], ["hpOwl", ""], ["smoke", "chimney"]],
+  [["hpOwl", ""], ["petals", "feather"], ["shafts", "moon"]],
+  [["hpSnake", "statue"], ["drips", ""], ["hpSnake", "eyes"]],
+  [["hpPotion", ""], ["hpPotion", "cauldron"], ["hpFire", "green"]],
+  [["hpCrystal", ""], ["smoke", "tea"], ["flash", "purple"]],
+  [["sway", "willow"], ["sway", "leaf-swirl"], ["birds", "flee"]],
+  [["hpTrain", "pass"], ["smoke", "steam"], ["hpSpark", ""]],
+  [["boat", "row"], ["glowpulse", "lantern"], ["waves", "lap"]],
+  [["hpBroom", ""], ["hpBroom", "quaffle"], ["hpSpark", ""]],
+  [["petals", "feather"], ["hpSpark", ""], ["hpBook", "circle"]],
+  [["hpSpell", ""], ["swirl", "boggart"], ["hpBook", "open"]],
+  [["hpSpell", "transform"], ["hpSpell", "transform"], ["hpSpell", "transform"]],
+  [["hpFountain", ""], ["birds", ""], ["hpFlower", ""]],
+  [["snowFx", "roof"], ["toplights", ""], ["hpOwl", ""]],
+  [["hpButterbeer", ""], ["hpCandle", ""], ["smoke", "warm"]],
+  [["hpCandy", ""], ["hpChocolate", ""], ["petals", "wrapper"]],
+  [["hpCandy", "toy"], ["hpFirework", "cracker"], ["bubbles", "balloon"]],
+  [["sway", "window"], ["hpGhost", ""], ["sway", "branch"]],
+  [["hpTrain", "arrive"], ["smoke", "steam"], ["toplights", ""]],
+  [["hpCandle", "pink"], ["smoke", "tea"], ["hpFlower", "rose"]],
+  [["hpOwl", ""], ["hpOwlPost", ""], ["petals", "feather"]],
+  [["hpQuill", ""], ["sparkle", "ink"], ["hpScroll", "parchment"]],
+  [["swirl", "magic"], ["flash", ""], ["hpBell", "door"]],
+  [["neon", "sign"], ["hpOwl", ""], ["hpSpark", ""]],
+  [["hpPotion", "cauldron"], ["hpCandle", ""], ["hpButterbeer", "steam"]],
+  [["vehicle", "minecart"], ["hpCoin", "gold"], ["hpDragon", "tail"]],
+  [["hpWand", "box"], ["hpSpell", ""], ["sparkle", "magic"]],
+  [["hpBook", ""], ["hpBook", "monster"], ["hpScroll", "paper"]],
+  [["hpFirework", ""], ["hpCandy", "toy"], ["flash", "orange"]],
+  [["neon", "green"], ["smoke", "cold"], ["hpGhost", ""]],
+  [["swirl", "dark"], ["hpSpell", "black"], ["hpCandle", "black"]],
+  [["hpOwl", ""], ["animal", "rat"], ["petals", "fur"]],
+  [["hpOwl", ""], ["petals", "feather"], ["glowpulse", "eyes"]],
+  [["hpCloak", ""], ["hpQuill", "thread"], ["hpCloak", "fabric"]],
+  [["sparkle", "icecream"], ["smoke", "cold"], ["sway", "spoon"]],
+  [["swirl", "elevator"], ["hpScroll", ""], ["hpFountain", ""]],
+  [["hpFountain", ""], ["flash", "gold"], ["hpCoin", ""]],
+  [["hpCrystal", "prophecy"], ["hpVeil", "door"], ["flash", "purple"]],
+  [["swirl", "chair"], ["flash", "red"], ["hpChain", ""]],
+  [["hpScroll", ""], ["hpPhoenix", "feather"], ["toplights", ""]],
+  [["hpFloo", "green"], ["hpFloo", "powder"], ["flash", "green"]],
+  [["swirl", "elevator"], ["hpScroll", ""], ["swirl", "elevator"]],
+  [["hpWand", ""], ["flash", "red"], ["hpScroll", "magic"]],
+  [["hpDementor", ""], ["waves", "lap"], ["beam", "sweep"]],
+  [["hpDementor", ""], ["smoke", "cold"], ["hpRaven", "sea"]],
+  [["hpChain", "iron"], ["smoke", "cold"], ["flash", "gray"]],
+  [["waves", "lap"], ["boat", "patrol"], ["clouds", "dark"]],
+  [["boat", "dock"], ["toplights", ""], ["waves", "lap"]],
+  [["hpThestral", "carriage"], ["hpFlower", ""], ["shafts", ""]],
+  [["boat", "ship"], ["snowFx", ""], ["hpFire", "red"]],
+  [["toplights", ""], ["snowFx", "roof"], ["hpOwl", ""]],
+  [["glowpulse", "tomb"], ["hpFlower", ""], ["sparkle", "firefly"]],
+  [["windFx", "cold"], ["hpRaven", ""], ["toplights", "dim"]],
+  [["sway", "window"], ["hpGhost", ""], ["sway", "branch"]],
+  [["hpTime", ""], ["smoke", "chimney"], ["hpOwl", ""]],
+  [["toplights", ""], ["animal", "peacock"], ["hpSpell", "green"]],
+  [["hpVeil", "house"], ["sway", "curtain"], ["hpCandle", ""]],
+  [["waves", "lap"], ["hpSpark", ""], ["hpOwl", ""]],
+  [["hpMandrake", "turnip"], ["hpFlower", ""], ["flash", "orange"]],
+  [["hpPotion", "vial"], ["hpPotion", "heal"], ["hpFlower", ""]],
+  [["hpVeil", "tent"], ["hpSnitch", ""], ["hpFirework", ""]],
+  [["hpRaven", ""], ["hpSpell", "black"], ["snowFx", ""]],
+  [["waves", "lap"], ["hpSpell", "green"], ["hpPotion", "lake"]],
+  [["hpSnake", ""], ["hpSpell", "black"], ["sway", "leaf-dry"]],
+  [["hpCandle", "black"], ["hpPotion", ""], ["hpRaven", ""]],
+  [["flow", "river"], ["hpOwl", ""], ["hpFlower", "wild"]],
+  [["waves", "lap"], ["toplights", ""], ["hpOwl", ""]],
+  [["sway", "leaf-gold"], ["hpPatronus", ""], ["flow", "stream"]],
+  [["toplights", "amber"], ["vehicle", "car"], ["hpOwl", ""]],
+  [["vehicle", "train"], ["toplights", ""], ["birds", "pigeon"]],
+  [["hpVeil", "cart"], ["hpTrain", "steam"], ["hpSpark", ""]],
+  [["vehicle", "car"], ["toplights", ""], ["birds", ""]],
+  [["vehicle", "bus"], ["neon", "color"], ["rainFx", ""]],
+  [["toplights", "window"], ["hpRaven", ""], ["sway", "leaf"]],
+  [["bell", ""], ["hpRaven", ""], ["hpCandle", "white"]],
+  [["glowpulse", "tomb-green"], ["hpGhost", ""], ["sparkle", "firefly"]],
+  [["hpSnake", ""], ["birds", ""], ["sway", "leaf"]],
+  [["waves", "lap"], ["birds", "gull"], ["sparkle", "shell"]],
+  [["boat", "river"], ["waves", "lap"], ["birds", ""]],
+  [["hpRaven", "tower"], ["toplights", ""], ["flag", ""]],
+  [["birds", "pigeon"], ["fountain", ""], ["vehicle", "bus"]],
+  [["birds", "swan"], ["sway", "leaf-gold"], ["boat", ""]],
+  [["sway", "lift"], ["boat", ""], ["toplights", ""]]
+];
+const STARWARS_FX = [
+  [["swShip", ""], ["swSand", ""], ["swNeon", "blink"]],
+  [["swNeon", "color"], ["swDrink", ""], ["swSmoke", ""]],
+  [["glowpulse", "sunset"], ["swSand", ""], ["swHeat", ""]],
+  [["swFire", "torch"], ["swSmoke", ""], ["swDroid", ""]],
+  [["swTentacle", ""], ["swSand", "vortex"], ["swHeat", ""]],
+  [["swPodracer", ""], ["swSand", ""], ["swFlag", ""]],
+  [["swShip", ""], ["swSand", ""], ["swLight", "market"]],
+  [["swSand", "vortex"], ["swRock", ""], ["shafts", "sun"]],
+  [["swFire", "camp"], ["swSand", ""], ["sway", "totem"]],
+  [["swSandcrawler", ""], ["swLight", "sandcrawler"], ["swDroid", ""]],
+  [["swShip", ""], ["swSand", ""], ["swLight", "town"]],
+  [["swShip", "canyon"], ["swSand", ""], ["swRock", ""]],
+  [["swSnow", ""], ["swLight", "base"], ["swShip", ""]],
+  [["swIce", "fall"], ["swSteam", "cold"], ["glowpulse", "eyes"]],
+  [["swAtat", ""], ["swSnow", "blowing"], ["swLaser", ""]],
+  [["swSnow", ""], ["swLight", "blink"], ["swSteam", "cold"]],
+  [["swShip", "takeoff"], ["swSnow", "blowing"], ["swLight", "landing"]],
+  [["swIce", ""], ["swSteam", "cold"], ["drips", "ice"]],
+  [["swSnow", ""], ["windFx", "ice"], ["beam", "aurora"]],
+  [["swSnow", ""], ["swLight", "sweep"], ["swShip", ""]],
+  [["swLight", "lantern"], ["swLeaf", ""], ["swVine", ""]],
+  [["swFirefly", ""], ["swLeaf", ""], ["shafts", ""]],
+  [["swLight", "bunker"], ["swLeaf", ""], ["swLaser", ""]],
+  [["swShip", ""], ["swLeaf", ""], ["swLight", "landing"]],
+  [["flow", "stream"], ["swLeaf", "river"], ["swFirefly", ""]],
+  [["swLeaf", ""], ["swVine", ""], ["swBird", ""]],
+  [["swFire", "torch"], ["swLeaf", ""], ["swSmoke", ""]],
+  [["flame", "candle"], ["swFlower", "forest"], ["swFirefly", ""]],
+  [["swLightsaber", ""], ["swShip", ""], ["swLight", "temple"]],
+  [["swForce", "podium"], ["swLight", "senate"], ["swShip", ""]],
+  [["swShip", ""], ["swLight", "plaza"], ["swFlag", ""]],
+  [["swLight", "city"], ["swShip", ""], ["sway", "curtain"]],
+  [["swHologram", "book"], ["flash", "blue"], ["swLight", "library"]],
+  [["swirl", "chair"], ["shafts", ""], ["swLightsaber", ""]],
+  [["swShip", ""], ["swLight", "residence"], ["swHologram", "billboard"]],
+  [["swNeon", "blink"], ["swShip", ""], ["swHologram", "sign"]],
+  [["swNeon", "color"], ["swShip", ""], ["swSmoke", ""]],
+  [["swDroid", ""], ["swEngine", "weld"], ["vehicle", "belt"]],
+  [["swShip", "takeoff"], ["swLight", "landing"], ["swShip", ""]],
+  [["swNeon", "dim"], ["swSteam", ""], ["swShip", "under"]],
+  [["waterfall", ""], ["swBird", ""], ["swFlag", "naboo"]],
+  [["swShip", ""], ["toplights", ""], ["waterfall", ""]],
+  [["swBubble", ""], ["glowpulse", "underwater"], ["swFish", ""]],
+  [["swFirefly", ""], ["swSteam", ""], ["swLeaf", ""]],
+  [["waves", "lap"], ["boat", ""], ["swBird", ""]],
+  [["waterfall", ""], ["rainbowFx", ""], ["swSteam", ""]],
+  [["swLeaf", ""], ["swFirefly", ""], ["shafts", ""]],
+  [["swShip", "takeoff"], ["swLight", "hangar"], ["swShip", ""]],
+  [["swBubble", ""], ["glowpulse", "blue"], ["swCrystal", "statue"]],
+  [["swFlower", "wild"], ["sway", "grass"], ["swBird", ""]],
+  [["swSteam", ""], ["swFirefly", ""], ["sway", "tree"]],
+  [["swSteam", "cold"], ["flash", "red"], ["drips", ""]],
+  [["swSmoke", "chimney"], ["swFirefly", ""], ["swLeaf", ""]],
+  [["swLeaf", ""], ["swSteam", ""], ["swFirefly", ""]],
+  [["swXwing", "rise"], ["waves", "lap"], ["swSteam", ""]],
+  [["swLeaf", ""], ["swFirefly", ""], ["swCrystal", "root"]],
+  [["swLava", ""], ["swEngine", "sparks"], ["swSmoke", "black"]],
+  [["swLava", ""], ["swEngine", "sparks"], ["swHeat", ""]],
+  [["swDroid", ""], ["swEngine", "weld"], ["swLava", ""]],
+  [["swShip", ""], ["swLava", ""], ["swSmoke", ""]],
+  [["swLava", "fall"], ["swEngine", "sparks"], ["swHeat", ""]],
+  [["swLava", "bridge"], ["swEngine", "sparks"], ["swSmoke", ""]],
+  [["swLaser", "blue"], ["swShip", ""], ["swLight", "blink"]],
+  [["swLight", "console"], ["flash", "blue"], ["swShip", "window"]],
+  [["swLaser", "charge"], ["swLight", "dish"], ["swEngine", "flash"]],
+  [["swTie", "launch"], ["swLight", "hangar"], ["swShip", ""]],
+  [["flow", "trash"], ["swForce", "crush"], ["swAlarm", ""]],
+  [["swShip", "dock"], ["swLight", "dock"], ["flash", ""]],
+  [["swSnow", ""], ["swLaser", "red"], ["swShip", ""]],
+  [["swShip", ""], ["swLight", "station"], ["flash", ""]],
+  [["swXwing", ""], ["swLight", "base"], ["swShip", "takeoff"]],
+  [["clouds", ""], ["swShip", ""], ["swLight", "station"]],
+  [["swShip", ""], ["swHyperdrive", ""], ["swLight", "blink"]],
+  [["swShip", ""], ["swLight", "ship"], ["swTie", "launch"]],
+  [["swXwing", ""], ["swLaser", "red"], ["swLight", "wing"]],
+  [["swTie", ""], ["swLaser", "blue"], ["swLight", "blink"]],
+  [["swShip", ""], ["swLight", "ship"], ["swEngine", "engine"]],
+  [["swShip", ""], ["swLaser", ""], ["swLight", "ship"]],
+  [["swShip", ""], ["swLight", "ship"], ["flash", ""]],
+  [["swShip", ""], ["swSnow", "ship"], ["swLight", "ship"]],
+  [["swAsteroid", ""], ["swShip", "weave"], ["flash", ""]],
+  [["swHyperdrive", "streak"], ["flash", "blue"], ["swShip", ""]],
+  [["clouds", ""], ["swShip", ""], ["toplights", ""]],
+  [["clouds", ""], ["swLight", "mine"], ["swShip", ""]],
+  [["swSand", ""], ["swShip", "wreck"], ["swEngine", "flash"]],
+  [["swSand", ""], ["swLight", "market"], ["swShip", ""]],
+  [["waves", "lap"], ["swBird", ""], ["swCrystal", ""]],
+  [["waves", "lap"], ["sway", "net"], ["swLight", "village"]],
+  [["waves", "lap"], ["swShip", ""], ["sway", "palm"]],
+  [["swLight", "tower"], ["swShip", ""], ["waves", "lap"]],
+  [["swSand", ""], ["sway", "rock"], ["animal", "creature"]],
+  [["swDroid", ""], ["swEngine", "weld"], ["vehicle", "belt"]],
+  [["rainFx", ""], ["waves", "lap"], ["toplights", ""]],
+  [["rainFx", ""], ["swShip", ""], ["swLight", "landing"]],
+  [["swFlower", ""], ["swBird", ""], ["waterfall", ""]],
+  [["swSnow", ""], ["clouds", ""], ["swBird", ""]],
+  [["swLeaf", ""], ["swCrystal", ""], ["swBird", ""]],
+  [["swShip", ""], ["swLight", "base"], ["swLeaf", ""]],
+  [["swLeaf", ""], ["swVine", ""], ["swBird", ""]],
+  [["swLight", "lantern"], ["swLeaf", ""], ["swSmoke", "chimney"]]
+];
+const DC_FX = [
+  [["dcBatsignal", ""], ["dcBat", ""], ["rainFx", "drizzle"]],
+  [["dcBat", ""], ["neon", "batcomputer"], ["waterfall", "small"]],
+  [["dcBat", ""], ["toplights", ""], ["sway", "leaf-gold"]],
+  [["toplights", ""], ["birds", "crow"], ["dcLightning", ""]],
+  [["toplights", ""], ["dcBat", ""], ["clouds", ""]],
+  [["beam", "sweep"], ["dcWave", "island"], ["boat", "patrol"]],
+  [["neon", "ice-blue"], ["smoke", "cold"], ["snowFx", "light"]],
+  [["flag", "gotham"], ["toplights", ""], ["birds", "pigeon"]],
+  [["toplights", "amber"], ["smoke", "sewer"], ["dcBat", ""]],
+  [["wheel", ""], ["neon", "color"], ["bubbles", "balloon"]],
+  [["smoke", "chemical"], ["toplights", ""], ["flash", "green"]],
+  [["bell", ""], ["dcBat", ""], ["toplights", ""]],
+  [["swirl", "clock"], ["toplights", ""], ["dcBat", ""]],
+  [["boat", ""], ["dcWave", "shore"], ["toplights", ""]],
+  [["neon", "police"], ["vehicle", "police"], ["flag", "gcpd"]],
+  [["toplights", ""], ["vehicle", "armored"], ["dcBat", ""]],
+  [["dcVine", "poison"], ["bloom", "poison"], ["sway", "leaf"]],
+  [["bloom", "poison"], ["dcVine", ""], ["animal", "moth"]],
+  [["toplights", ""], ["dcBat", ""], ["sway", "leaf-gold"]],
+  [["sparkle", "firefly"], ["birds", "crow"], ["glowpulse", "lantern"]],
+  [["vehicle", "tram"], ["toplights", ""], ["dcBat", ""]],
+  [["cables", ""], ["boat", ""], ["dcBat", ""]],
+  [["sway", "crane"], ["boat", "cargo"], ["dcWave", "shore"]],
+  [["toplights", ""], ["sway", "leaf-gold"], ["birds", ""]],
+  [["birds", ""], ["sway", "leaf"], ["toplights", ""]],
+  [["toplights", ""], ["flag", "gotham"], ["birds", "pigeon"]],
+  [["dcWave", ""], ["birds", ""], ["toplights", ""]],
+  [["smoke", "sewer"], ["toplights", "amber"], ["dcBat", ""]],
+  [["toplights", ""], ["sway", "leaf-street"], ["birds", "crow"]],
+  [["toplights", ""], ["flash", "flare"], ["flag", "team"]],
+  [["dcSpeed", "red-blue"], ["toplights", ""], ["plane", ""]],
+  [["swirl", "globe"], ["plane", "heli"], ["toplights", ""]],
+  [["neon", "green"], ["dcLaser", ""], ["plane", "heli"]],
+  [["beam", "energy"], ["toplights", ""], ["plane", "satellite"]],
+  [["flag", "metropolis"], ["toplights", ""], ["birds", "pigeon"]],
+  [["fountain", ""], ["boat", "swan"], ["sway", "leaf"]],
+  [["toplights", "amber"], ["smoke", "sewer"], ["vehicle", "car"]],
+  [["dcKryptonite", "crystal"], ["snowFx", ""], ["beam", "aurora"]],
+  [["flag", "justice-league"], ["dcSpeed", "red-blue"], ["toplights", ""]],
+  [["toplights", ""], ["dcKryptonite", ""], ["birds", ""]],
+  [["toplights", ""], ["sway", "leaf-gold"], ["birds", ""]],
+  [["boat", ""], ["dcWave", "shore"], ["toplights", ""]],
+  [["cables", ""], ["boat", ""], ["dcSpeed", "red-blue"]],
+  [["plane", "takeoff"], ["toplights", ""], ["clouds", ""]],
+  [["birds", ""], ["sway", "leaf"], ["toplights", ""]],
+  [["bloom", ""], ["animal", "butterfly"], ["shafts", ""]],
+  [["toplights", ""], ["plane", "heli"], ["flag", "hospital"]],
+  [["vehicle", "tram"], ["toplights", ""], ["shafts", ""]],
+  [["toplights", ""], ["birds", "pigeon"], ["sway", "leaf-gold"]],
+  [["toplights", ""], ["flash", "flare"], ["flag", "team"]],
+  [["dcSpeed", "gold-red"], ["dcLightning", "gold"], ["vehicle", "tram"]],
+  [["dcLightning", "gold"], ["toplights", ""], ["dcSpeed", ""]],
+  [["dcLightning", "gold"], ["dcSpeed", ""], ["vehicle", "tram"]],
+  [["beam", "arrow"], ["toplights", ""], ["birds", ""]],
+  [["swirl", "clock"], ["beam", "arrow"], ["toplights", ""]],
+  [["neon", "green"], ["plane", "heli"], ["beam", "arrow"]],
+  [["dcRing", ""], ["dcWave", "shore"], ["plane", ""]],
+  [["neon", "color"], ["dcWave", "shore"], ["birds", ""]],
+  [["sway", "wheat"], ["dcSpeed", "red-blue"], ["birds", ""]],
+  [["dcLightning", "red-gold"], ["bell", "tower"], ["birds", ""]],
+  [["toplights", ""], ["sparkle", "star"], ["birds", ""]],
+  [["birds", "eagle"], ["toplights", ""], ["clouds", ""]],
+  [["toplights", "amber"], ["birds", "crow"], ["vehicle", "car"]],
+  [["flash", "shrink"], ["animal", "ant"], ["sway", "leaf"]],
+  [["toplights", ""], ["dcWave", "shore"], ["birds", ""]],
+  [["dcWave", "shore"], ["beam", "sweep"], ["boat", ""]],
+  [["toplights", ""], ["birds", ""], ["dcWave", "shore"]],
+  [["dcSpeed", "red-blue"], ["toplights", ""], ["plane", ""]],
+  [["dcLightning", "white"], ["neon", "color"], ["vehicle", "bus"]],
+  [["neon", "green"], ["sway", "leaf"], ["birds", ""]],
+  [["dcWave", "shore"], ["flame", "gold"], ["birds", ""]],
+  [["bubbles", ""], ["fishArc", ""], ["glowpulse", "underwater"]],
+  [["dcOmega", ""], ["lava", ""], ["lava", "rock"]],
+  [["flash", "gold"], ["bloom", "energy"], ["birds", ""]],
+  [["dcRing", ""], ["toplights", ""], ["sparkle", "meteor"]],
+  [["sparkle", "crystal-red"], ["plane", "ship"], ["sparkle", "meteor"]],
+  [["birds", "eagle"], ["plane", "ship"], ["toplights", ""]],
+  [["plane", "ship"], ["flash", "blue"], ["sparkle", "meteor"]],
+  [["flash", "orange"], ["birds", ""], ["bloom", "energy"]],
+  [["cloudTop", "earth"], ["plane", "ship"], ["flash", "white"]],
+  [["dcRing", ""], ["sway", "tree"], ["sparkle", "meteor"]],
+  [["flash", "gold"], ["plane", "ship"], ["toplights", ""]],
+  [["flash", "purple"], ["bloom", "energy"], ["sparkle", "meteor"]],
+  [["dcLightning", "gold"], ["sway", "rock"], ["swirl", "gold"]],
+  [["plane", "ship"], ["flash", "blue"], ["toplights", ""]],
+  [["swirl", "white"], ["sway", "rock"], ["flash", "white"]],
+  [["dcLightning", "red-gold"], ["flame", "gold"], ["sparkle", "ancient"]],
+  [["glowpulse", "crack"], ["sway", "rock"], ["flash", "red"]],
+  [["dcLightning", "gold-run"], ["dcSpeed", "gold-red"], ["swirl", "energy"]],
+  [["sparkle", "gem"], ["animal", "butterfly-glow"], ["flash", "rainbow"]],
+  [["animal", "dino"], ["waterfall", ""], ["birds", ""]],
+  [["bubbles", "dream"], ["flash", "purple"], ["sparkle", "star"]],
+  [["toplights", ""], ["birds", "crow"], ["sway", "leaf"]],
+  [["sway", "rock"], ["flash", "white"], ["swirl", "white"]],
+  [["waterfall", ""], ["birds", ""], ["sway", "leaf"]],
+  [["dcLightning", "gold"], ["dust", "sand"], ["flag", "khandaq"]],
+  [["snowFx", ""], ["flag", "prayer"], ["clouds", ""]],
+  [["animal", "dino"], ["waterfall", ""], ["birds", ""]],
+  [["snowFx", ""], ["toplights", ""], ["birds", "crow"]],
+  [["flash", "white"], ["sway", "rock"], ["swirl", "energy"]]
+];
+const GENSHIN_FX = [
+  [["giDandelion", ""], ["flag", "anemo"], ["birds", "pigeon"]],
+  [["bell", ""], ["shafts", "stained"], ["giDandelion", ""]],
+  [["fountain", ""], ["birds", "pigeon"], ["sway", "leaf-gold"]],
+  [["giWindwheel", ""], ["giAnemo", "leaves"], ["giDandelion", ""]],
+  [["toplights", ""], ["giLantern", "tavern"], ["flame", "candle"]],
+  [["waves", "lap"], ["fishArc", "jump"], ["birds", ""]],
+  [["sway", "leaf"], ["giFirefly", ""], ["shafts", ""]],
+  [["reflect", "meteor"], ["giFirefly", ""], ["waves", "gentle"]],
+  [["animal", "wolf"], ["sway", "leaf"], ["shafts", "moon"]],
+  [["giTorch", "green"], ["animal", "wolf"], ["sway", "leaf"]],
+  [["giAnemo", ""], ["clouds", ""], ["giAnemo", "flash"]],
+  [["giCrystal", "blue"], ["giAnemo", "leaves"], ["birds", ""]],
+  [["waves", "island"], ["birds", "gull"], ["swirl", "sundial"]],
+  [["waves", "lap"], ["birds", "gull"], ["giDandelion", ""]],
+  [["smoke", "chimney"], ["bloom", "wild"], ["birds", ""]],
+  [["boat", "sail"], ["giLantern", "red"], ["sparkle", "firework"]],
+  [["giLantern", "red"], ["smoke", "chimney"], ["flag", "signal"]],
+  [["sway", "rice"], ["petals", ""], ["birds", ""]],
+  [["waves", "crash"], ["birds", "gull"], ["giGeo", ""]],
+  [["clouds", ""], ["bloom", "lotus"], ["birds", "crane"]],
+  [["giLantern", "red"], ["birds", ""], ["clouds", ""]],
+  [["clouds", ""], ["bloom", "glaze"], ["birds", "crane"]],
+  [["bloom", "lotus"], ["giKoi", ""], ["waves", "gentle"]],
+  [["giFirefly", ""], ["bloom", "lotus"], ["giDendro", "light"]],
+  [["giFirefly", "blue"], ["bloom", ""], ["sway", "leaf"]],
+  [["giGeo", ""], ["giCrystal", "ancient"], ["giSand", ""]],
+  [["giCrystal", "amber"], ["birds", "eagle"], ["clouds", ""]],
+  [["giLantern", "red"], ["petals", ""], ["birds", ""]],
+  [["smoke", "tea"], ["giLantern", "red"], ["petals", ""]],
+  [["giCrystal", "salt"], ["waves", "lap"], ["birds", "gull"]],
+  [["giPetal", ""], ["giLantern", "paper"], ["birds", ""]],
+  [["giPetal", ""], ["waves", "lap"], ["birds", ""]],
+  [["giBell", ""], ["giPetal", ""], ["giLantern", "paper"]],
+  [["giPetal", ""], ["clouds", ""], ["giElectro", "far"]],
+  [["giPetal", "dense"], ["petals", "glow"], ["birds", ""]],
+  [["giElectro", ""], ["birds", "crow"], ["giCrystal", "purple"]],
+  [["giHydro", ""], ["fishArc", ""], ["waves", "lap"]],
+  [["giHydro", ""], ["bloom", "coral"], ["waves", "gentle"]],
+  [["giElectro", ""], ["sparkle", "bone"], ["birds", "crow"]],
+  [["giPyro", "forge"], ["giPyro", "sparks"], ["smoke", "forge"]],
+  [["giElectro", ""], ["giPetal", ""], ["birds", "crow"]],
+  [["giFirefly", ""], ["sway", "leaf"], ["shafts", ""]],
+  [["birds", ""], ["waves", "lap"], ["sway", "leaf-gold"]],
+  [["giLantern", "paper"], ["petals", ""], ["waves", "lap"]],
+  [["animal", "cat"], ["giBell", ""], ["giPetal", ""]],
+  [["sway", "leaf"], ["bloom", ""], ["birds", ""]],
+  [["sway", "leaf-gold"], ["giDendro", "light"], ["birds", ""]],
+  [["sway", "leaf"], ["giButterfly", ""], ["giFirefly", ""]],
+  [["giDendro", "green"], ["giButterfly", ""], ["bloom", ""]],
+  [["boat", "sail"], ["flag", ""], ["waves", "lap"]],
+  [["sway", "leaf"], ["giDendro", ""], ["birds", ""]],
+  [["sway", "leaf"], ["giButterfly", ""], ["shafts", ""]],
+  [["giSand", ""], ["giAnemo", "desert"], ["giStar", "meteor"]],
+  [["giSand", ""], ["flash", "gold"], ["birds", "eagle"]],
+  [["smoke", "chimney"], ["giSand", "light"], ["bloom", "desert"]],
+  [["flash", "gold"], ["giSand", ""], ["giCrystal", "ancient"]],
+  [["flag", "cloth"], ["giSand", ""], ["giPyro", "camp"]],
+  [["giDendro", ""], ["giButterfly", ""], ["sway", "leaf"]],
+  [["toplights", ""], ["sway", "leaf"], ["birds", ""]],
+  [["giSand", ""], ["birds", "eagle"], ["flash", "gold"]],
+  [["fountain", ""], ["flag", "fontaine"], ["birds", ""]],
+  [["toplights", ""], ["flag", ""], ["petals", ""]],
+  [["boat", "sail"], ["waves", "lap"], ["flag", ""]],
+  [["fountain", "high"], ["rainbowFx", ""], ["giHydro", ""]],
+  [["boat", "aquabus"], ["waves", "lap"], ["flag", ""]],
+  [["boat", "fishing"], ["waves", "lap"], ["birds", "gull"]],
+  [["sway", "leaf-gold"], ["birds", ""], ["waves", "lap"]],
+  [["waves", "lap"], ["fishArc", ""], ["giHydro", ""]],
+  [["toplights", ""], ["giHydro", ""], ["flash", "blue"]],
+  [["boat", "aquabus"], ["toplights", ""], ["petals", ""]],
+  [["clouds", ""], ["bloom", ""], ["birds", ""]],
+  [["sway", "willow"], ["giHydro", ""], ["shafts", ""]],
+  [["giPyro", ""], ["flag", "natlan"], ["sparkle", "firework"]],
+  [["smoke", "steam"], ["giHydro", ""], ["petals", ""]],
+  [["waves", "lap"], ["fishArc", ""], ["petals", ""]],
+  [["giCrystal", "mountain"], ["birds", ""], ["bloom", "rock"]],
+  [["sway", "leaf"], ["birds", ""], ["giDendro", "light"]],
+  [["sway", "feather"], ["birds", ""], ["petals", ""]],
+  [["giFirefly", ""], ["giStar", ""], ["giAnemo", "night"]],
+  [["bloom", ""], ["giButterfly", ""], ["birds", ""]],
+  [["lava", ""], ["giPyro", ""], ["lava", "rock"]],
+  [["giPyro", "flash"], ["giCrystal", "ancient"], ["birds", ""]],
+  [["toplights", ""], ["giCryo", ""], ["flag", ""]],
+  [["waves", "lap"], ["birds", "gull"], ["giCryo", "light"]],
+  [["beam", "sweep"], ["waves", "lap"], ["birds", "gull"]],
+  [["giCryo", ""], ["toplights", ""], ["flag", "snezhnaya"]],
+  [["giCryo", ""], ["toplights", ""], ["flag", ""]],
+  [["ice", "crack"], ["giCryo", ""], ["birds", ""]],
+  [["toplights", ""], ["giCryo", ""], ["smoke", "chimney"]],
+  [["waves", "lap"], ["birds", "gull"], ["bloom", "wild"]],
+  [["giHydro", "glow"], ["fishArc", ""], ["giHydro", ""]],
+  [["giCrystal", ""], ["sway", "rock"], ["flash", "gold"]],
+  [["clouds", ""], ["flash", "white"], ["giStar", ""]],
+  [["waves", "lap"], ["birds", "gull"], ["bloom", "wild"]],
+  [["flash", "purple"], ["giCrystal", "ancient"], ["birds", "crow"]],
+  [["swirl", "purple"], ["sway", "rock"], ["flash", "purple"]],
+  [["giAnemo", ""], ["giDandelion", ""], ["birds", ""]],
+  [["giCryo", "heavy"], ["ice", "crack"], ["birds", "eagle"]],
+  [["bloom", "cecilia"], ["giButterfly", ""], ["giAnemo", "petals"]],
+  [["giLantern", "red"], ["clouds", ""], ["sparkle", "firework"]]
+];
+const MINECRAFT_FX = [
+  [["bloom", "sunflower"], ["mcBee", ""], ["mcPollen", ""]],
+  [["mcLeaf", "oak"], ["mcBee", ""], ["shafts", ""]],
+  [["mcLeaf", "birch"], ["mcBee", ""], ["bloom", "white"]],
+  [["mcLeaf", "dark-oak"], ["mcGlow", "mushroom"], ["mcSpore", ""]],
+  [["petals", "sakura"], ["mcBee", ""], ["petals", "wind"]],
+  [["bloom", "wild"], ["mcBee", ""], ["sway", "grass"]],
+  [["sway", "grass"], ["bloom", "dandelion"], ["clouds", ""]],
+  [["petals", ""], ["mcBee", ""], ["bloom", "mixed"]],
+  [["sway", "grass"], ["clouds", "fast"], ["mcLeaf", ""]],
+  [["neon", "pumpkin"], ["mcLeaf", ""], ["mcVine", ""]],
+  [["mcLeaf", "birch"], ["mcBee", ""], ["shafts", ""]],
+  [["mcLeaf", "mixed"], ["mcBee", ""], ["bloom", "mushroom"]],
+  [["petals", "rose"], ["mcBee", ""], ["sparkle", "dew"]],
+  [["bloom", ""], ["mcBee", ""], ["flow", "stream"]],
+  [["mcLeaf", "oak"], ["shafts", ""], ["mcGlow", "mushroom"]],
+  [["bloom", "daisy"], ["mcBee", ""], ["sway", "grass"]],
+  [["mcLeaf", "oak"], ["clouds", ""], ["birds", ""]],
+  [["flow", "river"], ["bloom", "lily"], ["fishArc", "jump"]],
+  [["bloom", "lily"], ["flow", "stream"], ["mcBee", ""]],
+  [["bloom", "sunflower"], ["mcBee", ""], ["mcPollen", ""]],
+  [["mcSand", "wind"], ["sway", "cactus"], ["shafts", "sun"]],
+  [["mcSand", "drift"], ["shafts", "sun"], ["shadow", "dune"]],
+  [["reflect", ""], ["sway", "palm"], ["birds", ""]],
+  [["mcSand", "red"], ["sparkle", "redstone"], ["shafts", "sun"]],
+  [["sway", "grass-gold"], ["sway", "acacia"], ["clouds", ""]],
+  [["sway", "grass-gold"], ["sway", "acacia"], ["birds", ""]],
+  [["sway", "grass-dry"], ["dust", ""], ["shafts", "gold"]],
+  [["sparkle", "redstone"], ["mcSand", "red"], ["shafts", "sunset"]],
+  [["sparkle", "strata"], ["mcSand", "canyon"], ["clouds", ""]],
+  [["sparkle", "redstone"], ["mcSand", ""], ["shafts", "sunset"]],
+  [["mcLeaf", "oak"], ["mcSand", ""], ["shafts", ""]],
+  [["sparkle", "bone"], ["mcSand", ""], ["shafts", "sun"]],
+  [["mcSnow", ""], ["sway", "pine"], ["smoke", "cold"]],
+  [["mcSnow", "heavy"], ["ice", "crack"], ["windFx", "snow"]],
+  [["mcLeaf", "pine"], ["mcSnow", "light"], ["bloom", "mushroom"]],
+  [["mcLeaf", "pine"], ["mcSnow", ""], ["shafts", ""]],
+  [["shadow", "paw"], ["mcSnow", ""], ["smoke", "cold"]],
+  [["mcSnow", ""], ["windFx", "snow"], ["ice", ""]],
+  [["mcSnow", "heavy"], ["clouds", ""], ["ice", "crack"]],
+  [["ice", "crack"], ["mcSnow", ""], ["bubbles", "ice"]],
+  [["flow", "ice"], ["ice", ""], ["mcSnow", ""]],
+  [["waves", "ice"], ["mcSnow", ""], ["ice", "drift"]],
+  [["waves", "lap"], ["fishArc", ""], ["mcBubble", ""]],
+  [["mcGlow", "coral"], ["fishArc", "tropical"], ["mcBubble", ""]],
+  [["waves", "lap"], ["fishArc", ""], ["sway", "kelp"]],
+  [["waves", "lap"], ["ice", "drift"], ["fishArc", ""]],
+  [["waves", "lap"], ["mcSand", ""], ["sway", "kelp"]],
+  [["sway", "palm"], ["waves", "lap"], ["fishArc", ""]],
+  [["waves", "lap"], ["reflect", "wreck"], ["fishArc", ""]],
+  [["mcGlow", "coral"], ["fishArc", "glow"], ["mcBubble", ""]],
+  [["clouds", ""], ["sway", "rock"], ["animal", "goat"]],
+  [["mcSnow", "peak"], ["clouds", ""], ["sparkle", "rock"]],
+  [["mcDrip", ""], ["mcTorch", ""], ["animal", "bat"]],
+  [["mcDrip", ""], ["mcDrip", ""], ["mcTorch", ""]],
+  [["mcVine", ""], ["mcGlow", "fruit"], ["mcAxolotl", ""]],
+  [["sparkle", "sculk"], ["mcEye", ""], ["mcBlock", "sculk"]],
+  [["mcTorch", ""], ["vehicle", "minecart"], ["sway", "web"]],
+  [["mcLava", ""], ["lava", "rock"], ["mcFire", ""]],
+  [["ice", "crack"], ["smoke", "cold"], ["mcSnow", "cave"]],
+  [["flow", "stream"], ["mcTorch", ""], ["animal", "bat"]],
+  [["mcCrystal", ""], ["flash", "purple"], ["mcCrystal", "shard"]],
+  [["sparkle", "bone"], ["mcTorch", ""], ["dust", ""]],
+  [["mcLeaf", ""], ["mcVine", ""], ["mcParrot", ""]],
+  [["sway", "bamboo"], ["mcLeaf", "bamboo"], ["animal", "panda"]],
+  [["mcLeaf", ""], ["clouds", ""], ["mcParrot", ""]],
+  [["smoke", "steam"], ["bloom", "lily"], ["mcFrog", ""]],
+  [["sway", "root"], ["mcFrog", ""], ["mcLeaf", "mangrove"]],
+  [["mcLeaf", "mangrove"], ["sway", "root"], ["mcBee", ""]],
+  [["mcGlow", "giant"], ["mcSpore", ""], ["animal", "mooshroom"]],
+  [["mcGlow", "mushroom"], ["mcSpore", ""], ["bloom", "mushroom"]],
+  [["sway", "mushroom"], ["mcSpore", ""], ["mcLeaf", "mushroom"]],
+  [["bubbles", "mud"], ["smoke", "steam"], ["mcEye", "green"]],
+  [["smoke", "chimney"], ["mcTorch", ""], ["sway", "wheat"]],
+  [["mcSand", ""], ["mcTorch", ""], ["sway", "cloth"]],
+  [["mcSnow", "roof"], ["smoke", "chimney"], ["glowpulse", "lantern"]],
+  [["mcLeaf", "pine"], ["smoke", "chimney"], ["mcTorch", ""]],
+  [["sway", "grass-gold"], ["mcTorch", ""], ["sway", "cloth"]],
+  [["mcSand", ""], ["mcTorch", ""], ["mcSand", "fall"]],
+  [["mcVine", ""], ["mcTorch", ""], ["mcLeaf", ""]],
+  [["mcBubble", ""], ["glowpulse", "underwater"], ["fishArc", ""]],
+  [["mcTorch", ""], ["mcLeaf", "dark-oak"], ["mcEye", ""]],
+  [["mcTorch", ""], ["mcEnder", ""], ["mcEye", ""]],
+  [["mcLava", ""], ["mcFire", ""], ["lava", "rock"]],
+  [["mcGlow", "red"], ["mcSpore", "red"], ["mcLava", "far"]],
+  [["mcSpore", "green"], ["mcGlow", "green"], ["mcEye", ""]],
+  [["mcFire", "soul"], ["sparkle", "bone"], ["mcSpore", "soul"]],
+  [["sparkle", "basalt"], ["mcLava", ""], ["dust", "ash"]],
+  [["mcFire", ""], ["mcTorch", ""], ["mcLava", ""]],
+  [["sparkle", "gold"], ["mcFire", ""], ["sparkle", "gold"]],
+  [["mcPortal", "purple"], ["mcEnder", "purple"], ["mcFire", "portal"]],
+  [["mcLava", ""], ["bubbles", "lava"], ["lava", "rock"]],
+  [["mcLava", "flow"], ["lava", "rock"], ["mcFire", "soul"]],
+  [["mcEnder", ""], ["mcEye", ""], ["mcBlock", "end"]],
+  [["mcEnder", ""], ["mcBlock", "ship"], ["mcEye", ""]],
+  [["mcPortal", "star"], ["mcEnder", ""], ["flash", "purple"]],
+  [["mcBlock", "island"], ["mcEnder", ""], ["mcChorus", "tree"]],
+  [["mcBlock", "ship"], ["mcEnder", ""], ["sway", "sail"]],
+  [["mcCrystal", "end"], ["flash", "purple"], ["mcEnder", ""]],
+  [["mcChorus", ""], ["mcEnder", "purple"], ["mcLeaf", "chorus"]],
+  [["mcPortal", "white"], ["mcEnder", "light"], ["flash", "white"]]
+];
+const PANDORA_FX = [
+  [["pdLeaf", ""], ["pdSpore", ""], ["pdVine", ""]],
+  [["pdSpore", "fall"], ["pdLeaf", ""], ["pdIkran", ""]],
+  [["pdLeaf", ""], ["pdSpore", ""], ["pdDrip", "leaf"]],
+  [["pdLeaf", "spiral"], ["pdSpore", ""], ["pdVine", ""]],
+  [["pdSpore", ""], ["pdLeaf", ""], ["pdLight", "blue"]],
+  [["pdGlow", "mushroom"], ["pdSpore", "spore"], ["pdLight", "purple"]],
+  [["pdVine", ""], ["pdLeaf", ""], ["pdSpore", ""]],
+  [["pdBloom", "glow"], ["pdSpore", ""], ["petals", ""]],
+  [["pdGlow", "grass"], ["pdSpore", ""], ["pdBloom", ""]],
+  [["pdBloom", ""], ["pdSpore", ""], ["flow", "stream"]],
+  [["sway", "bamboo"], ["pdLeaf", "bamboo"], ["pdSpore", ""]],
+  [["pdLeaf", ""], ["pdSpore", ""], ["shafts", ""]],
+  [["pdSpore", ""], ["pdLeaf", "sway"], ["pdLight", ""]],
+  [["pdSpore", "firefly"], ["pdLeaf", ""], ["pdSpore", ""]],
+  [["pdBloom", ""], ["pdSpore", ""], ["sway", "grass"]],
+  [["pdLeaf", "trap"], ["pdSpore", ""], ["sparkle", "dew"]],
+  [["pdMoss", ""], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["flow", "stream"], ["pdSpore", ""], ["pdLeaf", "water"]],
+  [["pdGlow", "thorn"], ["pdLeaf", ""], ["pdSpore", ""]],
+  [["pdLeaf", "wind"], ["pdSpore", ""], ["clouds", ""]],
+  [["pdFloat", "mountain"], ["pdFall", "mountain"], ["pdIkran", ""]],
+  [["pdFloat", "rock-spin"], ["pdFall", ""], ["pdSpore", ""]],
+  [["clouds", ""], ["pdFall", ""], ["pdIkran", ""]],
+  [["pdFloat", "mountain"], ["pdFall", ""], ["pdLeaf", ""]],
+  [["pdFloat", "fall"], ["pdFall", ""], ["pdSpore", ""]],
+  [["pdFloat", "rock"], ["pdFall", ""], ["pdLeaf", ""]],
+  [["pdCrystal", "stalactite"], ["pdDrip", ""], ["pdSpore", ""]],
+  [["reflect", ""], ["pdFall", ""], ["pdSpore", ""]],
+  [["pdLeaf", ""], ["pdSpore", ""], ["pdVine", ""]],
+  [["pdFall", ""], ["drips", "spray"], ["pdRainbow", ""]],
+  [["clouds", ""], ["pdIkran", ""], ["pdSpore", ""]],
+  [["pdFloat", "rock"], ["pdFall", ""], ["pdSpore", ""]],
+  [["pdSpore", "tree"], ["pdLeaf", ""], ["pdLight", "purple"]],
+  [["pdRoot", ""], ["pdSpore", ""], ["pdLight", ""]],
+  [["pdSpore", ""], ["pdLeaf", ""], ["pdLight", "spin"]],
+  [["pdSpore", ""], ["pdLeaf", ""], ["pdLight", ""]],
+  [["pdSpore", ""], ["pdLeaf", ""], ["pdGlow", "mushroom"]],
+  [["pdGlow", "lake"], ["pdSpore", ""], ["pdLeaf", "water"]],
+  [["pdCrystal", ""], ["pdSpore", ""], ["pdDrip", ""]],
+  [["pdGlow", "grass"], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdSpore", ""], ["pdBloom", "glow"], ["flow", "stream"]],
+  [["pdSpore", ""], ["pdLeaf", ""], ["pdLight", "blue"]],
+  [["pdWave", ""], ["pdFish", ""], ["pdBubble", ""]],
+  [["pdGlow", "coral"], ["pdFish", ""], ["pdBubble", ""]],
+  [["pdWave", ""], ["pdGlow", "coral"], ["pdFish", "island"]],
+  [["pdWave", "shore"], ["pdGlow", "sand"], ["sway", "kelp"]],
+  [["pdWave", ""], ["pdFish", ""], ["pdGlow", "coral"]],
+  [["pdWave", "glow"], ["pdSpore", ""], ["pdFish", "glow"]],
+  [["pdGlow", "coral"], ["pdFish", "glow"], ["pdBubble", ""]],
+  [["pdWave", ""], ["pdGlow", "coral"], ["birds", ""]],
+  [["pdWave", "cave"], ["pdGlow", "coral"], ["pdBubble", ""]],
+  [["pdFall", "sea"], ["drips", "spray"], ["pdWave", ""]],
+  [["reflect", ""], ["pdFish", ""], ["sway", "kelp"]],
+  [["pdGlow", "coral"], ["pdFish", "glow"], ["pdSpore", ""]],
+  [["pdWave", "glow"], ["pdGlow", "coral"], ["pdSpore", ""]],
+  [["pdCrystal", ""], ["pdDrip", ""], ["pdSpore", ""]],
+  [["pdCrystal", "glint"], ["flash", ""], ["pdCrystal", "shard"]],
+  [["pdFall", "cave"], ["drips", "spray"], ["pdCrystal", ""]],
+  [["pdMoss", ""], ["pdDrip", ""], ["pdSpore", ""]],
+  [["pdCrystal", "stalactite"], ["pdDrip", ""], ["pdSpore", ""]],
+  [["pdFall", ""], ["drips", "spray"], ["pdRainbow", ""]],
+  [["pdFall", "twin"], ["drips", "spray"], ["pdLeaf", ""]],
+  [["pdFall", "glow"], ["pdSpore", ""], ["flow", "stream"]],
+  [["reflect", ""], ["pdFall", ""], ["pdSpore", ""]],
+  [["pdGlow", "stream"], ["pdLeaf", "water"], ["pdSpore", ""]],
+  [["pdGlow", "lake"], ["pdSpore", ""], ["pdLeaf", "water"]],
+  [["pdGlow", "grass"], ["pdSpore", ""], ["pdBloom", "glow"]],
+  [["pdGlow", "tree"], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdBloom", "glow"], ["pdSpore", ""], ["pdLeaf", "sway"]],
+  [["pdGlow", "grass"], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdSpore", ""], ["pdBloom", "glow"], ["flow", "glow"]],
+  [["pdSpore", "star"], ["pdLeaf", ""], ["pdLight", ""]],
+  [["pdGlow", "grass"], ["pdSpore", ""], ["pdBloom", ""]],
+  [["pdGlow", "mushroom"], ["pdSpore", "spore"], ["pdLight", "purple"]],
+  [["pdBloom", "glow"], ["pdSpore", ""], ["sway", "grass"]],
+  [["pdGlow", "rock"], ["pdSpore", ""], ["pdFall", ""]],
+  [["pdTorch", ""], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdVine", ""], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdWave", ""], ["pdSpore", ""], ["pdTorch", ""]],
+  [["pdWave", ""], ["pdGlow", "coral"], ["pdSpore", ""]],
+  [["pdLeaf", ""], ["pdSpore", ""], ["pdVine", ""]],
+  [["sway", "rope"], ["pdLeaf", ""], ["pdSpore", ""]],
+  [["pdTorch", ""], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdWave", ""], ["boat", "dock"], ["pdSpore", ""]],
+  [["pdTorch", ""], ["pdSpore", ""], ["pdLeaf", ""]],
+  [["pdBloom", "glow"], ["pdSpore", ""], ["pdLeaf", "sway"]],
+  [["neon", "blink"], ["pdSmoke", "chimney"], ["vehicle", "car"]],
+  [["sparkle", "rock"], ["dust", ""], ["neon", "blink"]],
+  [["neon", "blink"], ["pdSmoke", ""], ["sway", "machine"]],
+  [["neon", "blink"], ["windFx", ""], ["pdLeaf", ""]],
+  [["pdLeaf", ""], ["dust", ""], ["shafts", "sun"]],
+  [["neon", "blink"], ["pdSmoke", ""], ["flag", ""]],
+  [["pdFloat", "mountain"], ["pdFall", ""], ["pdIkran", ""]],
+  [["clouds", ""], ["pdFall", ""], ["pdSpore", ""]],
+  [["pdSnow", ""], ["ice", ""], ["pdSpore", ""]],
+  [["pdSand", ""], ["sparkle", "rock"], ["shafts", "sun"]],
+  [["pdLava", ""], ["dust", "ash"], ["lava", "rock"]],
+  [["reflect", ""], ["smoke", "heat"], ["lava", "rock"]],
+  [["sway", "root"], ["pdLeaf", ""], ["pdFish", ""]],
+  [["pdWave", ""], ["shafts", "sunset"], ["pdSpore", ""]]
+];
+const AOT_FX = [
+  [["aotFlag", "signal"], ["aotBirds", ""], ["wash", "sunset"]],
+  [["sway", "vines"], ["aotBirds", ""], ["clouds", "wall"]],
+  [["glowpulse", "wall"], ["aotFlag", "royal"], ["aotBirds", ""]],
+  [["aotSmoke", "chimney"], ["aotFlag", "district"], ["aotBirds", "dove"]],
+  [["aotChurch", ""], ["vehicle", "carriage"], ["aotFlag", "district"]],
+  [["aotShip", "canal"], ["aotFlag", "district"], ["aotBirds", ""]],
+  [["aotSnow", "roof"], ["aotSmoke", "chimney"], ["glowpulse", "street"]],
+  [["vehicle", "carriage"], ["aotFlag", "district"], ["glowpulse", "street"]],
+  [["aotFlag", "cloth"], ["vehicle", "cart"], ["aotBirds", "dove"]],
+  [["aotSnow", "heavy"], ["aotSmoke", "chimney"], ["glowpulse", "house"]],
+  [["aotWindmill", ""], ["aotLeaves", "yellow"], ["aotBirds", ""]],
+  [["aotSnow", "mountain"], ["aotSmoke", "chimney"], ["aotFlag", "district"]],
+  [["aotFlag", "royal"], ["vehicle", "royal"], ["glowpulse", "city"]],
+  [["sway", "gate"], ["vehicle", "carriage"], ["aotFlag", "guard"]],
+  [["aotFire", "torch"], ["aotFlag", "guard"], ["vehicle", "carriage"]],
+  [["windFx", "strong"], ["aotBirds", "eagle"], ["aotFlag", "signal"]],
+  [["aotFire", "torch"], ["aotFlag", "signal"], ["aotBirds", ""]],
+  [["lampRow", "blink"], ["aotSteam", ""], ["drips", ""]],
+  [["aotFire", "torch"], ["aotFlag", "hang"], ["aotBirds", ""]],
+  [["clouds", "wall"], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotSmoke", "chimney"], ["aotLeaves", "yellow"], ["aotBirds", "dove"]],
+  [["lampRow", "blink"], ["dust", "sunbeam"], ["animal", "rat"]],
+  [["aotFlag", "cloth"], ["vehicle", "cart"], ["aotBirds", "dove"]],
+  [["aotWaves", "river"], ["aotShip", "small"], ["aotBirds", ""]],
+  [["dust", ""], ["aotSmoke", ""], ["aotBirds", ""]],
+  [["aotFlag", "scout"], ["vehicle", "carriage"], ["glowpulse", "castle"]],
+  [["aotFlag", "training"], ["aotBirds", ""], ["aotLeaves", "yellow"]],
+  [["aotSmoke", "chimney"], ["animal", "chicken"], ["aotBirds", ""]],
+  [["aotWindmill", ""], ["aotLeaves", "yellow"], ["aotSmoke", "chimney"]],
+  [["vehicle", "carriage"], ["aotFlag", "cloth"], ["aotBirds", "dove"]],
+  [["animal", "cow"], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotFire", "camp"], ["aotCrow", ""], ["wash", "moon"]],
+  [["aotLeaves", ""], ["aotBirds", ""], ["shafts", ""]],
+  [["sway", "vines"], ["aotBirds", ""], ["shafts", ""]],
+  [["waterfall", "stream"], ["aotButterfly", ""], ["aotLeaves", "water"]],
+  [["lampRow", "blink"], ["aotSteam", ""], ["drips", ""]],
+  [["glowpulse", "lantern-red"], ["aotSmoke", "cigar"], ["animal", "rat"]],
+  [["aotCandle", ""], ["shafts", "window"], ["dust", "sunbeam"]],
+  [["aotCrystal", ""], ["drips", ""], ["reflect", "blue"]],
+  [["aotFlag", "police"], ["vehicle", "carriage"], ["glowpulse", "office"]],
+  [["flash", "flare"], ["aotFlag", "garrison"], ["vehicle", "carriage"]],
+  [["aotFlag", "scout"], ["aotHorse", ""], ["glowpulse", "office"]],
+  [["aotFire", "torch"], ["drips", ""], ["animal", "rat"]],
+  [["aotCandle", ""], ["shafts", "stained"], ["dust", "sunbeam"]],
+  [["aotFlag", "royal"], ["glowpulse", "palace"], ["aotBirds", ""]],
+  [["aotFlowers", ""], ["aotButterfly", ""], ["waterfall", "stream"]],
+  [["aotFlowers", ""], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotTrain", ""], ["aotSmoke", "train"], ["aotBirds", ""]],
+  [["aotShip", ""], ["aotWaves", "shore"], ["aotFlag", "port"]],
+  [["aotWaves", "shore"], ["aotBirds", "seagull"], ["wash", "sunset"]],
+  [["aotWaves", ""], ["aotBirds", "seagull"], ["aotShip", "far"]],
+  [["aotWaves", "rocks"], ["aotBirds", "seagull"], ["wash", "sunset"]],
+  [["sway", "grass"], ["aotBirds", ""], ["clouds", ""]],
+  [["aotFlowers", "wild"], ["aotButterfly", ""], ["aotBirds", ""]],
+  [["aotLeaves", ""], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotFlowers", "wild"], ["aotButterfly", ""], ["waterfall", "stream"]],
+  [["aotWaves", "lake"], ["aotBirds", ""], ["reflect", "sunset"]],
+  [["aotSnow", "peak"], ["clouds", "peak"], ["aotBirds", "eagle"]],
+  [["aotSnow", "pine"], ["aotBirds", ""], ["windFx", "forest"]],
+  [["aotLeaves", ""], ["aotBirds", ""], ["shafts", ""]],
+  [["sway", "grass"], ["aotCrow", ""], ["clouds", ""]],
+  [["sway", "wheat"], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotHorse", "graze"], ["aotBirds", ""], ["wash", "sunset"]],
+  [["aotShip", "ferry"], ["aotWaves", "shore"], ["aotFlag", "dock"]],
+  [["windFx", "strong"], ["aotBirds", "eagle"], ["clouds", "pass"]],
+  [["aotFlag", "marley"], ["vehicle", "car"], ["aotBirds", ""]],
+  [["aotFountain", ""], ["aotBirds", "dove"], ["aotFlag", "festival"]],
+  [["lampRow", "blink"], ["aotFireworks", ""], ["aotFlag", "festival"]],
+  [["aotShip", ""], ["aotWaves", "shore"], ["vehicle", "crane"]],
+  [["aotTrain", "station"], ["aotSmoke", "train"], ["glowpulse", "clock"]],
+  [["aotFlag", "cross"], ["vehicle", "ambulance"], ["glowpulse", "hospital"]],
+  [["aotFlag", "marley"], ["vehicle", "military"], ["glowpulse", "office"]],
+  [["aotFlag", "training"], ["dust", ""], ["aotBirds", ""]],
+  [["aotFlag", "marley"], ["glowpulse", "wall"], ["aotBirds", ""]],
+  [["glowpulse", "street"], ["vehicle", "car"], ["aotBirds", ""]],
+  [["aotFlag", "cloth"], ["vehicle", "cart"], ["aotBirds", "dove"]],
+  [["glowpulse", "lantern"], ["aotSmoke", "cigar"], ["aotBirds", ""]],
+  [["aotChurch", ""], ["aotBirds", "dove"], ["shafts", "stained"]],
+  [["aotBlimp", ""], ["aotFlag", "signal"], ["clouds", ""]],
+  [["vehicle", "crane"], ["aotShip", ""], ["aotSmoke", "factory"]],
+  [["flash", "flare"], ["aotFlag", "marley"], ["aotSmoke", ""]],
+  [["aotSmoke", ""], ["aotCrow", ""], ["aotFlag", "torn"]],
+  [["aotTank", ""], ["aotSmoke", ""], ["aotFlag", ""]],
+  [["aotFlag", "marley"], ["vehicle", "car"], ["glowpulse", "city"]],
+  [["aotFlag", "marley"], ["vehicle", "diplomat"], ["aotBirds", "dove"]],
+  [["aotShip", "warship"], ["aotWaves", "shore"], ["aotFlag", "navy"]],
+  [["aotSmoke", "factory"], ["lampRow", "blink"], ["vehicle", "truck"]],
+  [["aotFlag", "marley"], ["vehicle", "military"], ["glowpulse", "camp"]],
+  [["aotPlane", ""], ["aotFlag", "signal"], ["clouds", ""]],
+  [["aotTrain", "military"], ["aotSmoke", "train"], ["glowpulse", "station"]],
+  [["aotSand", ""], ["aotLight", ""], ["aotPath", ""]],
+  [["aotLight", ""], ["sparkle", ""], ["aotPath", ""]],
+  [["aotSand", ""], ["aotLight", ""], ["aotPath", ""]],
+  [["aotFlowers", "glow"], ["aotButterfly", "glow"], ["aotLight", ""]],
+  [["aotLeaves", "yellow"], ["aotLight", "shafts"], ["sparkle", ""]],
+  [["aotSmoke", ""], ["aotCrow", ""], ["dust", ""]],
+  [["aotSmoke", ""], ["aotBirds", ""], ["aotFlag", "torn"]],
+  [["aotSmoke", "chimney"], ["aotFlag", "cloth"], ["aotBirds", "dove"]],
+  [["aotWaves", ""], ["aotBirds", "seagull"], ["wash", "sunset"]],
+  [["neon", ""], ["vehicle", "car"], ["aotPlane", ""]]
+];
+const ONEPUNCHMAN_FX = [
+  [["opmLeaves", ""], ["opmBirds", ""], ["opmGlow", "hall"]],
+  [["opmSmoke", "chimney"], ["opmLeaves", "window"], ["opmBirds", ""]],
+  [["opmLeaves", "dry"], ["opmSmoke", "ruins"], ["opmCrow", ""]],
+  [["opmFlag", "promo"], ["opmCart", ""], ["opmGlow", "store"]],
+  [["opmLeaves", ""], ["opmButterfly", ""], ["opmBirds", ""]],
+  [["opmTrain", "station"], ["opmSmoke", "train"], ["glowpulse", "clock"]],
+  [["opmWaves", "river"], ["opmBirds", ""], ["opmGlow", "bridge"]],
+  [["opmFlag", "school"], ["opmLeaves", "ground"], ["opmBirds", ""]],
+  [["opmGlow", "hospital"], ["opmAmbulance", ""], ["opmBirds", "dove"]],
+  [["opmFlag", "cloth"], ["opmCart", ""], ["opmBirds", "dove"]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmLeaves", ""]],
+  [["opmSmoke", "chimney"], ["opmBirds", ""], ["opmGlow", "house"]],
+  [["opmLeaves", "dry"], ["opmDust", "sunbeam"], ["opmCrow", ""]],
+  [["drips", ""], ["opmSteam", ""], ["opmRat", ""]],
+  [["opmWind", "strong"], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmNeon", ""], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmSmoke", "noodle"], ["opmLantern", ""], ["opmBirds", ""]],
+  [["opmWheel", ""], ["opmLeaves", "dry"], ["opmCrow", ""]],
+  [["opmGrass", ""], ["opmLeaves", "dry"], ["opmBirds", ""]],
+  [["opmClouds", ""], ["opmBirds", "eagle"], ["wash", "sunset"]],
+  [["opmFlag", "hero"], ["opmGlow", "office"], ["opmPlane", ""]],
+  [["opmFountain", ""], ["opmBirds", "dove"], ["opmFlag", "festival"]],
+  [["opmGlow", "hospital"], ["opmAmbulance", ""], ["opmFlag", "cross"]],
+  [["reflect", ""], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmGlow", "city"], ["opmPlane", ""], ["opmClouds", "tower"]],
+  [["opmTrain", "station"], ["opmSmoke", "train"], ["glowpulse", "clock"]],
+  [["opmWaves", "river"], ["opmGlow", "bridge"], ["opmBirds", ""]],
+  [["opmFlowers", ""], ["opmButterfly", ""], ["opmBirds", ""]],
+  [["opmFlag", "cloth"], ["opmCart", ""], ["opmBirds", "dove"]],
+  [["opmPlane", ""], ["opmFlag", "signal"], ["opmClouds", ""]],
+  [["opmShip", ""], ["opmWaves", "shore"], ["opmFlag", "port"]],
+  [["opmFlag", "training"], ["opmDust", ""], ["opmBirds", ""]],
+  [["opmBlink", "stage"], ["opmFlag", ""], ["opmBirds", ""]],
+  [["opmNeon", ""], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmWind", "strong"], ["opmBirds", "eagle"], ["opmClouds", "tower"]],
+  [["opmFlag", "blizzard"], ["opmGlow", "office"], ["opmBirds", ""]],
+  [["opmGlow", "stadium"], ["opmFlag", ""], ["opmFireworks", ""]],
+  [["opmBlink", "stage"], ["opmFlag", ""], ["opmDust", "arena"]],
+  [["vehicle", "car"], ["opmGlow", "city"], ["opmBirds", ""]],
+  [["opmFlag", ""], ["opmBirds", ""], ["opmLeaves", ""]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmBirds", "dove"]],
+  [["opmShip", ""], ["opmWaves", "shore"], ["opmFlag", "port"]],
+  [["opmLeaves", ""], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmGlow", "city"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmWaves", "shore"], ["opmBirds", "seagull"], ["opmShip", "far"]],
+  [["opmWaves", "rocks"], ["opmBirds", "seagull"], ["wash", "sunset"]],
+  [["opmBlink", "shelter"], ["opmSteam", ""], ["drips", ""]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmLeaves", ""]],
+  [["opmFlag", ""], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmGlow", "hall"], ["opmBirds", ""], ["opmLeaves", ""]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmFlag", ""], ["opmBirds", ""], ["opmLeaves", ""]],
+  [["opmGlow", "city"], ["vehicle", "car"], ["opmBirds", "dove"]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmLeaves", ""], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmGlow", "city"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmFlag", ""], ["opmLeaves", ""], ["opmBirds", ""]],
+  [["opmGlow", "city"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmBirds", "dove"]],
+  [["opmGlow", "city"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmFlag", ""], ["opmBirds", ""], ["opmLeaves", ""]],
+  [["opmGlow", "street"], ["vehicle", "car"], ["opmBirds", ""]],
+  [["opmSteam", ""], ["opmRubble", ""], ["opmCrow", ""]],
+  [["opmFire", "torch"], ["drips", ""], ["opmRat", ""]],
+  [["opmFire", "torch"], ["opmSmoke", ""], ["opmRubble", ""]],
+  [["opmLight", "purple"], ["opmSteam", ""], ["sparkle", ""]],
+  [["opmBlink", ""], ["opmSteam", ""], ["drips", ""]],
+  [["opmFire", "torch"], ["drips", ""], ["opmRat", ""]],
+  [["opmBlink", "elevator"], ["opmSteam", ""], ["opmDust", ""]],
+  [["opmCrystal", ""], ["drips", ""], ["reflect", "purple"]],
+  [["opmWaves", "lake"], ["drips", ""], ["reflect", ""]],
+  [["opmRubble", ""], ["opmSmoke", ""], ["opmCrow", ""]],
+  [["opmBlink", ""], ["opmSteam", ""], ["drips", ""]],
+  [["opmFire", "torch"], ["opmDust", ""], ["drips", ""]],
+  [["shafts", ""], ["opmLeaves", "dry"], ["opmBirds", ""]],
+  [["opmGrass", "dry"], ["opmCrow", ""], ["opmClouds", ""]],
+  [["opmSnow", "peak"], ["opmClouds", "peak"], ["opmBirds", "eagle"]],
+  [["opmLeaves", ""], ["opmBirds", ""], ["shafts", ""]],
+  [["opmWater", ""], ["opmButterfly", ""], ["opmLeaves", "water"]],
+  [["opmWaves", "lake"], ["opmBirds", ""], ["reflect", "sunset"]],
+  [["opmFlowers", "wild"], ["opmButterfly", ""], ["opmWater", ""]],
+  [["opmFlowers", "wild"], ["opmButterfly", ""], ["opmBirds", ""]],
+  [["opmWaves", "shore"], ["opmBirds", "seagull"], ["wash", "sunset"]],
+  [["opmWaves", "rocks"], ["opmBirds", "seagull"], ["opmWind", "strong"]],
+  [["opmSand", ""], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmWind", "strong"], ["opmBirds", "eagle"], ["opmClouds", "pass"]],
+  [["opmShip", "ferry"], ["opmWaves", "shore"], ["opmFlag", "dock"]],
+  [["opmLeaves", ""], ["opmBirds", ""], ["wash", "sunset"]],
+  [["opmBlink", ""], ["opmSteam", ""], ["drips", ""]],
+  [["opmClouds", "peak"], ["opmBirds", "eagle"], ["opmLeaves", ""]],
+  [["opmBlink", "prison"], ["opmCrow", ""], ["opmClouds", ""]],
+  [["opmSnow", ""], ["opmSmoke", ""], ["opmBirds", ""]],
+  [["opmSmoke", "incense"], ["opmLeaves", ""], ["opmBirds", ""]],
+  [["opmBlink", "tower"], ["opmBirds", ""], ["opmClouds", ""]],
+  [["opmSmoke", "factory"], ["opmBlink", "factory"], ["opmTruck", ""]],
+  [["opmSmoke", ""], ["opmLeaves", "dry"], ["opmCrow", ""]],
+  [["opmRubble", ""], ["opmSmoke", ""], ["opmLight", ""]],
+  [["opmSmoke", ""], ["opmCrow", ""], ["opmFlag", "torn"]],
+  [["opmClouds", ""], ["opmBirds", ""], ["wash", "sunset"]],
+  [["opmClouds", ""], ["opmBirds", ""], ["shafts", "cloud"]]
+];
+const ALICE_FX = [
+  [["alLeaves", "dry-cave"], ["sparkle", "pocketwatch"], ["alButterfly", ""]],
+  [["beam", ""], ["alLeaves", ""], ["alSparkle", ""]],
+  [["sparkle", "key"], ["sway", "door"], ["shafts", "gap"]],
+  [["sparkle", "potion"], ["alGlow", "key"], ["alButterfly", ""]],
+  [["bubbles", "potion"], ["alGlow", ""], ["alLeaves", ""]],
+  [["alSmoke", "cake"], ["dust", "crumbs"], ["alButterfly", ""]],
+  [["alWaves", "lake"], ["drips", ""], ["alBirds", ""]],
+  [["alWaves", "shore"], ["alLeaves", "float"], ["alBirds", ""]],
+  [["alSmoke", "chimney"], ["alClock", "hanging"], ["alLeaves", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["alBee", ""]],
+  [["alLeaves", ""], ["alBirds", ""], ["shafts", ""]],
+  [["alLeaves", "yellow"], ["alVines", "vines"], ["alBirds", ""]],
+  [["alLeaves", ""], ["alButterfly", ""], ["shafts", ""]],
+  [["alFlowers", "wild"], ["alButterfly", ""], ["alBee", ""]],
+  [["waterfall", "stream"], ["alLeaves", "float"], ["alButterfly", ""]],
+  [["alLeaves", ""], ["alBirds", ""], ["shafts", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["wash", "sunset"]],
+  [["alMushroom", ""], ["alButterfly", "mushroom"], ["shafts", "mushroom"]],
+  [["sparkle", ""], ["alButterfly", ""], ["alLeaves", ""]],
+  [["alCrystal", ""], ["drips", ""], ["reflect", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["alPetals", ""]],
+  [["alPetals", "red"], ["alBee", ""], ["wash", "sunset"]],
+  [["alPetals", "white"], ["alButterfly", ""], ["sparkle", "dew"]],
+  [["alPetals", ""], ["alButterfly", ""], ["alBee", ""]],
+  [["alPetals", ""], ["alButterfly", ""], ["sparkle", ""]],
+  [["alPetals", ""], ["alBee", ""], ["alButterfly", ""]],
+  [["alFountain", "jet"], ["alButterfly", ""], ["alPetals", "float"]],
+  [["alLeaves", ""], ["alBirds", ""], ["alFlowers", "bench"]],
+  [["alPetals", ""], ["alBee", ""], ["alButterfly", ""]],
+  [["alPetals", ""], ["alButterfly", ""], ["shafts", "arch"]],
+  [["alTea", ""], ["alTeacup", ""], ["alButterfly", ""]],
+  [["alTea", ""], ["alLeaves", "tea"], ["alGlow", ""]],
+  [["alTea", ""], ["alTeacup", "sway"], ["alButterfly", ""]],
+  [["alClock", ""], ["alLeaves", ""], ["alBirds", ""]],
+  [["dust", "sunbeam"], ["alLeaves", ""], ["alButterfly", ""]],
+  [["alSmoke", "chimney"], ["alFlag", "cloth"], ["alBirds", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["alTeacup", ""]],
+  [["alLeaves", ""], ["alBirds", ""], ["shafts", ""]],
+  [["alFlowers", "wild"], ["alButterfly", ""], ["alLeaves", ""]],
+  [["alLeaves", ""], ["alButterfly", ""], ["alTeacup", ""]],
+  [["alFlag", "red"], ["alBirds", ""], ["wash", "sunset"]],
+  [["alFlag", "red"], ["alFire", "torch"], ["alBirds", ""]],
+  [["alFlag", "red"], ["alPetals", "red"], ["alBirds", ""]],
+  [["alPetals", "red"], ["alBee", ""], ["alButterfly", ""]],
+  [["vehicle", "ball"], ["alLeaves", ""], ["alBirds", ""]],
+  [["alLeaves", ""], ["alButterfly", ""], ["wash", "sunset"]],
+  [["alPetals", ""], ["alBirds", ""], ["alLeaves", ""]],
+  [["alFlag", "red"], ["alFire", "torch"], ["alBirds", ""]],
+  [["alCandle", ""], ["dust", "sunbeam"], ["alPetals", ""]],
+  [["alFlag", "red"], ["alPetals", "red"], ["alBirds", ""]],
+  [["alFlag", "white"], ["alBirds", ""], ["wash", "sunset"]],
+  [["alFlag", "white"], ["glowpulse", "lantern"], ["alBirds", ""]],
+  [["alFlag", "white"], ["alPetals", "white"], ["alButterfly", ""]],
+  [["alPetals", "white"], ["alButterfly", ""], ["alBee", ""]],
+  [["alFountain", "jet"], ["alPetals", "float"], ["alButterfly", ""]],
+  [["alFlag", "white"], ["alBirds", ""], ["clouds", "tower"]],
+  [["reflect", ""], ["dust", "sunbeam"], ["alPetals", ""]],
+  [["alSnow", ""], ["alButterfly", "white"], ["alFlowers", "white"]],
+  [["alWaves", "moat"], ["alPetals", "float"], ["alBirds", ""]],
+  [["alFlag", "white"], ["alPetals", "white"], ["alBirds", ""]],
+  [["alMushroom", ""], ["alButterfly", "mushroom"], ["alGlow", "blue"]],
+  [["alMushroom", ""], ["alLeaves", ""], ["alButterfly", ""]],
+  [["sparkle", ""], ["alButterfly", ""], ["alGlow", ""]],
+  [["alMushroom", ""], ["alButterfly", ""], ["alLeaves", ""]],
+  [["alVines", "vines"], ["alMushroom", ""], ["shafts", ""]],
+  [["alCrystal", ""], ["alMushroom", ""], ["drips", ""]],
+  [["alMushroom", ""], ["alLeaves", ""], ["alButterfly", ""]],
+  [["alMushroom", ""], ["alLeaves", ""], ["shafts", "mushroom"]],
+  [["waterfall", "stream"], ["alMushroom", "water"], ["alButterfly", ""]],
+  [["alMushroom", ""], ["alButterfly", ""], ["wash", "sunset"]],
+  [["alWaves", ""], ["alBirds", "seagull"], ["boat", "far"]],
+  [["alWaves", "shore"], ["alShells", ""], ["alBirds", ""]],
+  [["alWaves", "rocks"], ["alBirds", ""], ["wash", "sunset"]],
+  [["alWaves", "cave"], ["drips", ""], ["reflect", ""]],
+  [["alBoat", "paper"], ["alWaves", "shore"], ["alBirds", ""]],
+  [["alWaves", "river"], ["alBoat", "paper"], ["alBirds", ""]],
+  [["alWaves", "river"], ["alLeaves", "float"], ["alBirds", ""]],
+  [["waterfall", ""], ["alButterfly", ""], ["alRainbow", ""]],
+  [["alFlowers", "lotus"], ["alButterfly", ""], ["sway", "lotus"]],
+  [["sparkle", ""], ["alButterfly", ""], ["alWaves", "marsh"]],
+  [["alLeaves", ""], ["alButterfly", ""], ["alBirds", ""]],
+  [["alLeaves", ""], ["alFlowers", ""], ["alButterfly", ""]],
+  [["alLeaves", ""], ["alBirds", ""], ["shafts", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["alFountain", ""]],
+  [["alFountain", "jet"], ["alPetals", "float"], ["alButterfly", ""]],
+  [["alLeaves", ""], ["sparkle", ""], ["alButterfly", ""]],
+  [["alPetals", ""], ["alButterfly", ""], ["alVines", "vines"]],
+  [["alFlowers", "wild"], ["alButterfly", ""], ["alLeaves", ""]],
+  [["alFlag", ""], ["alBirds", ""], ["clouds", ""]],
+  [["alLeaves", ""], ["alButterfly", ""], ["wash", "sunset"]],
+  [["reflect", ""], ["dust", ""], ["alPetals", ""]],
+  [["shafts", "gap"], ["alLeaves", ""], ["alButterfly", ""]],
+  [["alPetals", "window"], ["alBirds", ""], ["shafts", "window"]],
+  [["alCandle", ""], ["dust", "sunbeam"], ["alLeaves", "window"]],
+  [["alCandle", ""], ["dust", ""], ["shafts", "window"]],
+  [["dust", "sunbeam"], ["alBirds", ""], ["alLeaves", ""]],
+  [["alFlowers", ""], ["alButterfly", ""], ["alBirds", ""]],
+  [["alFlowers", "wild"], ["alButterfly", ""], ["alBee", ""]],
+  [["alFlowers", "sunflower"], ["alButterfly", ""], ["alBee", ""]],
+  [["clouds", ""], ["alBirds", ""], ["alPetals", "dusk"]]
+];
+const HTTYD_FX = [
+  [["htScale", ""], ["htFire", "dragon-cliff"], ["waves", "island"]],
+  [["htSmoke", "chimney"], ["htTorch", "torch-wood"], ["leaves", "roof"]],
+  [["htTorch", "torch-hall"], ["htSmoke", "roof"], ["htSpark", ""]],
+  [["htClaw", "sand"], ["htFire", "dragon"], ["dust", "arena"]],
+  [["waves", "cliff"], ["birds", "seagull"], ["htScale", ""]],
+  [["waves", "sand"], ["htClaw", "sand"], ["sparkle", "shells"]],
+  [["htSmoke", "chimney"], ["htGlow", "lamp"], ["leaves", "roof"]],
+  [["htSpark", "forge"], ["htSmoke", "forge"], ["htEmber", ""]],
+  [["boat", "viking"], ["waves", "boat"], ["flag", "viking"]],
+  [["htTorch", "torch"], ["flag", "signal"], ["birds", ""]],
+  [["htClaw", "straw"], ["htSmoke", "breath"], ["htScale", "fall"]],
+  [["leaves", ""], ["shafts", ""], ["htClaw", ""]],
+  [["waves", "ripple"], ["animal", "fish"], ["leaves", "water"]],
+  [["waterfall", ""], ["rainbowFx", "falls"], ["bubbles", "spray"]],
+  [["sway", "grass"], ["butterfly", ""], ["htClaw", "grass"]],
+  [["windFx", "mill"], ["leaves", "mill"], ["birds", ""]],
+  [["flag", "cloth"], ["htSmoke", "chimney"], ["leaves", "stall"]],
+  [["htClaw", ""], ["htScale", ""], ["windFx", "strong"]],
+  [["htCrystal", ""], ["htClaw", "cave"], ["drips", "cave"]],
+  [["clouds", "peak"], ["snowFx", "peak"], ["birds", "eagle"]],
+  [["htFire", "dragon"], ["htSmoke", "volcano"], ["htScale", ""]],
+  [["htLava", "erupt"], ["htFire", ""], ["htEmber", "fall"]],
+  [["htSmoke", ""], ["htSpark", ""], ["htEmber", "glow"]],
+  [["htLava", ""], ["htSmoke", "heat"], ["htEmber", "glow"]],
+  [["htCrystal", ""], ["reflect", ""], ["drips", "cave"]],
+  [["htFrost", ""], ["htFrost", "cold"], ["htFrost", "crystal"]],
+  [["htScale", "black"], ["htPlasma", "purple"], ["htClaw", "cave"]],
+  [["htEmber", "glow"], ["dust", "rock"], ["htClaw", "rock"]],
+  [["htSmoke", "green"], ["htSpark", ""], ["htClaw", "double"]],
+  [["htFeather", ""], ["htSpike", ""], ["leaves", "nest"]],
+  [["htFire", "dragon"], ["htEmber", ""], ["htSmoke", ""]],
+  [["htSpark", "small"], ["htClaw", "small"], ["leaves", "cave"]],
+  [["htScale", "color"], ["smoke", ""], ["htClaw", "fade"]],
+  [["htScale", ""], ["htFrost", "cold"], ["birds", ""]],
+  [["htFrost", ""], ["snowFx", ""], ["htFrost", "cold"]],
+  [["htFrost", "crystal"], ["windFx", "snow"], ["birds", ""]],
+  [["htGlow", "bone"], ["htScale", "fall"], ["windFx", "bones"]],
+  [["waves", "echo"], ["bubbles", "spray"], ["htClaw", "wet-rock"]],
+  [["dust", "rock"], ["pebbles", "fall"], ["htClaw", "spiral"]],
+  [["htGlow", "bone"], ["drips", "cave"], ["htScale", "fall"]],
+  [["flag", "outcast"], ["waves", "island"], ["htSmoke", "village"]],
+  [["htTorch", "torch"], ["htSmoke", "chimney"], ["flag", "cloth"]],
+  [["snowFx", ""], ["flag", "berserker"], ["waves", "island"]],
+  [["htTorch", "torch"], ["htSmoke", ""], ["leaves", "roof"]],
+  [["htScale", ""], ["htFire", "dragon"], ["waves", "island"]],
+  [["htSmoke", "volcano"], ["htLava", ""], ["htEmber", "fall"]],
+  [["waves", "sand"], ["htClaw", "sand"], ["birds", "seagull"]],
+  [["bubbles", ""], ["glowpulse", "firefly"], ["smoke", ""]],
+  [["htFrost", "drift"], ["snowFx", ""], ["birds", "seagull"]],
+  [["waves", "strong"], ["boat", "viking-far"], ["birds", "seagull"]],
+  [["waves", "rocks"], ["birds", "seagull"], ["htScale", ""]],
+  [["boat", "wood"], ["waves", "boat"], ["flag", "torn"]],
+  [["waves", "shore"], ["bubbles", ""], ["htClaw", "wet-sand"]],
+  [["htCrystal", ""], ["drips", "cave"], ["htFrost", "cold"]],
+  [["leaves", "yellow"], ["htScale", ""], ["birds", ""]],
+  [["bubbles", ""], ["htScale", ""], ["birds", ""]],
+  [["leaves", ""], ["htClaw", ""], ["htScale", ""]],
+  [["waves", "shore"], ["boat", "viking"], ["birds", "seagull"]],
+  [["htFrost", "drift"], ["snowFx", ""], ["waves", "ice"]],
+  [["waves", "strong"], ["boat", "viking-far"], ["birds", "seagull"]],
+  [["htCrystal", ""], ["htScale", ""], ["shafts", "crystal"]],
+  [["waterfall", ""], ["rainbowFx", "falls"], ["bubbles", "spray"]],
+  [["htCrystal", ""], ["reflect", ""], ["htScale", "fall"]],
+  [["waves", "ripple"], ["animal", "fish"], ["reflect", "blue"]],
+  [["htGlow", "mushroom"], ["glowpulse", "firefly"], ["htGlow", "leaf"]],
+  [["htScale", "white"], ["htPlasma", "white"], ["htClaw", "sand"]],
+  [["waterfall", ""], ["htCrystal", ""], ["htScale", ""]],
+  [["waves", "island"], ["flag", "viking"], ["htSmoke", "chimney"]],
+  [["htTorch", "torch-wood"], ["leaves", "roof"], ["htSmoke", "chimney"]],
+  [["htTorch", "torch"], ["htSpark", ""], ["htSmoke", "roof"]],
+  [["waves", "cliff"], ["birds", "seagull"], ["sway", "grass"]],
+  [["waves", "sand"], ["htClaw", "sand"], ["sparkle", "shells"]],
+  [["sway", "grass"], ["htScale", ""], ["birds", ""]],
+  [["waves", "ripple"], ["htCrystal", "water"], ["leaves", "water"]],
+  [["leaves", ""], ["shafts", ""], ["htClaw", ""]],
+  [["clouds", "peak"], ["snowFx", ""], ["birds", "eagle"]],
+  [["htCrystal", ""], ["reflect", ""], ["htScale", "fall"]],
+  [["smoke", ""], ["bubbles", ""], ["htEmber", "glow"]],
+  [["clouds", "peak"], ["htCrystal", ""], ["birds", ""]],
+  [["waves", ""], ["reflect", "blue"], ["animal", "fish"]],
+  [["htClaw", "sand"], ["htScale", ""], ["htFire", "dragon"]],
+  [["windFx", "strong"], ["htScale", ""], ["sway", "grass"]],
+  [["snowFx", ""], ["htSmoke", "chimney"], ["htTorch", "torch"]],
+  [["wash", "sunset"], ["leaves", ""], ["birds", ""]],
+  [["wash", "sunset"], ["htTorch", "torch-dusk"], ["birds", "nest"]],
+  [["wash", "sunrise"], ["shafts", "roof"], ["birds", ""]],
+  [["wash", "moon"], ["htScale", ""], ["glowpulse", "firefly"]],
+  [["snowFx", "storm"], ["windFx", "strong"], ["htTorch", "torch-wind"]],
+  [["rainFx", ""], ["drips", "roof"], ["waves", "shore"]],
+  [["sparkle", "star"], ["wash", "moon"], ["htScale", ""]],
+  [["boat", "viking"], ["waves", "boat"], ["flag", "viking"]],
+  [["waves", "shore"], ["boat", "viking"], ["birds", "seagull"]],
+  [["animal", "fish"], ["bubbles", "rise"], ["reflect", "blue"]],
+  [["flag", "black"], ["waves", "boat"], ["htSmoke", ""]],
+  [["flag", "eret"], ["waves", "boat"], ["birds", "seagull"]],
+  [["flag", "hunter"], ["waves", "boat"], ["htSmoke", ""]],
+  [["boat", "fish"], ["waves", "shore"], ["htSmoke", "chimney"]],
+  [["htTorch", "torch"], ["leaves", ""], ["birds", ""]],
+  [["htScale", ""], ["htTorch", "torch"], ["birds", ""]],
+  [["bloom", ""], ["butterfly", ""], ["htScale", ""]]
+];
+const MARIO_FX = [
+  [["flag", "castle"], ["mrCoin", "tower"], ["mrFlower", "garden"]],
+  [["mrMushroom", "roof"], ["mrCoin", "street"], ["birds", ""]],
+  [["vehicle", "bomb"], ["flag", "peak"], ["sway", "grass"]],
+  [["pebbles", "fall"], ["mrCoin", "bridge"], ["birds", ""]],
+  [["mrCoin", "grass"], ["mrFlower", "wild"], ["butterfly", "meadow"]],
+  [["mrFlower", "rose"], ["animal", "bee"], ["shafts", ""]],
+  [["waves", "shore"], ["boat", "sail"], ["birds", "seagull"]],
+  [["vehicle", "car"], ["glowpulse", "city"], ["mrCoin", "street"]],
+  [["mrCoin", "hill"], ["mrFlower", ""], ["birds", ""]],
+  [["drips", "cave"], ["mrCoin", "cave"], ["glowpulse", "firefly"]],
+  [["animal", "fish"], ["mrCoin", "bridge"], ["birds", ""]],
+  [["mrStar", "gold"], ["mrCoin", "hill"], ["glowpulse", "firefly"]],
+  [["mrFlower", "burst"], ["mrFlower", "petals"], ["butterfly", "field"]],
+  [["mrMushroom", "red"], ["mrLeaf", "street"], ["birds", ""]],
+  [["sparkle", "toy"], ["mrStar", ""], ["mrBubble", ""]],
+  [["dust", "sand"], ["mrCoin", "dune"], ["sway", "cactus"]],
+  [["dust", "swirl"], ["sparkle", "pyramid"], ["birds", "eagle"]],
+  [["dust", "sand"], ["mrCoin", "ruins"], ["birds", "eagle"]],
+  [["flag", "cloth"], ["wash", "sunset"], ["birds", ""]],
+  [["dust", "flow"], ["flash", ""], ["pebbles", "float"]],
+  [["dust", "storm"], ["sparkle", "bones"], ["birds", ""]],
+  [["sparkle", "stone"], ["dust", "sand"], ["animal", "beetle"]],
+  [["vehicle", "train"], ["dust", "sand"], ["wash", "sunset"]],
+  [["sparkle", "bones"], ["dust", "sand"], ["birds", ""]],
+  [["wash", "sunset"], ["dust", "red"], ["birds", "nest"]],
+  [["waves", "shore"], ["boat", "wreck"], ["birds", "seagull"]],
+  [["waves", "dock"], ["mrBubble", "rise"], ["animal", "fish"]],
+  [["waves", "tide"], ["mrBubble", "rise"], ["animal", "fish"]],
+  [["waves", "lake"], ["mrFlower", "lotus"], ["birds", ""]],
+  [["waves", "shore"], ["sparkle", "shells"], ["mrBubble", "rise"]],
+  [["waves", "shore"], ["shafts", "palm"], ["birds", ""]],
+  [["fountain", ""], ["mrBubble", ""], ["birds", "dove"]],
+  [["waves", "sand"], ["sparkle", "shells"], ["birds", "seagull"]],
+  [["wheel", ""], ["mrBubble", ""], ["waves", "shore"]],
+  [["waterfall", "bay"], ["mrBubble", "rise"], ["animal", "fish"]],
+  [["clouds", "peak"], ["waterfall", ""], ["birds", ""]],
+  [["drips", "cave"], ["mrCoin", "cave"], ["glowpulse", "firefly"]],
+  [["mrMushroom", "giant"], ["mrCoin", ""], ["butterfly", "island"]],
+  [["mrSnow", "peak"], ["birds", ""], ["shafts", "cloud"]],
+  [["mrBoo", ""], ["mrFire", "torch-blue"], ["mrLeaf", "dry"]],
+  [["mrPipe", ""], ["mrCoin", "pipe"], ["mrPipe", "steam"]],
+  [["mrPipe", "spin"], ["mrCoin", "maze"], ["flash", "blue"]],
+  [["pebbles", "roll"], ["mrCoin", "trail"], ["birds", ""]],
+  [["vehicle", "cart"], ["mrCoin", "gold"], ["mrFire", "torch-mine"]],
+  [["mrSnow", "peak"], ["vehicle", "snowboard"], ["birds", ""]],
+  [["mrLeaf", "yellow"], ["glowpulse", "firefly"], ["shafts", ""]],
+  [["mrLeaf", "green"], ["mrFlower", ""], ["birds", ""]],
+  [["smoke", ""], ["mrFlower", ""], ["mrLeaf", ""]],
+  [["mrLeaf", "island"], ["birds", ""], ["mrFlower", "wild"]],
+  [["mrLeaf", "swirl"], ["glowpulse", "firefly"], ["shafts", ""]],
+  [["mrLeaf", "green"], ["birds", ""], ["mrFlower", ""]],
+  [["mrYoshiEgg", ""], ["mrFlower", ""], ["birds", ""]],
+  [["sparkle", "banana"], ["mrLeaf", ""], ["birds", ""]],
+  [["mrLeaf", "yellow"], ["birds", ""], ["shafts", ""]],
+  [["mrLeaf", "swirl"], ["glowpulse", "firefly"], ["mrFlower", "wild"]],
+  [["mrSnow", ""], ["ice", ""], ["animal", "penguin"]],
+  [["mrSnow", ""], ["animal", "penguin"], ["shafts", "cloud"]],
+  [["mrSnow", "heavy"], ["ice", ""], ["birds", ""]],
+  [["mrSnow", ""], ["glowpulse", "town"], ["birds", ""]],
+  [["mrSnow", "roof"], ["glowpulse", "town"], ["smoke", "chimney"]],
+  [["mrSnow", ""], ["glowpulse", "city"], ["birds", ""]],
+  [["ice", "drift"], ["mrSnow", ""], ["animal", "penguin"]],
+  [["mrSnow", ""], ["mrFire", "ice"], ["mrStar", "shooting"]],
+  [["mrSnow", ""], ["lampRow", "blink"], ["animal", "penguin"]],
+  [["mrSnow", ""], ["vehicle", "snowboard"], ["birds", ""]],
+  [["mrLava", "erupt"], ["mrFire", ""], ["mrLava", "rock"]],
+  [["mrLava", ""], ["mrFire", ""], ["pebbles", "float"]],
+  [["mrLava", "erupt"], ["mrFire", ""], ["birds", ""]],
+  [["mrFire", "tower"], ["mrLava", "bridge"], ["flag", "bowser"]],
+  [["mrFire", ""], ["glowpulse", "city"], ["birds", ""]],
+  [["smoke", "heat"], ["mrFire", "pot"], ["mrBubble", "rise"]],
+  [["mrLava", "erupt"], ["smoke", "heat"], ["mrLava", "rock"]],
+  [["mrLava", ""], ["mrFire", ""], ["mrStar", "shooting"]],
+  [["mrFire", ""], ["mrRainbow", "far"], ["mrStar", ""]],
+  [["mrFire", "road"], ["mrCoin", "track"], ["flag", "race"]],
+  [["clouds", ""], ["mrCoin", "cloud"], ["birds", ""]],
+  [["mrStar", "gold"], ["mrRainbow", "flash"], ["mrCoin", ""]],
+  [["mrStar", ""], ["clouds", ""], ["mrRainbow", ""]],
+  [["mrRainbow", ""], ["mrStar", ""], ["clouds", ""]],
+  [["wheel", "clock"], ["wheel", "gears"], ["mrCoin", "clock"]],
+  [["clouds", ""], ["mrStar", ""], ["mrRainbow", "flash"]],
+  [["clouds", ""], ["mrStar", ""], ["birds", ""]],
+  [["mrStar", ""], ["sparkle", "planet"], ["mrStar", "shooting"]],
+  [["animal", "bee"], ["mrFlower", ""], ["shafts", ""]],
+  [["mrRainbow", ""], ["mrStar", ""], ["mrCoin", "track"]],
+  [["mrMushroom", "giant"], ["mrCoin", ""], ["mrLeaf", ""]],
+  [["sparkle", "earth"], ["mrStar", ""], ["pebbles", "float"]],
+  [["sparkle", "cap"], ["mrStar", ""], ["plane", "airship"]],
+  [["neon", ""], ["vehicle", "car"], ["plane", "heli"]],
+  [["glowpulse", "city"], ["vehicle", "car"], ["notes", ""]],
+  [["flash", "bolt"], ["pebbles", "float"], ["birds", ""]],
+  [["mrStar", ""], ["pebbles", "float"], ["plane", "spaceship"]],
+  [["mrStar", "shooting"], ["pebbles", "float"], ["flash", "white"]],
+  [["flag", "castle"], ["mrCoin", "street"], ["birds", ""]],
+  [["flag", "race"], ["vehicle", "race"], ["mrCoin", "track"]],
+  [["vehicle", "race"], ["mrCoin", ""], ["flag", "race"]],
+  [["sway", "grass"], ["mrFlower", "wild"], ["birds", ""]],
+  [["flow", "chocolate"], ["mrCoin", ""], ["birds", ""]],
+  [["sparkle", "candy"], ["mrBubble", ""], ["mrStar", ""]],
+  [["mrStar", "shooting"], ["mrStar", ""], ["plane", "spaceship"]]
+];
+const JURASSIC_FX = [
+  [["jrLeaf", "palm"], ["flag", "park"], ["birds", ""]],
+  [["jrBone", "hall"], ["jrLeaf", "window"], ["birds", ""]],
+  [["jrFootprint", "trex"], ["jrFence", ""], ["jrLeaf", "dry"]],
+  [["jrFootprint", "raptor"], ["jrFence", "broken"], ["jrFirefly", ""]],
+  [["jrFootprint", "herd"], ["sway", "grass"], ["jrButterfly", "valley"]],
+  [["jrFootprint", "triceratops"], ["jrLeaf", ""], ["birds", ""]],
+  [["jrLeaf", "canopy"], ["jrFootprint", "giant"], ["jrButterfly", "tree"]],
+  [["jrFootprint", "small"], ["jrFern", ""], ["jrFirefly", ""]],
+  [["jrFern", ""], ["jrFootprint", "stegosaurus"], ["birds", ""]],
+  [["sway", "grass"], ["jrFootprint", "herd"], ["jrButterfly", ""]],
+  [["jrLeaf", "palm"], ["flag", "wind"], ["birds", ""]],
+  [["jrWaves", "shore"], ["birds", "seagull"], ["sway", "rope"]],
+  [["jrLeaf", ""], ["jrFootprint", "trail"], ["jrFirefly", ""]],
+  [["jrLeaf", "palm"], ["birds", ""], ["shafts", ""]],
+  [["jrFence", "broken"], ["jrFootprint", "big"], ["jrLeaf", "dry"]],
+  [["jrCliff", "roll"], ["jrFootprint", "ankylosaurus"], ["birds", ""]],
+  [["jrCliff", "shatter"], ["jrFootprint", ""], ["sway", "grass"]],
+  [["bloom", "burst"], ["jrButterfly", ""], ["jrLeaf", ""]],
+  [["jrWaves", "lake"], ["jrLeaf", "float"], ["birds", ""]],
+  [["clouds", "hill"], ["birds", ""], ["jrLeaf", ""]],
+  [["jrLeaf", ""], ["birds", ""], ["jrFootprint", "shore"]],
+  [["jrFence", "broken"], ["jrLeaf", ""], ["jrFirefly", ""]],
+  [["sway", "vines"], ["jrLeaf", ""], ["birds", ""]],
+  [["jrLeaf", "roof"], ["birds", ""], ["sway", "vines"]],
+  [["jrFootprint", "raptor"], ["jrBone", "small"], ["jrLeaf", ""]],
+  [["jrEgg", ""], ["jrFern", ""], ["birds", ""]],
+  [["sway", "grass"], ["jrFootprint", "herd"], ["jrButterfly", ""]],
+  [["jrWaves", "river"], ["jrLeaf", "float"], ["birds", ""]],
+  [["jrBone", "fish"], ["jrDrip", "cave"], ["jrFirefly", ""]],
+  [["jrWaves", "shore"], ["sparkle", "shells"], ["birds", "seagull"]],
+  [["jrLeaf", "swirl"], ["jrFirefly", ""], ["shafts", ""]],
+  [["jrCliff", ""], ["birds", ""], ["jrLeaf", ""]],
+  [["bubbles", "rise"], ["jrLeaf", "float"], ["jrFirefly", ""]],
+  [["sway", "grass"], ["birds", ""], ["jrFootprint", "hill"]],
+  [["cables", "antenna"], ["jrLeaf", ""], ["birds", ""]],
+  [["jrLeaf", "swirl"], ["jrFirefly", ""], ["shafts", ""]],
+  [["jrWaves", "river"], ["jrLeaf", "float"], ["birds", ""]],
+  [["waterfall", ""], ["jrButterfly", "falls"], ["jrLeaf", ""]],
+  [["jrLeaf", ""], ["birds", ""], ["sway", "vines"]],
+  [["jrDrip", "cave"], ["jrEgg", ""], ["jrFirefly", ""]],
+  [["bubbles", "rise"], ["jrLeaf", "float"], ["jrFirefly", ""]],
+  [["jrFern", ""], ["jrFirefly", ""], ["shafts", ""]],
+  [["jrFootprint", "mud"], ["jrLeaf", "float"], ["birds", ""]],
+  [["jrWaves", "river"], ["sway", "grass"], ["jrButterfly", "valley"]],
+  [["jrRain", ""], ["jrLeaf", ""], ["jrFirefly", ""]],
+  [["waterfall", "stream"], ["jrLeaf", "float"], ["jrButterfly", "stream"]],
+  [["jrFence", "broken"], ["jrFootprint", "big"], ["jrLeaf", "swirl"]],
+  [["jrDrip", "cave"], ["jrBone", ""], ["jrFirefly", ""]],
+  [["jrLeaf", ""], ["jrFirefly", ""], ["jrButterfly", "valley"]],
+  [["jrLeaf", "yellow"], ["birds", ""], ["shafts", ""]],
+  [["sway", "grass"], ["jrFootprint", "herd"], ["jrButterfly", "meadow"]],
+  [["jrSmoke", "volcano"], ["dust", "ember"], ["birds", ""]],
+  [["jrLava", ""], ["dust", "ember"], ["jrLeaf", "dry"]],
+  [["jrLava", "erupt"], ["jrSmoke", ""], ["birds", ""]],
+  [["sway", "grass"], ["jrAsh", ""], ["jrButterfly", "meadow"]],
+  [["jrLava", "bubble"], ["dust", "ember"], ["jrSmoke", ""]],
+  [["jrAsh", ""], ["sway", "burnt"], ["birds", ""]],
+  [["jrBone", ""], ["jrLeaf", "dry"], ["birds", ""]],
+  [["jrAsh", ""], ["jrFootprint", "ash"], ["jrLeaf", "dry"]],
+  [["jrSmoke", ""], ["clouds", "peak"], ["birds", ""]],
+  [["jrAsh", ""], ["jrLeaf", "burnt"], ["jrFirefly", ""]],
+  [["sway", "grass"], ["jrFootprint", "herd"], ["birds", ""]],
+  [["sparkle", "ember"], ["jrSmoke", ""], ["birds", ""]],
+  [["jrSmoke", "heat"], ["jrLeaf", ""], ["jrButterfly", "stream"]],
+  [["jrBone", ""], ["jrLeaf", "dry"], ["jrFirefly", ""]],
+  [["jrWaves", "shore"], ["sparkle", "shells"], ["birds", "seagull"]],
+  [["jrWaves", ""], ["bubbles", "rise"], ["birds", "seagull"]],
+  [["jrWaves", "rocks"], ["birds", "seagull"], ["jrLeaf", ""]],
+  [["jrWaves", "shore"], ["dust", "sand"], ["birds", "seagull"]],
+  [["jrWaves", ""], ["bubbles", "rise"], ["birds", ""]],
+  [["jrWaves", "sand"], ["sparkle", "shells"], ["birds", "seagull"]],
+  [["jrWaves", "dock"], ["sway", "rope"], ["birds", "seagull"]],
+  [["jrDrip", "cave"], ["sparkle", "shells"], ["jrWaves", "cave"]],
+  [["jrWaves", "sand"], ["sparkle", "shells"], ["jrButterfly", "beach"]],
+  [["jrWaves", "rocks"], ["birds", "seagull"], ["jrLeaf", ""]],
+  [["jrLeaf", "hall"], ["shafts", "glass"], ["birds", ""]],
+  [["jrEgg", ""], ["flash", "blue"], ["bubbles", "tube"]],
+  [["lampRow", "blink"], ["jrLeaf", "window"], ["birds", ""]],
+  [["jrDNA", ""], ["flash", ""], ["jrLeaf", ""]],
+  [["jrEgg", ""], ["jrSmoke", "warm"], ["jrFirefly", ""]],
+  [["sway", "vines"], ["jrLeaf", ""], ["birds", ""]],
+  [["jrDNA", ""], ["bubbles", "rise"], ["flash", ""]],
+  [["jrFence", ""], ["jrLeaf", "dry"], ["jrFirefly", ""]],
+  [["jrBone", ""], ["dust", ""], ["jrLeaf", ""]],
+  [["jrLeaf", ""], ["birds", ""], ["jrFootprint", "small"]],
+  [["jrWaves", "shore"], ["jrLeaf", ""], ["birds", "seagull"]],
+  [["jrWaves", "shore"], ["jrLeaf", "palm"], ["birds", ""]],
+  [["jrWaves", "shore"], ["sparkle", "shells"], ["birds", "seagull"]],
+  [["jrLeaf", ""], ["birds", ""], ["jrFootprint", "shore"]],
+  [["jrAmber", ""], ["jrDrip", "cave"], ["jrFirefly", ""]],
+  [["jrAmber", "glint"], ["jrCliff", ""], ["birds", ""]],
+  [["waterfall", ""], ["jrButterfly", "falls"], ["jrLeaf", ""]],
+  [["jrBone", ""], ["jrDrip", "cave"], ["jrFirefly", ""]],
+  [["sparkle", "stone"], ["jrLeaf", ""], ["birds", ""]],
+  [["sparkle", "stone"], ["sway", "vines"], ["jrLeaf", ""]],
+  [["jrWaves", "lake"], ["jrLeaf", "float"], ["birds", ""]],
+  [["sway", "grass"], ["jrFootprint", "herd"], ["jrButterfly", "valley"]],
+  [["jrSmoke", "light"], ["clouds", "peak"], ["birds", ""]],
+  [["jrEgg", ""], ["jrWaves", "shore"], ["birds", "seagull"]],
+  [["jrFootprint", "herd"], ["jrLeaf", ""], ["birds", ""]]
+];
+const ICEAGE_FX = [
+  [["iaSnow", "light"], ["iaBird", ""], ["iaPine", "trail"]],
+  [["iaSnow", ""], ["iaStar", "night"], ["iaBird", "home"]],
+  [["iaFrost", ""], ["iaSnowflake", ""], ["iaBird", ""]],
+  [["iaSnow", "heavy"], ["iaSnowflake", ""], ["iaBird", ""]],
+  [["iaAcorn", ""], ["iaPine", ""], ["iaBird", ""]],
+  [["iaSnow", "light"], ["iaFootprint", "sparkle"], ["iaBird", ""]],
+  [["iaSnowflake", "fly"], ["iaSnow", ""], ["iaCloud", "valley"]],
+  [["iaIceCrack", "blue"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaSnowSwirl", ""], ["iaCloud", "fast"], ["iaBird", "against-wind"]],
+  [["iaSnow", "light"], ["iaStar", ""], ["iaBird", "home"]],
+  [["iaIceCrack", ""], ["iaSnow", ""], ["iaCloud", "glacier"]],
+  [["iaFish", ""], ["iaIceCrack", ""], ["iaStar", "reflect"]],
+  [["iaMelt", ""], ["iaIceberg", "small"], ["iaBird", ""]],
+  [["iaIceCrack", "blue"], ["iaFish", ""], ["iaSnow", ""]],
+  [["iaIceCrack", ""], ["iaDrip", "ice"], ["iaStar", ""]],
+  [["iaIceCrack", "deep"], ["iaSnow", ""], ["iaGlow", "blue"]],
+  [["iaMelt", "dam"], ["iaIceberg", ""], ["iaBird", ""]],
+  [["iaMelt", "sparkle"], ["iaIceberg", "small"], ["iaBird", ""]],
+  [["iaIceberg", "stream"], ["iaSnow", ""], ["iaFish", ""]],
+  [["iaAurora", "ice-reflect"], ["iaStar", ""], ["iaFish", ""]],
+  [["iaDrip", "ceiling"], ["iaIceCrack", ""], ["iaCrystal", "ice"]],
+  [["iaGlow", "crystal"], ["iaDrip", ""], ["iaCrystal", "ice"]],
+  [["iaCrystal", ""], ["iaGlow", "rainbow-flash"], ["iaDrip", ""]],
+  [["iaIceCrack", "blue"], ["iaDrip", ""], ["iaCrystal", "ice"]],
+  [["iaIceCrack", ""], ["iaDrip", ""], ["iaGlow", "ice-firefly"]],
+  [["iaIceCrack", ""], ["iaDrip", ""], ["iaPine", "cave"]],
+  [["iaIceCrack", ""], ["iaDrip", ""], ["iaSparkle", "mammoth-bone"]],
+  [["iaCrystal", "purple"], ["iaGlow", "rainbow"], ["iaDrip", ""]],
+  [["iaIceCrack", "blue"], ["iaMelt", ""], ["iaCrystal", "ice"]],
+  [["iaLight", "ice"], ["iaDrip", ""], ["iaCrystal", "ice"]],
+  [["iaSnow", "peak"], ["iaCloud", "peak"], ["iaBird", "circle"]],
+  [["iaSnow", ""], ["iaIceCrack", ""], ["iaBird", ""]],
+  [["iaIceCrack", ""], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaSnow", "peak"], ["iaCloud", ""], ["iaBird", "eagle"]],
+  [["iaSnow", "heavy"], ["iaAurora", "peak"], ["iaStar", ""]],
+  [["iaSnow", ""], ["iaCloud", "range"], ["iaBird", ""]],
+  [["iaSnow", ""], ["iaIceCrack", ""], ["iaBird", ""]],
+  [["iaAurora", "peak"], ["iaStar", ""], ["iaSnow", ""]],
+  [["iaSnow", ""], ["iaIceCrack", ""], ["iaBird", ""]],
+  [["iaIceCrack", "deep"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaPine", ""], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaPine", ""], ["iaIceCrack", "tree"], ["iaBird", ""]],
+  [["iaFrost", ""], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaLeaf", "yellow"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaFrost", ""], ["iaSnowflake", ""], ["iaFootprint", ""]],
+  [["iaAurora", "forest"], ["iaSnow", ""], ["iaStar", ""]],
+  [["iaPine", "heavy"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaSparkle", "iceflower"], ["iaSnow", ""], ["iaButterfly", ""]],
+  [["iaPine", ""], ["iaFish", "lake"], ["iaBird", ""]],
+  [["iaSnow", ""], ["iaPine", ""], ["iaBird", ""]],
+  [["iaIceberg", "sea"], ["iaSnow", ""], ["iaSeal", ""]],
+  [["iaIceberg", ""], ["iaPenguin", ""], ["iaWave", "island"]],
+  [["iaIceberg", ""], ["iaWave", ""], ["iaBird", "seabird"]],
+  [["iaWave", "ice-shore"], ["iaSnow", ""], ["iaBird", "seagull"]],
+  [["iaIceberg", "bay"], ["iaWhale", ""], ["iaBird", "seabird"]],
+  [["iaWave", "shore"], ["iaStar", ""], ["iaBird", "seabird"]],
+  [["iaWave", "ship"], ["flag", "pirate"], ["iaBird", "seabird"]],
+  [["iaAurora", "sea"], ["iaStar", ""], ["iaWhale", ""]],
+  [["iaWave", "cliff"], ["iaIceberg", ""], ["iaBird", "seagull"]],
+  [["iaIceberg", ""], ["iaPenguin", ""], ["iaWave", ""]],
+  [["iaSteam", "hot"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaGeyser", ""], ["iaSteam", ""], ["iaRainbowMist", ""]],
+  [["iaSteam", "hot"], ["iaSnow", ""], ["iaPine", "lake"]],
+  [["iaSteam", ""], ["iaHot", "sparkle"], ["iaBird", ""]],
+  [["iaBubble", "mud"], ["iaSteam", ""], ["iaSnow", ""]],
+  [["iaSteam", ""], ["iaHot", "flow"], ["iaRainbow", ""]],
+  [["iaSteam", ""], ["iaStar", ""], ["iaAurora", "reflect"]],
+  [["iaSteam", "jet"], ["iaSnow", ""], ["iaPine", ""]],
+  [["iaSteam", ""], ["iaPine", ""], ["iaBird", ""]],
+  [["iaSteam", "snow"], ["iaSnow", ""], ["iaBird", ""]],
+  [["iaLeaf", "jungle"], ["iaDino", "sparkle"], ["iaBird", ""]],
+  [["iaLava", ""], ["iaFire", ""], ["iaLava", "rockfall"]],
+  [["iaGlow", "float"], ["iaLava", "far"], ["iaBird", ""]],
+  [["iaEgg", ""], ["iaLeaf", ""], ["iaBird", "nest"]],
+  [["iaLeaf", "green"], ["iaGlow", "firefly"], ["iaLight", "canopy"]],
+  [["iaLava", ""], ["iaFire", ""], ["iaLava", "rockfall"]],
+  [["iaLava", ""], ["iaHot", ""], ["iaLava", "rockfall"]],
+  [["iaGlow", "rockfall"], ["iaDino", ""], ["iaBird", ""]],
+  [["iaLeaf", ""], ["iaDino", "sparkle"], ["iaBird", ""]],
+  [["iaIceCrack", ""], ["iaHot", ""], ["iaLeaf", "cave"]],
+  [["iaCrystal", ""], ["iaGlow", "rainbow"], ["iaStar", ""]],
+  [["iaCrystal", ""], ["iaGlow", "rainbow-flash"], ["iaDrip", ""]],
+  [["iaCrystal", "sparkle"], ["iaDrip", ""], ["iaGlow", "rainbow"]],
+  [["iaMeteor", "rock"], ["iaMeteor", ""], ["iaSnow", ""]],
+  [["iaLava", "rockfall"], ["iaGlow", "white"], ["iaMeteor", ""]],
+  [["iaCrystal", ""], ["iaSnow", ""], ["iaStar", ""]],
+  [["iaCrystal", "sparkle"], ["iaGlow", "rainbow"], ["iaBird", ""]],
+  [["iaCrystal", "reflect"], ["iaStar", ""], ["iaFish", ""]],
+  [["iaCrystal", ""], ["iaFlower", "crystal"], ["iaGlow", "firefly"]],
+  [["iaMeteor", ""], ["iaStar", ""], ["iaAurora", "sky"]],
+  [["iaFrost", "green"], ["iaFlower", ""], ["iaBird", ""]],
+  [["iaWave", "shore"], ["iaBird", "seabird"], ["iaFlower", ""]],
+  [["iaWave", "bridge"], ["iaBird", ""], ["iaFrost", "green"]],
+  [["iaWave", ""], ["iaIceberg", ""], ["iaWhale", ""]],
+  [["iaWave", "ice-beach"], ["iaSparkle", "ice-shell"], ["iaBird", "seabird"]],
+  [["iaWave", "shore"], ["iaFish", "bay"], ["iaBird", "seabird"]],
+  [["iaLeaf", "green"], ["iaBird", ""], ["iaWave", "far"]],
+  [["iaFlower", ""], ["iaFrost", "green"], ["iaButterfly", ""]],
+  [["iaCloud", "hill"], ["iaBird", ""], ["iaFlower", ""]],
+  [["iaFlower", ""], ["iaBird", "home"], ["iaLight", ""]]
+];
+const GREEK_FX = [
+  [["grCloud", "peak"], ["grEagle", "soar"], ["grSun", "gold-cloud"]],
+  [["grLightning", ""], ["grCloud", ""], ["grEagle", ""]],
+  [["grMarble", ""], ["grLaurel", ""], ["grDove", ""]],
+  [["grFlower", ""], ["grButterfly", ""], ["grSun", "flower"]],
+  [["grWater", "spring"], ["grButterfly", ""], ["grOlive", ""]],
+  [["grCloud", ""], ["grSun", "cloud"], ["grBird", "gate"]],
+  [["grTorch", "both"], ["grIncense", ""], ["grLaurel", ""]],
+  [["grGrape", ""], ["grLeaf", "grape"], ["grButterfly", ""]],
+  [["grOlive", ""], ["grCloud", ""], ["grBird", "valley"]],
+  [["grSun", "dawn"], ["grCloud", ""], ["grEagle", "soar"]],
+  [["grMarble", ""], ["grOlive", ""], ["grDove", ""]],
+  [["grIncense", ""], ["grLaurel", ""], ["grSun", "column"]],
+  [["grTorch", ""], ["grOlive", ""], ["grBird", "temple"]],
+  [["grSun", "column"], ["grButterfly", ""], ["grFlower", ""]],
+  [["grOlive", ""], ["grDove", ""], ["grSun", "gold"]],
+  [["grFire", "forge"], ["grIncense", "thin"], ["grBird", ""]],
+  [["grWave", "rock"], ["grSeagull", ""], ["grSun", "sunset"]],
+  [["grFlower", ""], ["grButterfly", ""], ["grDove", ""]],
+  [["grSun", "column"], ["grLaurel", ""], ["grBird", ""]],
+  [["grOak", ""], ["grWind", "oak"], ["grBird", ""]],
+  [["grWave", "shore"], ["grSeagull", ""], ["grOlive", ""]],
+  [["grWave", ""], ["grBird", "seabird"], ["grFlower", "paper"]],
+  [["grWave", "rock"], ["grSun", ""], ["grBird", "seabird"]],
+  [["grWave", ""], ["grLeaf", "grape"], ["grBird", ""]],
+  [["grWave", "shore"], ["grSeagull", ""], ["grOlive", ""]],
+  [["grWave", ""], ["grFlower", ""], ["grButterfly", ""]],
+  [["grWave", "shore"], ["grSun", ""], ["grBird", "seabird"]],
+  [["grWave", ""], ["grOlive", ""], ["grBird", ""]],
+  [["grWave", "beach"], ["grShell", ""], ["grSeagull", ""]],
+  [["grWave", ""], ["grFish", ""], ["grBird", "seabird"]],
+  [["grOlive", ""], ["grDove", ""], ["grSun", "gold"]],
+  [["grLaurel", ""], ["grEagle", "hawk"], ["grFlag", ""]],
+  [["grWave", "harbor"], ["grBird", "seabird"], ["grOlive", ""]],
+  [["grWind", "meadow"], ["grLeaf", "dry"], ["grBird", "city"]],
+  [["grOlive", ""], ["grBird", ""], ["grSun", "gate"]],
+  [["grGold", "rock"], ["grLeaf", "dry"], ["grEagle", "hawk"]],
+  [["grOlive", ""], ["grBird", ""], ["grSun", ""]],
+  [["grOlive", ""], ["grDove", ""], ["grSun", "column"]],
+  [["grLaurel", ""], ["grFlag", ""], ["grBird", ""]],
+  [["grWave", "ship"], ["grSeagull", ""], ["grFlag", ""]],
+  [["grTorch", "wall"], ["grLeaf", "dry"], ["grWind", "corridor"]],
+  [["grDrip", ""], ["grTorch", ""], ["grStone", ""]],
+  [["grDrip", ""], ["grCrystal", "sparkle"], ["grLeaf", "cave"]],
+  [["grIncense", ""], ["grLaurel", ""], ["grLight", "flash"]],
+  [["grDrip", ""], ["grLeaf", "dry"], ["grLight", "crack"]],
+  [["grFire", "far"], ["grIncense", "thin"], ["grRock", "hot"]],
+  [["grFire", ""], ["grRock", ""], ["grIncense", "thin"]],
+  [["grStone", "statue"], ["grDrip", ""], ["grLeaf", "dry"]],
+  [["grWave", "cave"], ["grDrip", ""], ["grLight", "blue-reflect"]],
+  [["grCrystal", ""], ["grDrip", ""], ["grLight", "rainbow"]],
+  [["grWater", "dark"], ["grLeaf", "river"], ["grCrow", ""]],
+  [["grWater", ""], ["grLeaf", "drift"], ["grBird", "river"]],
+  [["grWater", "clear"], ["grFlower", "water"], ["grButterfly", ""]],
+  [["grFlower", "white"], ["grWind", ""], ["grButterfly", ""]],
+  [["grFlower", "yellow"], ["grSun", ""], ["grBird", ""]],
+  [["grFire", "both"], ["grIncense", "thin"], ["grCrow", ""]],
+  [["grTorch", ""], ["grStone", "black"], ["grIncense", "thin"]],
+  [["grFire", ""], ["grRock", "hot"], ["grHot", ""]],
+  [["grWater", "dark-sparkle"], ["grLeaf", "drift"], ["grCrow", ""]],
+  [["grFlower", "white"], ["grWind", ""], ["grFirefly", ""]],
+  [["grSnow", "peak"], ["grCloud", ""], ["grEagle", "hawk"]],
+  [["grOak", ""], ["grWind", ""], ["grBird", "forest"]],
+  [["grLeaf", ""], ["grCloud", ""], ["grBird", "mountain"]],
+  [["grLeaf", "dry"], ["grWind", ""], ["grBird", ""]],
+  [["grSnow", ""], ["grCloud", ""], ["grEagle", "hawk"]],
+  [["grLeaf", "green"], ["grWater", "spring"], ["grButterfly", ""]],
+  [["grLeaf", ""], ["grFlower", "wild"], ["grBird", "forest"]],
+  [["grCloud", "peak"], ["grEagle", "hawk"], ["grLeaf", "dry"]],
+  [["grFlower", "wild"], ["grGrass", ""], ["grButterfly", ""]],
+  [["grWater", "spring"], ["grLaurel", ""], ["grButterfly", ""]],
+  [["grWave", "rock"], ["grSeagull", ""], ["grFoam", ""]],
+  [["grWave", ""], ["grLeaf", ""], ["grBird", "seabird"]],
+  [["grWave", "swirl"], ["grFoam", ""], ["grSeagull", ""]],
+  [["grWave", "beach"], ["grFlower", ""], ["grButterfly", ""]],
+  [["grWind", "strong"], ["grCloud", "fast"], ["grBird", "against-wind"]],
+  [["grWave", ""], ["grWhale", ""], ["grSeagull", ""]],
+  [["grWave", ""], ["grSun", ""], ["grBird", "seabird"]],
+  [["grWave", "shore"], ["grFlower", ""], ["grBird", "seabird"]],
+  [["grWave", "rock"], ["grFoam", ""], ["grSeagull", ""]],
+  [["grWave", ""], ["grSun", "sunset"], ["grSeagull", ""]],
+  [["grApple", ""], ["grLeaf", "yellow"], ["grButterfly", ""]],
+  [["grFlower", ""], ["grButterfly", ""], ["grSun", "flower"]],
+  [["grApple", ""], ["grLeaf", "yellow"], ["grBird", "tree"]],
+  [["grLeaf", "grape"], ["grGrape", ""], ["grButterfly", ""]],
+  [["grSun", "gold"], ["grFlower", "yellow"], ["grBird", ""]],
+  [["grRose", ""], ["grButterfly", ""], ["grSun", ""]],
+  [["grFountain", ""], ["grPetal", ""], ["grButterfly", ""]],
+  [["grFountain", "high"], ["grRainbow", ""], ["grOlive", ""]],
+  [["grOlive", ""], ["grOliveFruit", ""], ["grDove", ""]],
+  [["grRose", ""], ["grButterfly", ""], ["grSun", "column"]],
+  [["grWind", "pass"], ["grLeaf", "dry"], ["grFlag", ""]],
+  [["grGrass", ""], ["grFlower", "wild"], ["grBird", "field"]],
+  [["grWind", "meadow"], ["grLeaf", "dry"], ["grEagle", "hawk"]],
+  [["grGrass", ""], ["grLaurel", ""], ["grBird", ""]],
+  [["grWave", "far"], ["grWind", ""], ["grSeagull", ""]],
+  [["grWind", ""], ["grLeaf", "dry"], ["grBird", "wall"]],
+  [["grLeaf", "dry"], ["grSun", "gate"], ["grBird", ""]],
+  [["grLaurel", ""], ["grFlag", ""], ["grBird", ""]],
+  [["grLaurel", ""], ["grSun", "gold"], ["grDove", ""]],
+  [["grSun", "sunset"], ["grCloud", ""], ["grEagle", "soar"]]
+];
+const EGYPT_FX = [
+  [["egSand", "light"], ["egFalcon", "peak"], ["egSun", "rock"]],
+  [["egSand", ""], ["egBird", "pyramid"], ["egCloud", "peak"]],
+  [["egSand", "light"], ["egSun", ""], ["egFalcon", "soar"]],
+  [["egSand", "statue"], ["egBird", "statue"], ["egSun", "rock"]],
+  [["egSand", ""], ["egTorch", "gate"], ["egBird", "temple"]],
+  [["egSand", "light"], ["egSun", "reflect"], ["egBird", "pit"]],
+  [["egSand", "road"], ["egPalm", ""], ["egBird", "road"]],
+  [["egSand", ""], ["egFalcon", "tomb"], ["egSun", ""]],
+  [["egSmoke", ""], ["egSand", ""], ["egBird", "village"]],
+  [["egSand", "light"], ["egBird", "tower"], ["egSunset", "evening"]],
+  [["egWave", ""], ["egIbis", ""], ["egPalm", "water"]],
+  [["egPapyrus", ""], ["egBird", "marsh"], ["egFish", ""]],
+  [["egSail", "white"], ["egWave", "ship"], ["egBird", "seabird"]],
+  [["egReed", "rice"], ["egLotus", "shore"], ["egBird", "field"]],
+  [["egLotus", ""], ["egFish", "lake"], ["egButterfly", "lake"]],
+  [["egFlow", "canal"], ["egPalm", "canal"], ["egBird", "canal"]],
+  [["egSunrise", "gold"], ["egWave", "shore"], ["egBird", "home"]],
+  [["egFlow", "fast"], ["egFoam", "up"], ["egBird", "rapids"]],
+  [["egSmoke", ""], ["egWave", "shore"], ["egBird", "village"]],
+  [["egReed", "wheat"], ["egFlower", "wild"], ["egBird", "field"]],
+  [["egLight", "stone"], ["egDust", ""], ["egBird", "roof"]],
+  [["egSun", "tower"], ["egFalcon", "circle"], ["egCloud", ""]],
+  [["egSparkle", "lake"], ["egLotus", ""], ["egBird", "lake"]],
+  [["egSand", "avenue"], ["egPalm", ""], ["egBird", "statue"]],
+  [["egSun", "temple"], ["egTorch", "both"], ["egBird", "temple"]],
+  [["egLight", ""], ["egDust", ""], ["egBird", "column"]],
+  [["egSun", ""], ["flag", "gate"], ["egFalcon", "gate"]],
+  [["egTorch", "shrine"], ["egSmoke", "incense"], ["egGlow", ""]],
+  [["egSun", "temple"], ["egStar", "roof"], ["egBird", "temple"]],
+  [["egSun", ""], ["flag", "egypt"], ["egBird", "gate"]],
+  [["egSand", "tomb"], ["egTorch", "both"], ["egBird", "tomb"]],
+  [["egSand", ""], ["egSun", "cliff"], ["egBird", "tomb"]],
+  [["egSand", "light"], ["egTorch", ""], ["egFalcon", ""]],
+  [["egSmoke", ""], ["egSand", ""], ["egBird", "village"]],
+  [["egSun", "temple"], ["egBird", "temple"], ["egPalm", ""]],
+  [["egSand", "statue"], ["egBird", "statue"], ["egSunrise", ""]],
+  [["egSand", ""], ["egSun", "ruins"], ["egBird", "temple"]],
+  [["egSun", ""], ["egPalm", ""], ["egBird", "temple"]],
+  [["egSand", ""], ["egSun", "cliff"], ["egBird", "valley"]],
+  [["egSun", "cliff"], ["egFalcon", "soar"], ["egSand", ""]],
+  [["egSunrise", "temple"], ["egSand", ""], ["egBird", "statue"]],
+  [["egSun", ""], ["egSand", "light"], ["egBird", "temple"]],
+  [["egWave", "shore"], ["egBird", "seabird"], ["egSun", "lake"]],
+  [["egSun", ""], ["egPalm", ""], ["egBird", "temple"]],
+  [["egSand", ""], ["egSun", ""], ["egBird", "temple"]],
+  [["egSun", "rock"], ["egPalm", ""], ["egBird", "temple"]],
+  [["egSand", ""], ["egFalcon", ""], ["egSun", ""]],
+  [["egSun", "cliff"], ["egFalcon", "soar"], ["egSand", ""]],
+  [["egSmoke", ""], ["egPalm", ""], ["egBird", "village"]],
+  [["egSun", ""], ["egSand", "light"], ["egBird", "temple"]],
+  [["egPalm", "sway"], ["egSparkle", "spring"], ["egBird", "oasis"]],
+  [["egPalm", ""], ["egSun", ""], ["egButterfly", "oasis"]],
+  [["egSand", "white"], ["egSun", "bright"], ["egBird", "desert"]],
+  [["egSand", "black"], ["egSun", ""], ["egFalcon", ""]],
+  [["egSand", "swirl"], ["egSun", ""], ["egBird", "dune"]],
+  [["egSparkle", "camel-track"], ["egSand", ""], ["egBird", "road"]],
+  [["egPalm", "sway"], ["egLight", "palm"], ["egBird", "palm"]],
+  [["egSparkle", "spring"], ["egFlower", "spring"], ["egButterfly", "spring"]],
+  [["egSand", "rock"], ["egSun", "rock"], ["egFalcon", "soar"]],
+  [["egStar", ""], ["egMeteor", ""], ["egSand", "light"]],
+  [["egWave", "island"], ["egLotus", ""], ["egBird", "temple"]],
+  [["egSun", "kiosk"], ["egWave", ""], ["egBird", "kiosk"]],
+  [["egSun", "rock"], ["egDust", "stone"], ["egBird", "quarry"]],
+  [["egWave", "island"], ["egPalm", ""], ["egBird", "island"]],
+  [["egSun", ""], ["egDust", "stone"], ["egBird", "tower"]],
+  [["egFlow", "rapids"], ["egFoam", ""], ["egBird", "rapids"]],
+  [["egWave", "shore"], ["egBird", "seabird"], ["egSun", "rock"]],
+  [["egWave", "rise"], ["egWave", ""], ["egBird", "column"]],
+  [["egSun", ""], ["egLotus", ""], ["egBird", "temple"]],
+  [["egWave", "ship"], ["egSail", ""], ["egBird", "harbor"]],
+  [["egSand", ""], ["egSun", ""], ["egFalcon", "tower"]],
+  [["egSand", "ruins"], ["egPalm", ""], ["egBird", "ruins"]],
+  [["egSand", ""], ["egSun", ""], ["egBird", "tower"]],
+  [["egSun", "red-rock"], ["egSand", ""], ["egBird", "tower"]],
+  [["egSand", ""], ["egSun", ""], ["egFalcon", "tower"]],
+  [["egSun", ""], ["egTorch", ""], ["egBird", "temple"]],
+  [["egLight", ""], ["egLotus", ""], ["egBird", "temple"]],
+  [["egSand", ""], ["egSun", "ruins"], ["egBird", "city"]],
+  [["egPalm", ""], ["egSand", ""], ["egBird", "city"]],
+  [["egSand", "maze"], ["egSun", ""], ["egBird", "maze"]],
+  [["egWave", "coral"], ["egFish", "shore"], ["egBird", "seabird"]],
+  [["egWave", "ship"], ["egSail", ""], ["egSeagull", "harbor"]],
+  [["egSand", "wadi"], ["egSun", ""], ["egBird", "wadi"]],
+  [["egDust", "stone"], ["egSun", ""], ["egBird", "quarry"]],
+  [["egWave", "shore"], ["egSail", ""], ["egBird", "harbor"]],
+  [["egFish", "reef"], ["egWave", ""], ["egSparkle", "water"]],
+  [["egSand", "hill"], ["egWave", "far"], ["egBird", "seabird"]],
+  [["egCloud", "peak"], ["egSun", ""], ["egFalcon", "soar"]],
+  [["egPalm", "sway"], ["egSparkle", "spring"], ["egBird", "oasis"]],
+  [["egWave", "dock"], ["egSail", "boat"], ["egBird", "seabird"]],
+  [["egSun", "temple"], ["egFalcon", "temple"], ["egPalm", ""]],
+  [["egWave", "temple"], ["egCroc", ""], ["egBird", "temple"]],
+  [["egLight", ""], ["egTorch", ""], ["egBird", "temple"]],
+  [["egGlow", ""], ["egDust", ""], ["egStar", ""]],
+  [["egSunset", "orange"], ["egSand", ""], ["egBird", "home"]],
+  [["egSunrise", "gold"], ["egSand", "light"], ["egBird", "statue"]],
+  [["egSunrise", "temple"], ["egSand", ""], ["egBird", "statue"]],
+  [["egSunset", "water"], ["egWave", ""], ["egBird", "home"]],
+  [["egSand", "gold"], ["egSunset", ""], ["egBird", "desert"]],
+  [["egStar", ""], ["egMeteor", ""], ["egSand", "light"]]
+];
+const WALLE_FX = [
+  [["weDust", ""], ["weTrash", "light"], ["weSun", "trash"]],
+  [["weDust", "swirl"], ["weTrash", ""], ["weRobot", "junkyard"]],
+  [["weDust", ""], ["weBlink", "screen"], ["weSun", ""]],
+  [["weDust", ""], ["weSun", "rust"], ["weRobot", "cars"]],
+  [["weDust", ""], ["weWind", "sand"], ["weSunset", "evening"]],
+  [["weDust", ""], ["weBlink", "sign"], ["weSun", ""]],
+  [["weDust", "market"], ["weBlink", "fluoro"], ["weLeaf", "broken-door"]],
+  [["weSpark", "flash"], ["weDust", "metal"], ["weSun", ""]],
+  [["weDust", "stand"], ["weGrass", "weed"], ["weBird", "stadium"]],
+  [["weDust", ""], ["weBlink", "neon"], ["weSun", "billboard"]],
+  [["weDust", "street"], ["wePaper", ""], ["weSun", ""]],
+  [["weDust", "tower"], ["weCloud", "peak"], ["weBird", ""]],
+  [["weDust", ""], ["weSun", ""], ["weRobot", "bridge"]],
+  [["weLeaf", "dry"], ["weGrass", "weed"], ["weSun", ""]],
+  [["weDust", "station"], ["weBlink", ""], ["weDrip", ""]],
+  [["weDust", ""], ["weSun", "rust"], ["weGrass", "crack"]],
+  [["weSmoke", ""], ["weSpark", ""], ["weDust", "factory"]],
+  [["weDust", "bookshelf"], ["wePaper", ""], ["weLight", "window"]],
+  [["weDust", ""], ["weBlink", ""], ["weDrip", ""]],
+  [["weDust", "square"], ["weLeaf", "dry"], ["weBird", ""]],
+  [["weSun", "truck"], ["weDust", ""], ["weBird", "truck"]],
+  [["weDust", "shelf"], ["weLight", "gold-flash"], ["weLeaf", "door"]],
+  [["weSolar", ""], ["weSun", ""], ["weDust", ""]],
+  [["weSpin", ""], ["weDust", ""], ["weCloud", ""]],
+  [["weFire", ""], ["weEmber", ""], ["weSmoke", ""]],
+  [["weLight", "gold-flash"], ["weDust", ""], ["weLeaf", "door"]],
+  [["weSunset", ""], ["weDust", ""], ["weBird", "home"]],
+  [["weSpark", ""], ["weDust", ""], ["weBlink", ""]],
+  [["weDust", ""], ["weGrass", "weed"], ["weSun", ""]],
+  [["weStar", ""], ["weMeteor", ""], ["weDust", "light"]],
+  [["weStar", ""], ["weBlink", "ship"], ["weEarth", "far"]],
+  [["weBlink", "holo"], ["weLight", "blue-flash"], ["weStar", "window"]],
+  [["weLight", "gold-flash"], ["weBlink", "screen"], ["weStar", ""]],
+  [["weTrash", "space"], ["weLight", "flash"], ["weStar", ""]],
+  [["weBlink", ""], ["weLight", "red-flash"], ["weStar", "window"]],
+  [["weStar", ""], ["weEarth", ""], ["weLight", "gold"]],
+  [["weBlink", ""], ["weSpark", ""], ["weStar", ""]],
+  [["weSignal", ""], ["weBlink", ""], ["weStar", ""]],
+  [["weFire", "thruster"], ["wePlasma", ""], ["weStar", ""]],
+  [["weSun", "space"], ["weStar", ""], ["weBlink", ""]],
+  [["weChair", ""], ["weLight", "blue"], ["weBlink", "screen"]],
+  [["weSteam", ""], ["weLight", "gold"], ["weBubble", ""]],
+  [["weBlink", "neon"], ["weLight", "color"], ["weHolo", ""]],
+  [["weChair", ""], ["weBlink", "path"], ["weLight", "blue"]],
+  [["weBubble", ""], ["weLight", "color"], ["weGlow", "toy"]],
+  [["weLight", "blue-flash"], ["weBlink", "screen"], ["weSteam", ""]],
+  [["weBlink", "corridor"], ["weLight", "blue"], ["weHolo", "guide"]],
+  [["weLight", "screen"], ["weDust", "beam"], ["weStar", "ceiling"]],
+  [["weChair", ""], ["weLight", "gold"], ["weBlink", "screen"]],
+  [["weStar", ""], ["weEarth", ""], ["weLight", "gold"]],
+  [["weLeaf", "green"], ["wePollen", ""], ["weLight", "glass"]],
+  [["weLeaf", "young"], ["weDew", "sparkle"], ["weSun", "plant"]],
+  [["weLeaf", "veg"], ["weJet", ""], ["weSun", ""]],
+  [["wePetal", ""], ["weButterfly", "garden"], ["wePollen", ""]],
+  [["weRipple", "flow"], ["weFoam", ""], ["weRainbow", ""]],
+  [["weFish", "pond"], ["weRipple", ""], ["weLeaf", "water"]],
+  [["weSprout", ""], ["weDew", ""], ["weSun", ""]],
+  [["weVine", ""], ["wePetal", ""], ["weLight", "leaf"]],
+  [["weGrass", ""], ["weFlower", "wild"], ["weButterfly", "field"]],
+  [["weSunrise", ""], ["weDew", "sparkle"], ["weLeaf", ""]],
+  [["weLight", "white-flash"], ["weCharge", ""], ["weRobot", "bay"]],
+  [["weBubble", "soap"], ["weLight", "white"], ["weJet", ""]],
+  [["weSpark", ""], ["weBlink", ""], ["weSmoke", ""]],
+  [["weCharge", "flash"], ["weBlink", ""], ["weLight", "white"]],
+  [["weBlink", ""], ["weDust", ""], ["weRobot", "cargo"]],
+  [["weSpark", ""], ["weSteam", ""], ["weBlink", "red"]],
+  [["weTrash", "pipe"], ["weLight", "blue"], ["weSpark", ""]],
+  [["weLight", "red-eye"], ["weBlink", "screen"], ["weLight", "red"]],
+  [["weTrash", "belt"], ["weDust", ""], ["weBlink", ""]],
+  [["weLight", "blue-drift"], ["weBlink", ""], ["weRobot", "elevator"]],
+  [["weWave", ""], ["weFoam", ""], ["weSun", "artificial-gold"]],
+  [["weSteam", ""], ["weBubble", "float"], ["weLight", "blue"]],
+  [["weRipple", "flow"], ["weFoam", ""], ["weRainbow", ""]],
+  [["weGrass", ""], ["weSun", "artificial"], ["flag", "axiom"]],
+  [["weFloat", "balloon"], ["weSun", "artificial"], ["weLeaf", ""]],
+  [["weLight", "stage"], ["weDust", "beam"], ["weBlink", "screen"]],
+  [["weBlink", "neon"], ["weHolo", ""], ["weLight", "color"]],
+  [["weSteam", "coffee"], ["weLight", "gold"], ["weStar", "window"]],
+  [["weStar", ""], ["weMeteor", ""], ["weLight", "gold"]],
+  [["weSunset", ""], ["weWave", ""], ["weBubble", "float"]],
+  [["weCloud", "earth"], ["weStar", ""], ["weSun", "ocean"]],
+  [["weOrbit", ""], ["weStar", ""], ["weLight", "sunbeam"]],
+  [["weBlink", ""], ["weSpark", ""], ["weStar", ""]],
+  [["weMeteor", ""], ["weStar", ""], ["weLight", "blue-flash"]],
+  [["weStar", ""], ["weCloud", "nebula"], ["weLight", "purple"]],
+  [["weMoon", ""], ["weStar", ""], ["weDust", "moon"]],
+  [["weRock", ""], ["weStar", ""], ["weLight", "sunbeam"]],
+  [["weLight", "aurora"], ["weStar", ""], ["weCloud", "nebula-drift"]],
+  [["weBlink", ""], ["weFuel", ""], ["weStar", ""]],
+  [["weEarth", "grow"], ["weStar", ""], ["weSun", ""]],
+  [["weLeaf", "young"], ["weDew", ""], ["weSun", "plant"]],
+  [["weGrass", ""], ["weFlower", ""], ["weButterfly", "field"]],
+  [["weWave", "shore"], ["weSand", "light"], ["weBird", "seabird"]],
+  [["weLeaf", "green"], ["weBird", "forest"], ["weLight", "canopy"]],
+  [["weGlow", "spring"], ["weFish", ""], ["weButterfly", "spring"]],
+  [["weFlower", "wild"], ["weButterfly", "field"], ["weSun", ""]],
+  [["weGrass", ""], ["weCloud", ""], ["weBird", "valley"]],
+  [["weSunset", ""], ["weCloud", ""], ["weBird", "home"]],
+  [["weStar", ""], ["weMeteor", ""], ["weFirefly", ""]],
+  [["weSunrise", ""], ["weDew", "sparkle"], ["weBird", "field"]]
+];
+const WILDWEST_FX = [
+  [["wwDust", "light"], ["wwHawk", "peak"], ["wwSun", "red-rock"]],
+  [["wwSand", ""], ["wwBird", "rock"], ["wwSunset", "orange"]],
+  [["wwSun", "rock"], ["wwHawk", ""], ["wwCloud", "peak"]],
+  [["wwDust", "rock"], ["wwSun", ""], ["wwBird", "rock"]],
+  [["wwSand", "light"], ["wwTumbleweed", "valley"], ["wwSun", ""]],
+  [["wwLight", "crack"], ["wwDust", "gold"], ["wwBird", "canyon"]],
+  [["wwSun", "cliff"], ["wwHawk", ""], ["wwSand", ""]],
+  [["wwSun", ""], ["wwCloud", "arch"], ["wwBird", "bridge"]],
+  [["wwSand", "hill"], ["wwTumbleweed", ""], ["wwSun", ""]],
+  [["wwSunset", "orange"], ["wwSand", ""], ["wwBird", "home"]],
+  [["wwSun", "canyon"], ["wwHawk", ""], ["wwCloud", "canyon"]],
+  [["wwFlow", ""], ["wwFoam", ""], ["wwBird", "river"]],
+  [["wwFlow", "fast"], ["wwSun", ""], ["wwBird", "bridge"]],
+  [["wwSun", "cliff"], ["wwSand", ""], ["wwHawk", ""]],
+  [["wwFlow", "falls"], ["wwFoam", ""], ["wwButterfly", "falls"]],
+  [["wwSunrise", ""], ["wwFlow", "sparkle"], ["wwBird", "river"]],
+  [["wwFlow", ""], ["wwSun", "canyon"], ["wwHawk", ""]],
+  [["wwFlow", "rapids"], ["wwFoam", ""], ["wwBird", "rapids"]],
+  [["wwWave", "ship"], ["wwSun", ""], ["wwBird", "dock"]],
+  [["wwFlow", ""], ["wwFlower", "wild"], ["wwBird", "valley"]],
+  [["wwDust", "street"], ["wwTumbleweed", "street"], ["wwSun", ""]],
+  [["wwSmoke", ""], ["wwGlow", "lamp"], ["wwTumbleweed", "door"]],
+  [["wwDust", ""], ["wwTumbleweed", ""], ["wwSun", "street"]],
+  [["wwDust", "light"], ["wwDryLeaf", ""], ["wwBird", "roof"]],
+  [["wwDust", ""], ["wwSun", ""], ["wwHawk", ""]],
+  [["wwDust", "street"], ["wwTumbleweed", ""], ["wwSunset", ""]],
+  [["wwSmoke", ""], ["wwDryLeaf", ""], ["wwBird", "hotel"]],
+  [["wwCampfire", ""], ["wwSmoke", ""], ["wwDust", ""]],
+  [["wwBell", ""], ["wwSun", ""], ["wwBird", "bell-tower"]],
+  [["wwDust", ""], ["wwTumbleweed", "square"], ["wwSun", ""]],
+  [["wwSteam", "rise"], ["wwDust", ""], ["wwSun", ""]],
+  [["wwSteam", ""], ["wwSun", ""], ["wwTumbleweed", "rail"]],
+  [["wwSteam", "bridge"], ["wwSun", ""], ["wwBird", "bridge"]],
+  [["wwSteam", "billow"], ["wwCampfire", "furnace"], ["wwDust", ""]],
+  [["wwSteam", ""], ["wwSun", ""], ["wwTumbleweed", ""]],
+  [["wwDust", "coal"], ["wwSteam", ""], ["wwSun", ""]],
+  [["wwFlow", "tower"], ["wwSun", ""], ["wwBird", "tower"]],
+  [["wwSunset", "orange"], ["wwSteam", ""], ["wwTumbleweed", ""]],
+  [["wwSand", "rail"], ["wwSun", ""], ["wwHawk", ""]],
+  [["wwDust", ""], ["wwSteam", "far"], ["wwSun", ""]],
+  [["wwDust", "gold"], ["wwSun", "mine"], ["wwBird", "mine"]],
+  [["wwDust", "ghost-street"], ["wwTumbleweed", ""], ["wwSun", ""]],
+  [["wwDust", ""], ["wwDryLeaf", ""], ["wwHawk", ""]],
+  [["wwSand", ""], ["wwTumbleweed", "street"], ["wwSunset", ""]],
+  [["wwDust", "gold"], ["wwCampfire", ""], ["wwBird", "well"]],
+  [["wwSmoke", ""], ["wwCampfire", ""], ["wwDust", ""]],
+  [["wwFlow", ""], ["wwGlow", "water"], ["wwBird", "river"]],
+  [["wwSand", ""], ["wwTumbleweed", ""], ["wwSun", ""]],
+  [["wwCampfire", ""], ["wwSmoke", ""], ["wwDust", "gold"]],
+  [["wwSunset", "orange"], ["wwDust", "gold"], ["wwBird", "home"]],
+  [["wwSand", "swirl"], ["wwSun", "bright"], ["wwHawk", ""]],
+  [["wwSand", ""], ["wwHeat", ""], ["wwSun", "bright"]],
+  [["wwDryLeaf", "palm"], ["wwGlow", "spring"], ["wwButterfly", "oasis"]],
+  [["wwSand", "dune"], ["wwSun", ""], ["wwBird", "dune"]],
+  [["wwStar", ""], ["wwMeteor", ""], ["wwSand", "light"]],
+  [["wwHorse", ""], ["wwSand", ""], ["wwBird", "road"]],
+  [["wwGlow", "spring"], ["wwFlower", "spring"], ["wwButterfly", "spring"]],
+  [["wwSand", "rock"], ["wwSun", "rock"], ["wwHawk", ""]],
+  [["wwSunrise", ""], ["wwSand", "light"], ["wwBird", "desert"]],
+  [["wwGlow", "salt-lake"], ["wwSand", ""], ["wwBird", "lake"]],
+  [["wwSun", "canyon"], ["wwCloud", "canyon"], ["wwHawk", ""]],
+  [["wwDryLeaf", "bridge"], ["wwSun", ""], ["wwBird", "bridge"]],
+  [["wwSun", "cliff"], ["wwFlow", "spring"], ["wwBird", "canyon"]],
+  [["wwFlow", "bridge"], ["wwSun", ""], ["wwButterfly", "bridge"]],
+  [["wwSun", "cliff"], ["wwSand", ""], ["wwHawk", ""]],
+  [["wwDryLeaf", ""], ["wwFlow", ""], ["wwSun", ""]],
+  [["wwSand", "canyon"], ["wwSun", ""], ["wwBird", "canyon"]],
+  [["wwFlow", "falls"], ["wwFoam", ""], ["wwButterfly", "falls"]],
+  [["wwDryLeaf", ""], ["wwSun", ""], ["wwBird", "trail"]],
+  [["wwSunset", "orange"], ["wwCloud", ""], ["wwBird", "home"]],
+  [["wwFlower", "cotton"], ["wwSun", ""], ["wwBird", "plantation"]],
+  [["wwDust", ""], ["wwDryLeaf", "hay"], ["wwSun", ""]],
+  [["wwDryLeaf", "fall"], ["wwDust", ""], ["wwBird", "stable"]],
+  [["wwDryLeaf", "hay"], ["wwDryLeaf", ""], ["wwBird", "barn"]],
+  [["wwDryLeaf", "hay"], ["wwFlower", "wild"], ["wwBird", "field"]],
+  [["wwSmoke", ""], ["wwSun", ""], ["wwBird", "well"]],
+  [["wwDryLeaf", "tree"], ["wwFlower", ""], ["wwButterfly", "garden"]],
+  [["wwDryLeaf", "hay"], ["wwSun", ""], ["wwBird", "fence"]],
+  [["wwSmoke", ""], ["wwDryLeaf", ""], ["wwBird", "house"]],
+  [["wwSunset", "orange"], ["wwDryLeaf", "hay"], ["wwBird", "home"]],
+  [["wwDryLeaf", "cactus"], ["wwSun", ""], ["wwBird", "forest"]],
+  [["wwSand", ""], ["wwDryLeaf", "cactus"], ["wwHawk", ""]],
+  [["wwSun", "cactus"], ["wwButterfly", ""], ["wwBird", ""]],
+  [["wwSunset", "orange"], ["wwDryLeaf", "cactus"], ["wwBird", "home"]],
+  [["wwDryLeaf", "hay"], ["wwSun", ""], ["wwBird", "hill"]],
+  [["wwCloud", "peak"], ["wwSun", ""], ["wwHawk", ""]],
+  [["wwDryLeaf", "cactus"], ["wwSand", ""], ["wwSun", ""]],
+  [["wwSand", "hill"], ["wwSun", ""], ["wwBird", "hill"]],
+  [["wwDryLeaf", "tree"], ["wwLight", "canopy"], ["wwBird", "forest"]],
+  [["wwCloud", "peak"], ["wwSun", ""], ["wwHawk", ""]],
+  [["wwFlow", ""], ["wwSun", "river"], ["wwBird", "river"]],
+  [["wwFlow", ""], ["wwFlower", "wild"], ["wwBird", "valley"]],
+  [["wwSunrise", ""], ["wwDust", ""], ["wwTumbleweed", ""]],
+  [["wwSand", "gold"], ["wwSunset", ""], ["wwBird", "desert"]],
+  [["wwSunrise", ""], ["wwCloud", ""], ["wwBird", "canyon"]],
+  [["wwSunrise", ""], ["wwDryLeaf", "cactus"], ["wwBird", "forest"]],
+  [["wwSunrise", ""], ["wwSteam", ""], ["wwTumbleweed", ""]],
+  [["wwSunrise", ""], ["wwSand", "light"], ["wwHawk", ""]],
+  [["wwSunset", "water"], ["wwFlow", ""], ["wwBird", "home"]],
+  [["wwStar", ""], ["wwMeteor", ""], ["wwSand", "light"]]
+];
+const BACKROOMS_FX = [
+  [["brFlicker", ""], ["brPeel", "faded"], ["brMold", "carpet"]],
+  [["brFlicker", ""], ["brShadow", "corridor-end"], ["brWet", "carpet"]],
+  [["brFluoro", ""], ["brPeel", ""], ["brDust", ""]],
+  [["brDrip", ""], ["brFlicker", ""], ["brStain", ""]],
+  [["brWet", ""], ["brFoot", "wet"], ["brFlicker", "reflect"]],
+  [["brFlicker", ""], ["brDoor", "rusty-knob"], ["brShadow", "door-gap"]],
+  [["brFluoro", ""], ["brDust", ""], ["brPeel", "faded"]],
+  [["brFlicker", "corridor-end"], ["brShadow", ""], ["brWet", "damp"]],
+  [["brFlicker", "strong"], ["brSpark", ""], ["brSmoke", ""]],
+  [["brScratch", "deep"], ["brPeel", "torn"], ["brFlicker", ""]],
+  [["brFlicker", ""], ["brDust", ""], ["brShadow", ""]],
+  [["brFluoro", ""], ["brDrip", ""], ["brFoot", "wet"]],
+  [["brFlicker", ""], ["brGlow", "faded-lines"], ["brShadow", ""]],
+  [["brNeon", ""], ["brPaper", ""], ["brDust", ""]],
+  [["brFlicker", ""], ["brDrip", ""], ["brScratch", ""]],
+  [["brRed", ""], ["brSteam", ""], ["brSpark", ""]],
+  [["brFluoro", ""], ["brPaper", "boxes"], ["brDust", ""]],
+  [["brFlicker", ""], ["brRust", ""], ["brShadow", "door-gap"]],
+  [["brFlicker", ""], ["brDust", "thick"], ["brPaper", ""]],
+  [["brExit", ""], ["brRed", ""], ["brShadow", ""]],
+  [["brSteam", ""], ["brDrip", "pipe"], ["brFlicker", ""]],
+  [["brSteam", ""], ["brRed", ""], ["brSpark", ""]],
+  [["brDrip", ""], ["brSteam", ""], ["brFlicker", "yellow"]],
+  [["brFlicker", ""], ["brSpark", ""], ["brShadow", ""]],
+  [["brAlarm", ""], ["brSpark", ""], ["brSmoke", ""]],
+  [["cables", ""], ["brFlicker", ""], ["brDust", ""]],
+  [["brRed", "shake"], ["brOil", ""], ["brSpark", ""]],
+  [["brSteam", ""], ["brFlicker", "yellow"], ["brDrip", ""]],
+  [["brSteam", "swirl"], ["brFlicker", ""], ["brFoot", "wet"]],
+  [["brFlicker", ""], ["brRust", ""], ["brShadow", "door-gap"]],
+  [["brSun", "window"], ["brDust", "sunbeam"], ["brLeaf", "window"]],
+  [["brSun", ""], ["brCurtain", ""], ["brShadow", "tree-window"]],
+  [["brSun", "through"], ["brDust", ""], ["brBird", "window"]],
+  [["brWind", ""], ["brGrass", ""], ["brSun", ""]],
+  [["brGrass", ""], ["brWind", ""], ["brButterfly", "hill"]],
+  [["brLeaf", ""], ["brWind", ""], ["brShadow", "tree"]],
+  [["brRipple", ""], ["brSun", "water"], ["brLeaf", "pond"]],
+  [["brGrass", ""], ["brButterfly", ""], ["brSun", ""]],
+  [["brSun", "strange"], ["brCloud", "slow"], ["brGrass", ""]],
+  [["brSunset", ""], ["brGrass", ""], ["brBird", "home"]],
+  [["brWave", "gentle"], ["brSun", "water"], ["brCloud", ""]],
+  [["brRipple", "small"], ["brMoon", ""], ["brStar", ""]],
+  [["brWave", "pillar"], ["brSun", "sparkle"], ["brBird", "seabird"]],
+  [["brCloud", ""], ["brStar", ""], ["brSun", ""]],
+  [["brFlicker", ""], ["brDoor", ""], ["brShadow", ""]],
+  [["brFluoro", ""], ["brDoor", "many"], ["brDust", ""]],
+  [["brDoor", "knob"], ["brFlicker", ""], ["brShadow", "door-gap"]],
+  [["brFlicker", ""], ["brPaper", ""], ["brFoot", "wet"]],
+  [["brFlicker", ""], ["brDrip", ""], ["brShadow", ""]],
+  [["brFlash", "door-gap"], ["brFlicker", ""], ["brDust", "light"]],
+  [["brFlicker", ""], ["brAlarm", "sign"], ["brShadow", ""]],
+  [["brFlicker", "white"], ["brCold", ""], ["brSlime", ""]],
+  [["brFlicker", "elevator"], ["brDoor", "elevator"], ["brMirror", ""]],
+  [["brFlicker", "floor"], ["brDrip", ""], ["brScratch", ""]],
+  [["brScreen", ""], ["brRed", ""], ["brShadow", "glass"]],
+  [["brSteam", "disinfect"], ["brFlicker", "white"], ["brDrip", ""]],
+  [["brPaper", ""], ["brDust", "thick"], ["brFlicker", ""]],
+  [["brFluoro", ""], ["brShadow", "chair"], ["brDust", ""]],
+  [["brRed", ""], ["brCamera", ""], ["brShadow", ""]],
+  [["brAlarm", "red"], ["brLock", ""], ["brShadow", "door-gap"]],
+  [["brFlicker", ""], ["brScratch", "concrete"], ["brShadow", "corner"]],
+  [["brRed", ""], ["brScratch", "long"], ["brSlime", ""]],
+  [["brFluoro", ""], ["brSteam", "disinfect-smell"], ["brFoot", "floor"]],
+  [["brAlarm", "warning"], ["brScratch", "deep"], ["brSlime", "black"]],
+  [["brFlicker", ""], ["brCrack", "acid"], ["brShadow", ""]],
+  [["brScreen", ""], ["brRed", ""], ["brSpark", ""]],
+  [["brFlicker", "color"], ["brSlime", "orange"], ["brBubble", ""]],
+  [["brFlicker", ""], ["brGear", ""], ["brSpark", ""]],
+  [["brFluoro", ""], ["brCoffee", ""], ["brDrip", "liquid"]],
+  [["brFlicker", "floor"], ["brEcho", ""], ["brEyes", ""]],
+  [["brWave", "gentle"], ["brSun", "water"], ["brSteam", ""]],
+  [["brRipple", ""], ["brFlash", "white"], ["brShadow", "water"]],
+  [["brFlicker", ""], ["brDrip", ""], ["brFoot", "wet"]],
+  [["brSteam", ""], ["brFlicker", ""], ["brWave", "far"]],
+  [["brFluoro", ""], ["brPaper", ""], ["brDust", ""]],
+  [["brFlicker", ""], ["brShadow", "chair-spin"], ["brDust", "thick"]],
+  [["brFlicker", ""], ["brShadow", ""], ["brPaper", ""]],
+  [["brFlicker", "chandelier"], ["brDust", ""], ["brShadow", "corridor-end"]],
+  [["brFlicker", "lamp"], ["brCurtain", ""], ["brDust", ""]],
+  [["brFlicker", "chandelier-shake"], ["brDust", ""], ["brFoot", "carpet"]],
+  [["brEyes", ""], ["brFlicker", "flashlight"], ["brEcho", "far"]],
+  [["brWave", ""], ["brSun", "water"], ["brCloud", ""]],
+  [["brDrip", ""], ["brFlicker", "flashlight"], ["brShadow", ""]],
+  [["brFlicker", "street"], ["brLeaf", ""], ["brShadow", ""]],
+  [["brGrass", "wheat"], ["brWind", ""], ["brSun", ""]],
+  [["brNeon", ""], ["brCloud", ""], ["brBird", "city"]],
+  [["brFlicker", ""], ["brShadow", ""], ["brDust", ""]],
+  [["brFlicker", "street"], ["brWind", ""], ["brShadow", ""]],
+  [["brFlicker", "color"], ["brBubble", ""], ["brPaper", ""]],
+  [["brNeon", ""], ["brRain", "light"], ["brShadow", ""]],
+  [["brFlash", "white"], ["brFlicker", ""], ["brDust", "light"]],
+  [["brSun", "window"], ["brCurtain", ""], ["brDust", "sunbeam"]],
+  [["brFluoro", ""], ["brPaper", ""], ["brShadow", ""]],
+  [["brFlash", "door-gap"], ["brFlicker", ""], ["brFoot", "door"]],
+  [["brFlicker", "white"], ["brShadow", ""], ["brDust", ""]],
+  [["brFlicker", "yellow"], ["brPaper", ""], ["brDust", "bookshelf"]],
+  [["brFlicker", ""], ["brDrip", ""], ["brShadow", ""]],
+  [["brFlicker", ""], ["brDust", ""], ["brLeaf", "dry"]],
+  [["brScreen", ""], ["brDust", ""], ["brShadow", "chair"]],
+  [["brSunrise", ""], ["brBird", ""], ["brLeaf", "sunbeam"]]
+];
+const UNI_FX: Record<string, string[][][]> = { marvel: MARVEL_FX, onepiece: ONEPIECE_FX, doraemon: DORAEMON_FX, galaxy: GALAXY_FX, dragonball: DRAGONBALL_FX, naruto: NARUTO_FX, harrypotter: HARRYPOTTER_FX, starwars: STARWARS_FX, dc: DC_FX, genshin: GENSHIN_FX, minecraft: MINECRAFT_FX, pandora: PANDORA_FX, aot: AOT_FX, onepunchman: ONEPUNCHMAN_FX, alice: ALICE_FX, httyd: HTTYD_FX, mario: MARIO_FX, jurassic: JURASSIC_FX, iceage: ICEAGE_FX, greek: GREEK_FX, egypt: EGYPT_FX, walle: WALLE_FX, wildwest: WILDWEST_FX, backrooms: BACKROOMS_FX };
+const UNI_FX_STYLE: Record<string, { c: string, s: string }> = {"alBee": {"c": "#ffd83d", "s": "bird"}, "alBirds": {"c": "#ffd83d", "s": "bird"}, "alBoat": {"c": "#ffd83d", "s": "orb"}, "alButterfly": {"c": "#ffd83d", "s": "bird"}, "alCandle": {"c": "#ffd83d", "s": "orb"}, "alClock": {"c": "#ff8c42", "s": "orb"}, "alCrystal": {"c": "#ffd83d", "s": "star"}, "alFire": {"c": "#ff7a2e", "s": "orb"}, "alFlag": {"c": "#ffd83d", "s": "orb"}, "alFlowers": {"c": "#ffd83d", "s": "petals"}, "alFountain": {"c": "#ffd83d", "s": "orb"}, "alGlow": {"c": "#ffd83d", "s": "star"}, "alLeaves": {"c": "#ffd83d", "s": "orb"}, "alMushroom": {"c": "#ffd83d", "s": "orb"}, "alPetals": {"c": "#ffb7d5", "s": "petals"}, "alRainbow": {"c": "#4db8ff", "s": "orb"}, "alShells": {"c": "#e23b2e", "s": "orb"}, "alSmoke": {"c": "#ffd83d", "s": "swirl"}, "alSnow": {"c": "#bfe8ff", "s": "petals"}, "alSparkle": {"c": "#ffe27a", "s": "star"}, "alTea": {"c": "#ffd83d", "s": "orb"}, "alTeacup": {"c": "#ffd83d", "s": "orb"}, "alVines": {"c": "#69d66f", "s": "orb"}, "alWaves": {"c": "#4db8ff", "s": "wave"}, "aotBirds": {"c": "#ffd83d", "s": "bird"}, "aotBlimp": {"c": "#ffd83d", "s": "orb"}, "aotButterfly": {"c": "#ffd83d", "s": "bird"}, "aotCandle": {"c": "#ffd83d", "s": "orb"}, "aotChurch": {"c": "#ffd83d", "s": "orb"}, "aotCrow": {"c": "#8a93a8", "s": "bird"}, "aotCrystal": {"c": "#ffd83d", "s": "star"}, "aotFire": {"c": "#ff7a2e", "s": "orb"}, "aotFireworks": {"c": "#ff7a2e", "s": "orb"}, "aotFlag": {"c": "#ffd83d", "s": "orb"}, "aotFlowers": {"c": "#ffd83d", "s": "petals"}, "aotFountain": {"c": "#ffd83d", "s": "orb"}, "aotHorse": {"c": "#ffd83d", "s": "orb"}, "aotLeaves": {"c": "#ffd83d", "s": "orb"}, "aotLight": {"c": "#ffe27a", "s": "beam"}, "aotPath": {"c": "#ffd83d", "s": "orb"}, "aotPlane": {"c": "#ffd83d", "s": "orb"}, "aotSand": {"c": "#e8c88a", "s": "orb"}, "aotShip": {"c": "#b8c4d0", "s": "ship"}, "aotSmoke": {"c": "#ffd83d", "s": "swirl"}, "aotSnow": {"c": "#bfe8ff", "s": "petals"}, "aotSteam": {"c": "#ffd83d", "s": "swirl"}, "aotTank": {"c": "#ffd83d", "s": "orb"}, "aotTrain": {"c": "#4db8ff", "s": "orb"}, "aotWaves": {"c": "#4db8ff", "s": "wave"}, "aotWindmill": {"c": "#9fe8d8", "s": "orb"}, "brAlarm": {"c": "#ffd83d", "s": "orb"}, "brBird": {"c": "#ffd83d", "s": "bird"}, "brBubble": {"c": "#4db8ff", "s": "orb"}, "brButterfly": {"c": "#ffd83d", "s": "bird"}, "brCamera": {"c": "#ffd83d", "s": "orb"}, "brCloud": {"c": "#ffd83d", "s": "swirl"}, "brCoffee": {"c": "#ffd83d", "s": "orb"}, "brCold": {"c": "#ffd83d", "s": "orb"}, "brCrack": {"c": "#ffd83d", "s": "orb"}, "brCurtain": {"c": "#ffd83d", "s": "orb"}, "brDoor": {"c": "#ffd83d", "s": "orb"}, "brDrip": {"c": "#ffd83d", "s": "orb"}, "brDust": {"c": "#ffd83d", "s": "swirl"}, "brEcho": {"c": "#ffd83d", "s": "orb"}, "brExit": {"c": "#ffd83d", "s": "orb"}, "brEyes": {"c": "#ffd83d", "s": "orb"}, "brFlash": {"c": "#ffd83d", "s": "beam"}, "brFlicker": {"c": "#ffd83d", "s": "orb"}, "brFluoro": {"c": "#ffd83d", "s": "orb"}, "brFoot": {"c": "#ffd83d", "s": "orb"}, "brGear": {"c": "#ffd83d", "s": "orb"}, "brGlow": {"c": "#ffd83d", "s": "star"}, "brGrass": {"c": "#69d66f", "s": "orb"}, "brLeaf": {"c": "#69d66f", "s": "petals"}, "brLock": {"c": "#ffd83d", "s": "orb"}, "brMirror": {"c": "#ffd83d", "s": "orb"}, "brMold": {"c": "#ffd83d", "s": "orb"}, "brMoon": {"c": "#f5f0dc", "s": "orb"}, "brNeon": {"c": "#ffd83d", "s": "beam"}, "brOil": {"c": "#ffd83d", "s": "orb"}, "brPaper": {"c": "#ffd83d", "s": "orb"}, "brPeel": {"c": "#ffd83d", "s": "orb"}, "brRain": {"c": "#4db8ff", "s": "orb"}, "brRed": {"c": "#e23b2e", "s": "orb"}, "brRipple": {"c": "#ffd83d", "s": "wave"}, "brRust": {"c": "#ffd83d", "s": "orb"}, "brScratch": {"c": "#ffd83d", "s": "orb"}, "brScreen": {"c": "#ffd83d", "s": "orb"}, "brShadow": {"c": "#b678ff", "s": "orb"}, "brSlime": {"c": "#7dff5e", "s": "orb"}, "brSmoke": {"c": "#ffd83d", "s": "swirl"}, "brSpark": {"c": "#ffe27a", "s": "star"}, "brStain": {"c": "#ffd83d", "s": "orb"}, "brStar": {"c": "#ffe27a", "s": "star"}, "brSteam": {"c": "#ffd83d", "s": "swirl"}, "brSun": {"c": "#ffe27a", "s": "orb"}, "brSunrise": {"c": "#ffe27a", "s": "orb"}, "brSunset": {"c": "#ffe27a", "s": "orb"}, "brWave": {"c": "#4db8ff", "s": "wave"}, "brWet": {"c": "#ffd83d", "s": "orb"}, "brWind": {"c": "#9fe8d8", "s": "orb"}, "butterfly": {"c": "#ffd83d", "s": "bird"}, "dbBlast": {"c": "#ff7a2e", "s": "orb"}, "dbCapsule": {"c": "#ffd83d", "s": "ship"}, "dbCrystal": {"c": "#ffd83d", "s": "star"}, "dbFish": {"c": "#ff9a5c", "s": "fish"}, "dbFlame": {"c": "#ff7a2e", "s": "orb"}, "dbFrog": {"c": "#ffd83d", "s": "fish"}, "dbHalo": {"c": "#ffd83d", "s": "ring"}, "dbKi": {"c": "#35c4ff", "s": "beam"}, "dbNimbus": {"c": "#ffd83d", "s": "orb"}, "dbPetal": {"c": "#ffb7d5", "s": "petals"}, "dbSenzu": {"c": "#ffd83d", "s": "orb"}, "dbSmoke": {"c": "#ffd83d", "s": "swirl"}, "dbSpark": {"c": "#ffe27a", "s": "star"}, "dbStar": {"c": "#ffe27a", "s": "star"}, "dcBat": {"c": "#8a93a8", "s": "bird"}, "dcBatsignal": {"c": "#8a93a8", "s": "bird"}, "dcKryptonite": {"c": "#ffd83d", "s": "orb"}, "dcLaser": {"c": "#35c4ff", "s": "beam"}, "dcLightning": {"c": "#ffd83d", "s": "bolt"}, "dcOmega": {"c": "#ffd83d", "s": "orb"}, "dcRing": {"c": "#b678ff", "s": "ring"}, "dcSpeed": {"c": "#ffd83d", "s": "orb"}, "dcVine": {"c": "#69d66f", "s": "orb"}, "dcWave": {"c": "#4db8ff", "s": "wave"}, "drBell": {"c": "#ffd23f", "s": "orb"}, "drBubble": {"c": "#4db8ff", "s": "orb"}, "drCopter": {"c": "#ffd83d", "s": "orb"}, "drDoor": {"c": "#ffd83d", "s": "orb"}, "drKite": {"c": "#35c4ff", "s": "beam"}, "drLantern": {"c": "#ffd83d", "s": "orb"}, "drMusic": {"c": "#ffd23f", "s": "orb"}, "drPaper": {"c": "#ffd83d", "s": "orb"}, "drRainbow": {"c": "#4db8ff", "s": "orb"}, "drSakura": {"c": "#ffb7d5", "s": "petals"}, "drSnow": {"c": "#bfe8ff", "s": "petals"}, "drStar": {"c": "#ffe27a", "s": "star"}, "drTime": {"c": "#ff8c42", "s": "orb"}, "drTrain": {"c": "#4db8ff", "s": "orb"}, "drWave": {"c": "#4db8ff", "s": "wave"}, "egBird": {"c": "#ffd83d", "s": "bird"}, "egButterfly": {"c": "#ffd83d", "s": "bird"}, "egCloud": {"c": "#ffd83d", "s": "swirl"}, "egCroc": {"c": "#ffd83d", "s": "fish"}, "egDust": {"c": "#ffd83d", "s": "swirl"}, "egFalcon": {"c": "#ffd83d", "s": "bird"}, "egFish": {"c": "#ff9a5c", "s": "fish"}, "egFlow": {"c": "#ffd83d", "s": "wave"}, "egFlower": {"c": "#ffd83d", "s": "petals"}, "egFoam": {"c": "#ffd83d", "s": "wave"}, "egGlow": {"c": "#ffd83d", "s": "star"}, "egIbis": {"c": "#ffd83d", "s": "bird"}, "egLight": {"c": "#ffe27a", "s": "beam"}, "egLotus": {"c": "#ffd83d", "s": "orb"}, "egMeteor": {"c": "#ffd83d", "s": "star"}, "egPalm": {"c": "#ffd83d", "s": "orb"}, "egPapyrus": {"c": "#ffd83d", "s": "orb"}, "egReed": {"c": "#ffd83d", "s": "orb"}, "egSail": {"c": "#ffd83d", "s": "orb"}, "egSand": {"c": "#e8c88a", "s": "orb"}, "egSeagull": {"c": "#4db8ff", "s": "bird"}, "egSmoke": {"c": "#ffd83d", "s": "swirl"}, "egSparkle": {"c": "#ffe27a", "s": "star"}, "egStar": {"c": "#ffe27a", "s": "star"}, "egSun": {"c": "#ffe27a", "s": "orb"}, "egSunrise": {"c": "#ffe27a", "s": "orb"}, "egSunset": {"c": "#ffe27a", "s": "orb"}, "egTorch": {"c": "#ffd83d", "s": "orb"}, "egWave": {"c": "#4db8ff", "s": "wave"}, "giAnemo": {"c": "#9fe8d8", "s": "orb"}, "giBell": {"c": "#ffd23f", "s": "orb"}, "giButterfly": {"c": "#ffd83d", "s": "bird"}, "giCryo": {"c": "#bfe8ff", "s": "petals"}, "giCrystal": {"c": "#ffd83d", "s": "star"}, "giDandelion": {"c": "#ffd83d", "s": "petals"}, "giDendro": {"c": "#69d66f", "s": "orb"}, "giElectro": {"c": "#ffd83d", "s": "bolt"}, "giFirefly": {"c": "#ff7a2e", "s": "orb"}, "giGeo": {"c": "#e8c88a", "s": "orb"}, "giHydro": {"c": "#4db8ff", "s": "orb"}, "giKoi": {"c": "#ff9a5c", "s": "fish"}, "giLantern": {"c": "#ffd83d", "s": "orb"}, "giPetal": {"c": "#ffb7d5", "s": "petals"}, "giPyro": {"c": "#ff7a2e", "s": "orb"}, "giSand": {"c": "#e8c88a", "s": "orb"}, "giStar": {"c": "#ffe27a", "s": "star"}, "giTorch": {"c": "#ffd83d", "s": "orb"}, "giWindwheel": {"c": "#9fe8d8", "s": "ring"}, "grApple": {"c": "#ffd83d", "s": "orb"}, "grBird": {"c": "#ffd83d", "s": "bird"}, "grButterfly": {"c": "#ffd83d", "s": "bird"}, "grCloud": {"c": "#ffd83d", "s": "swirl"}, "grCrow": {"c": "#8a93a8", "s": "bird"}, "grCrystal": {"c": "#ffd83d", "s": "star"}, "grDove": {"c": "#ffd83d", "s": "bird"}, "grDrip": {"c": "#ffd83d", "s": "orb"}, "grEagle": {"c": "#ffd83d", "s": "bird"}, "grFire": {"c": "#ff7a2e", "s": "orb"}, "grFirefly": {"c": "#ff7a2e", "s": "orb"}, "grFish": {"c": "#ff9a5c", "s": "fish"}, "grFlag": {"c": "#ffd83d", "s": "orb"}, "grFlower": {"c": "#ffd83d", "s": "petals"}, "grFoam": {"c": "#ffd83d", "s": "wave"}, "grFountain": {"c": "#ffd83d", "s": "orb"}, "grGold": {"c": "#ffe27a", "s": "orb"}, "grGrape": {"c": "#ffd83d", "s": "orb"}, "grGrass": {"c": "#69d66f", "s": "orb"}, "grHot": {"c": "#ffd83d", "s": "orb"}, "grIncense": {"c": "#ffd83d", "s": "orb"}, "grLaurel": {"c": "#ffd83d", "s": "orb"}, "grLeaf": {"c": "#69d66f", "s": "petals"}, "grLight": {"c": "#ffe27a", "s": "beam"}, "grLightning": {"c": "#ffd83d", "s": "bolt"}, "grMarble": {"c": "#ffd83d", "s": "orb"}, "grOak": {"c": "#a97c50", "s": "orb"}, "grOlive": {"c": "#ffd83d", "s": "orb"}, "grOliveFruit": {"c": "#ffd83d", "s": "orb"}, "grPetal": {"c": "#ffb7d5", "s": "petals"}, "grRainbow": {"c": "#4db8ff", "s": "orb"}, "grRock": {"c": "#e8c88a", "s": "orb"}, "grRose": {"c": "#ffb7d5", "s": "orb"}, "grSeagull": {"c": "#4db8ff", "s": "bird"}, "grShell": {"c": "#e23b2e", "s": "orb"}, "grSnow": {"c": "#bfe8ff", "s": "petals"}, "grStone": {"c": "#e8c88a", "s": "orb"}, "grSun": {"c": "#ffe27a", "s": "orb"}, "grTorch": {"c": "#ffd83d", "s": "orb"}, "grWater": {"c": "#4db8ff", "s": "wave"}, "grWave": {"c": "#4db8ff", "s": "wave"}, "grWhale": {"c": "#ffd83d", "s": "fish"}, "grWind": {"c": "#9fe8d8", "s": "orb"}, "gxAurora": {"c": "#ffd83d", "s": "star"}, "gxBlackHole": {"c": "#ffd83d", "s": "orb"}, "gxComet": {"c": "#ffd83d", "s": "star"}, "gxCrater": {"c": "#ffd83d", "s": "orb"}, "gxDust": {"c": "#ffd83d", "s": "swirl"}, "gxEclipse": {"c": "#ffd83d", "s": "orb"}, "gxFlare": {"c": "#ffd83d", "s": "star"}, "gxMeteor": {"c": "#ffd83d", "s": "star"}, "gxMoon": {"c": "#f5f0dc", "s": "orb"}, "gxNebula": {"c": "#ffd83d", "s": "orb"}, "gxOrbit": {"c": "#ffd83d", "s": "ring"}, "gxRing": {"c": "#b678ff", "s": "ring"}, "gxRover": {"c": "#ffd83d", "s": "orb"}, "gxSatellite": {"c": "#ffd83d", "s": "orb"}, "gxShuttle": {"c": "#b8c4d0", "s": "ship"}, "gxSolar": {"c": "#ffe27a", "s": "orb"}, "gxStar": {"c": "#ffe27a", "s": "star"}, "gxUfo": {"c": "#b8c4d0", "s": "ship"}, "hpBell": {"c": "#ffd23f", "s": "orb"}, "hpBook": {"c": "#ffd83d", "s": "orb"}, "hpBroom": {"c": "#ffd83d", "s": "orb"}, "hpBubble": {"c": "#4db8ff", "s": "orb"}, "hpButterbeer": {"c": "#ffd83d", "s": "bird"}, "hpCandle": {"c": "#ffd83d", "s": "orb"}, "hpCandy": {"c": "#ffb347", "s": "orb"}, "hpChain": {"c": "#ffd83d", "s": "orb"}, "hpChocolate": {"c": "#ffb347", "s": "orb"}, "hpCloak": {"c": "#a97c50", "s": "orb"}, "hpCoin": {"c": "#ffe27a", "s": "orb"}, "hpCrystal": {"c": "#ffd83d", "s": "star"}, "hpDementor": {"c": "#ffd83d", "s": "orb"}, "hpDragon": {"c": "#ffd83d", "s": "orb"}, "hpFire": {"c": "#ff7a2e", "s": "orb"}, "hpFirework": {"c": "#ff7a2e", "s": "orb"}, "hpFloo": {"c": "#ffd83d", "s": "orb"}, "hpFlower": {"c": "#ffd83d", "s": "petals"}, "hpFountain": {"c": "#ffd83d", "s": "orb"}, "hpGhost": {"c": "#b678ff", "s": "orb"}, "hpMandrake": {"c": "#ffd83d", "s": "orb"}, "hpOwl": {"c": "#ffd83d", "s": "bird"}, "hpOwlPost": {"c": "#ffd83d", "s": "bird"}, "hpPatronus": {"c": "#ffd83d", "s": "orb"}, "hpPhoenix": {"c": "#ff7a2e", "s": "orb"}, "hpPotion": {"c": "#ffd83d", "s": "orb"}, "hpPumpkin": {"c": "#35c4ff", "s": "beam"}, "hpQuill": {"c": "#ffd83d", "s": "orb"}, "hpRaven": {"c": "#8a93a8", "s": "bird"}, "hpScroll": {"c": "#ffd83d", "s": "orb"}, "hpSnake": {"c": "#ffd83d", "s": "fish"}, "hpSnitch": {"c": "#ffd83d", "s": "orb"}, "hpSpark": {"c": "#ffe27a", "s": "star"}, "hpSpell": {"c": "#c98aff", "s": "orb"}, "hpSpider": {"c": "#ffffff", "s": "orb"}, "hpStar": {"c": "#ffe27a", "s": "star"}, "hpThestral": {"c": "#ffd83d", "s": "orb"}, "hpTime": {"c": "#ff8c42", "s": "orb"}, "hpTrain": {"c": "#4db8ff", "s": "orb"}, "hpVeil": {"c": "#ffd83d", "s": "orb"}, "hpWand": {"c": "#c98aff", "s": "orb"}, "htClaw": {"c": "#ffd83d", "s": "orb"}, "htCrystal": {"c": "#ffd83d", "s": "star"}, "htEmber": {"c": "#ff7a2e", "s": "orb"}, "htFeather": {"c": "#ffd83d", "s": "orb"}, "htFire": {"c": "#ff7a2e", "s": "orb"}, "htFrost": {"c": "#bfe8ff", "s": "petals"}, "htGlow": {"c": "#ffd83d", "s": "star"}, "htLava": {"c": "#ff7a2e", "s": "orb"}, "htPlasma": {"c": "#35c4ff", "s": "orb"}, "htScale": {"c": "#ffd83d", "s": "orb"}, "htSmoke": {"c": "#ffd83d", "s": "swirl"}, "htSpark": {"c": "#ffe27a", "s": "star"}, "htSpike": {"c": "#ffd83d", "s": "orb"}, "htTorch": {"c": "#ffd83d", "s": "orb"}, "iaAcorn": {"c": "#ffd83d", "s": "orb"}, "iaAurora": {"c": "#ffd83d", "s": "star"}, "iaBird": {"c": "#ffd83d", "s": "bird"}, "iaBubble": {"c": "#4db8ff", "s": "orb"}, "iaButterfly": {"c": "#ffd83d", "s": "bird"}, "iaCloud": {"c": "#ffd83d", "s": "swirl"}, "iaCrystal": {"c": "#ffd83d", "s": "star"}, "iaDino": {"c": "#ffd83d", "s": "orb"}, "iaDrip": {"c": "#ffd83d", "s": "orb"}, "iaEgg": {"c": "#ffd83d", "s": "orb"}, "iaFire": {"c": "#ff7a2e", "s": "orb"}, "iaFish": {"c": "#ff9a5c", "s": "fish"}, "iaFlower": {"c": "#ffd83d", "s": "petals"}, "iaFootprint": {"c": "#ffd83d", "s": "orb"}, "iaFrost": {"c": "#bfe8ff", "s": "petals"}, "iaGeyser": {"c": "#ffd83d", "s": "orb"}, "iaGlow": {"c": "#ffd83d", "s": "star"}, "iaHot": {"c": "#ffd83d", "s": "orb"}, "iaIceCrack": {"c": "#bfe8ff", "s": "petals"}, "iaIceberg": {"c": "#bfe8ff", "s": "petals"}, "iaLava": {"c": "#ff7a2e", "s": "orb"}, "iaLeaf": {"c": "#69d66f", "s": "petals"}, "iaLight": {"c": "#ffe27a", "s": "beam"}, "iaMelt": {"c": "#ffd83d", "s": "orb"}, "iaMeteor": {"c": "#ffd83d", "s": "star"}, "iaPenguin": {"c": "#ffd83d", "s": "bird"}, "iaPine": {"c": "#ffd83d", "s": "orb"}, "iaRainbow": {"c": "#4db8ff", "s": "orb"}, "iaRainbowMist": {"c": "#4db8ff", "s": "swirl"}, "iaSeal": {"c": "#4db8ff", "s": "orb"}, "iaSnow": {"c": "#bfe8ff", "s": "petals"}, "iaSnowSwirl": {"c": "#bfe8ff", "s": "petals"}, "iaSnowflake": {"c": "#bfe8ff", "s": "petals"}, "iaSparkle": {"c": "#ffe27a", "s": "star"}, "iaStar": {"c": "#ffe27a", "s": "star"}, "iaSteam": {"c": "#ffd83d", "s": "swirl"}, "iaWave": {"c": "#4db8ff", "s": "wave"}, "iaWhale": {"c": "#ffd83d", "s": "fish"}, "jrAmber": {"c": "#ffd83d", "s": "orb"}, "jrAsh": {"c": "#ffd83d", "s": "orb"}, "jrBone": {"c": "#ffd83d", "s": "orb"}, "jrButterfly": {"c": "#ffd83d", "s": "bird"}, "jrCliff": {"c": "#ffd83d", "s": "orb"}, "jrDNA": {"c": "#ffd83d", "s": "orb"}, "jrDrip": {"c": "#ffd83d", "s": "orb"}, "jrEgg": {"c": "#ffd83d", "s": "orb"}, "jrFence": {"c": "#ffd83d", "s": "orb"}, "jrFern": {"c": "#ffd83d", "s": "orb"}, "jrFirefly": {"c": "#ff7a2e", "s": "orb"}, "jrFootprint": {"c": "#ffd83d", "s": "orb"}, "jrLava": {"c": "#ff7a2e", "s": "orb"}, "jrLeaf": {"c": "#69d66f", "s": "petals"}, "jrRain": {"c": "#4db8ff", "s": "orb"}, "jrSmoke": {"c": "#ffd83d", "s": "swirl"}, "jrWaves": {"c": "#4db8ff", "s": "wave"}, "lampRow": {"c": "#ffd83d", "s": "orb"}, "leaves": {"c": "#ffd83d", "s": "orb"}, "mcAxolotl": {"c": "#ffd83d", "s": "fish"}, "mcBee": {"c": "#ffd83d", "s": "bird"}, "mcBlock": {"c": "#ffd83d", "s": "orb"}, "mcBubble": {"c": "#4db8ff", "s": "orb"}, "mcChorus": {"c": "#ffd83d", "s": "orb"}, "mcCrystal": {"c": "#ffd83d", "s": "star"}, "mcDrip": {"c": "#ffd83d", "s": "orb"}, "mcEnder": {"c": "#ffd83d", "s": "orb"}, "mcEye": {"c": "#ffd83d", "s": "orb"}, "mcFire": {"c": "#ff7a2e", "s": "orb"}, "mcFrog": {"c": "#ffd83d", "s": "fish"}, "mcGlow": {"c": "#ffd83d", "s": "star"}, "mcLava": {"c": "#ff7a2e", "s": "orb"}, "mcLeaf": {"c": "#69d66f", "s": "petals"}, "mcParrot": {"c": "#ffd83d", "s": "bird"}, "mcPollen": {"c": "#69d66f", "s": "petals"}, "mcPortal": {"c": "#b678ff", "s": "ring"}, "mcSand": {"c": "#e8c88a", "s": "orb"}, "mcSnow": {"c": "#bfe8ff", "s": "petals"}, "mcSpore": {"c": "#ffd83d", "s": "petals"}, "mcTorch": {"c": "#ffd83d", "s": "orb"}, "mcVine": {"c": "#69d66f", "s": "orb"}, "mrBoo": {"c": "#ffd83d", "s": "orb"}, "mrBubble": {"c": "#4db8ff", "s": "orb"}, "mrCoin": {"c": "#ffe27a", "s": "orb"}, "mrFire": {"c": "#ff7a2e", "s": "orb"}, "mrFlower": {"c": "#ffd83d", "s": "petals"}, "mrLava": {"c": "#ff7a2e", "s": "orb"}, "mrLeaf": {"c": "#69d66f", "s": "petals"}, "mrMushroom": {"c": "#ffd83d", "s": "orb"}, "mrPipe": {"c": "#ffd83d", "s": "orb"}, "mrRainbow": {"c": "#4db8ff", "s": "orb"}, "mrSnow": {"c": "#bfe8ff", "s": "petals"}, "mrStar": {"c": "#ffe27a", "s": "star"}, "mrYoshiEgg": {"c": "#ffd83d", "s": "orb"}, "mvBifrost": {"c": "#b678ff", "s": "ring"}, "mvKoi": {"c": "#ff9a5c", "s": "fish"}, "mvLightning": {"c": "#ffd83d", "s": "bolt"}, "mvPanther": {"c": "#8a93a8", "s": "orb"}, "mvPortal": {"c": "#b678ff", "s": "ring"}, "mvQuantum": {"c": "#ff8c42", "s": "orb"}, "mvRaven": {"c": "#8a93a8", "s": "bird"}, "mvRepulsor": {"c": "#35c4ff", "s": "beam"}, "mvShip": {"c": "#b8c4d0", "s": "ship"}, "mvShuriken": {"c": "#c0c8d0", "s": "orb"}, "mvTva": {"c": "#ff8c42", "s": "orb"}, "mvVibrate": {"c": "#a855f7", "s": "orb"}, "mvWeb": {"c": "#ffffff", "s": "beam"}, "notes": {"c": "#ffd83d", "s": "orb"}, "nrBamboo": {"c": "#a97c50", "s": "orb"}, "nrBee": {"c": "#ffd83d", "s": "bird"}, "nrBell": {"c": "#ffd23f", "s": "orb"}, "nrBird": {"c": "#ffd83d", "s": "bird"}, "nrBoat": {"c": "#ffd83d", "s": "orb"}, "nrBolt": {"c": "#ffd83d", "s": "bolt"}, "nrButter": {"c": "#ffd83d", "s": "orb"}, "nrCactus": {"c": "#ffd83d", "s": "orb"}, "nrCloud": {"c": "#ffd83d", "s": "swirl"}, "nrCrow": {"c": "#8a93a8", "s": "bird"}, "nrDeer": {"c": "#ffd83d", "s": "orb"}, "nrDove": {"c": "#ffd83d", "s": "bird"}, "nrFall": {"c": "#ffd83d", "s": "orb"}, "nrFire": {"c": "#ff7a2e", "s": "orb"}, "nrFish": {"c": "#ff9a5c", "s": "fish"}, "nrFlag": {"c": "#ffd83d", "s": "orb"}, "nrFloat": {"c": "#ffd83d", "s": "orb"}, "nrFrogOil": {"c": "#ffd83d", "s": "fish"}, "nrGlow": {"c": "#ffd83d", "s": "star"}, "nrHawk": {"c": "#ffd83d", "s": "bird"}, "nrIce": {"c": "#bfe8ff", "s": "petals"}, "nrKunai": {"c": "#c0c8d0", "s": "orb"}, "nrLantern": {"c": "#ffd83d", "s": "orb"}, "nrLava": {"c": "#ff7a2e", "s": "orb"}, "nrLeaf": {"c": "#69d66f", "s": "petals"}, "nrMaple": {"c": "#ffd83d", "s": "petals"}, "nrMoon": {"c": "#f5f0dc", "s": "orb"}, "nrPetal": {"c": "#ffb7d5", "s": "petals"}, "nrRainFall": {"c": "#4db8ff", "s": "orb"}, "nrRainbow": {"c": "#4db8ff", "s": "orb"}, "nrRock": {"c": "#e8c88a", "s": "orb"}, "nrSakura": {"c": "#ffb7d5", "s": "petals"}, "nrSand": {"c": "#e8c88a", "s": "orb"}, "nrShuriken": {"c": "#c0c8d0", "s": "orb"}, "nrSlug": {"c": "#ffd83d", "s": "fish"}, "nrSnake": {"c": "#ffd83d", "s": "fish"}, "nrSnow": {"c": "#bfe8ff", "s": "petals"}, "nrStar": {"c": "#ffe27a", "s": "star"}, "nrSteam": {"c": "#ffd83d", "s": "swirl"}, "nrTarget": {"c": "#ffd83d", "s": "orb"}, "nrTea": {"c": "#ffd83d", "s": "orb"}, "nrToad": {"c": "#ffd83d", "s": "fish"}, "nrTorch": {"c": "#ffd83d", "s": "orb"}, "nrTurtle": {"c": "#ffd83d", "s": "fish"}, "nrVortex": {"c": "#b678ff", "s": "ring"}, "nrWave": {"c": "#4db8ff", "s": "wave"}, "opBubbles": {"c": "#4db8ff", "s": "orb"}, "opCoral": {"c": "#ffd83d", "s": "orb"}, "opFire": {"c": "#ff7a2e", "s": "orb"}, "opFish": {"c": "#ff9a5c", "s": "fish"}, "opFlag": {"c": "#ffd83d", "s": "orb"}, "opLantern": {"c": "#ffd83d", "s": "orb"}, "opLightning": {"c": "#ffd83d", "s": "bolt"}, "opSakura": {"c": "#ffb7d5", "s": "petals"}, "opSeagull": {"c": "#4db8ff", "s": "bird"}, "opShip": {"c": "#b8c4d0", "s": "ship"}, "opSmoke": {"c": "#ffd83d", "s": "swirl"}, "opSnow": {"c": "#bfe8ff", "s": "petals"}, "opWave": {"c": "#4db8ff", "s": "wave"}, "opmAmbulance": {"c": "#ffd83d", "s": "orb"}, "opmBirds": {"c": "#ffd83d", "s": "bird"}, "opmBlink": {"c": "#ffd83d", "s": "orb"}, "opmButterfly": {"c": "#ffd83d", "s": "bird"}, "opmCart": {"c": "#ffd83d", "s": "orb"}, "opmClouds": {"c": "#ffd83d", "s": "swirl"}, "opmCrow": {"c": "#8a93a8", "s": "bird"}, "opmCrystal": {"c": "#ffd83d", "s": "star"}, "opmDust": {"c": "#ffd83d", "s": "swirl"}, "opmFire": {"c": "#ff7a2e", "s": "orb"}, "opmFireworks": {"c": "#ff7a2e", "s": "orb"}, "opmFlag": {"c": "#ffd83d", "s": "orb"}, "opmFlowers": {"c": "#ffd83d", "s": "petals"}, "opmFountain": {"c": "#ffd83d", "s": "orb"}, "opmGlow": {"c": "#ffd83d", "s": "star"}, "opmGrass": {"c": "#69d66f", "s": "orb"}, "opmLantern": {"c": "#ffd83d", "s": "orb"}, "opmLeaves": {"c": "#ffd83d", "s": "orb"}, "opmLight": {"c": "#ffe27a", "s": "beam"}, "opmNeon": {"c": "#ffd83d", "s": "beam"}, "opmPlane": {"c": "#ffd83d", "s": "orb"}, "opmRat": {"c": "#ffd83d", "s": "orb"}, "opmRubble": {"c": "#ffd83d", "s": "orb"}, "opmSand": {"c": "#e8c88a", "s": "orb"}, "opmShip": {"c": "#b8c4d0", "s": "ship"}, "opmSmoke": {"c": "#ffd83d", "s": "swirl"}, "opmSnow": {"c": "#bfe8ff", "s": "petals"}, "opmSteam": {"c": "#ffd83d", "s": "swirl"}, "opmTrain": {"c": "#4db8ff", "s": "orb"}, "opmTruck": {"c": "#ffd83d", "s": "orb"}, "opmWater": {"c": "#4db8ff", "s": "wave"}, "opmWaves": {"c": "#4db8ff", "s": "wave"}, "opmWheel": {"c": "#ffd83d", "s": "ring"}, "opmWind": {"c": "#9fe8d8", "s": "orb"}, "pdBloom": {"c": "#ffd83d", "s": "petals"}, "pdBubble": {"c": "#4db8ff", "s": "orb"}, "pdCrystal": {"c": "#ffd83d", "s": "star"}, "pdDrip": {"c": "#ffd83d", "s": "orb"}, "pdFall": {"c": "#ffd83d", "s": "orb"}, "pdFish": {"c": "#ff9a5c", "s": "fish"}, "pdFloat": {"c": "#ffd83d", "s": "orb"}, "pdGlow": {"c": "#ffd83d", "s": "star"}, "pdIkran": {"c": "#ffd83d", "s": "orb"}, "pdLava": {"c": "#ff7a2e", "s": "orb"}, "pdLeaf": {"c": "#69d66f", "s": "petals"}, "pdLight": {"c": "#ffe27a", "s": "beam"}, "pdMoss": {"c": "#69d66f", "s": "orb"}, "pdRainbow": {"c": "#4db8ff", "s": "orb"}, "pdRoot": {"c": "#ffd83d", "s": "orb"}, "pdSand": {"c": "#e8c88a", "s": "orb"}, "pdSmoke": {"c": "#ffd83d", "s": "swirl"}, "pdSnow": {"c": "#bfe8ff", "s": "petals"}, "pdSpore": {"c": "#ffd83d", "s": "petals"}, "pdTorch": {"c": "#ffd83d", "s": "orb"}, "pdVine": {"c": "#69d66f", "s": "orb"}, "pdWave": {"c": "#4db8ff", "s": "wave"}, "pebbles": {"c": "#ffd83d", "s": "orb"}, "swAlarm": {"c": "#ffd83d", "s": "orb"}, "swAsteroid": {"c": "#ffd83d", "s": "orb"}, "swAtat": {"c": "#ffd83d", "s": "ship"}, "swBird": {"c": "#ffd83d", "s": "bird"}, "swBubble": {"c": "#4db8ff", "s": "orb"}, "swCrystal": {"c": "#ffd83d", "s": "star"}, "swDrink": {"c": "#ffd83d", "s": "orb"}, "swDroid": {"c": "#b8c4d0", "s": "ship"}, "swEngine": {"c": "#ffd83d", "s": "orb"}, "swFire": {"c": "#ff7a2e", "s": "orb"}, "swFirefly": {"c": "#ff7a2e", "s": "orb"}, "swFish": {"c": "#ff9a5c", "s": "fish"}, "swFlag": {"c": "#ffd83d", "s": "orb"}, "swFlower": {"c": "#ffd83d", "s": "petals"}, "swForce": {"c": "#35c4ff", "s": "beam"}, "swHeat": {"c": "#ffd83d", "s": "orb"}, "swHologram": {"c": "#35c4ff", "s": "beam"}, "swHyperdrive": {"c": "#ffd83d", "s": "orb"}, "swIce": {"c": "#bfe8ff", "s": "petals"}, "swLaser": {"c": "#35c4ff", "s": "beam"}, "swLava": {"c": "#ff7a2e", "s": "orb"}, "swLeaf": {"c": "#69d66f", "s": "petals"}, "swLight": {"c": "#ffe27a", "s": "beam"}, "swLightsaber": {"c": "#ffe27a", "s": "beam"}, "swNeon": {"c": "#ffd83d", "s": "beam"}, "swPodracer": {"c": "#ffd83d", "s": "ship"}, "swRock": {"c": "#e8c88a", "s": "orb"}, "swSand": {"c": "#e8c88a", "s": "orb"}, "swSandcrawler": {"c": "#e8c88a", "s": "ship"}, "swShip": {"c": "#b8c4d0", "s": "ship"}, "swSmoke": {"c": "#ffd83d", "s": "swirl"}, "swSnow": {"c": "#bfe8ff", "s": "petals"}, "swSteam": {"c": "#ffd83d", "s": "swirl"}, "swTentacle": {"c": "#ffd83d", "s": "orb"}, "swTie": {"c": "#ffd83d", "s": "ship"}, "swVine": {"c": "#69d66f", "s": "orb"}, "swXwing": {"c": "#ffd83d", "s": "ship"}, "wash": {"c": "#ffd83d", "s": "orb"}, "weBird": {"c": "#ffffff", "s": "bird"}, "weBlink": {"c": "#ffffff", "s": "beam"}, "weBubble": {"c": "#ffffff", "s": "beam"}, "weButterfly": {"c": "#ffffff", "s": "bird"}, "weChair": {"c": "#ffd83d", "s": "orb"}, "weCharge": {"c": "#ffd83d", "s": "orb"}, "weCloud": {"c": "#ffd83d", "s": "swirl"}, "weDew": {"c": "#ffd83d", "s": "orb"}, "weDrip": {"c": "#ffd83d", "s": "orb"}, "weDust": {"c": "#ffd83d", "s": "swirl"}, "weEarth": {"c": "#e8c88a", "s": "orb"}, "weEmber": {"c": "#ff7a2e", "s": "orb"}, "weFire": {"c": "#ff7a2e", "s": "orb"}, "weFirefly": {"c": "#ff7a2e", "s": "orb"}, "weFish": {"c": "#ff9a5c", "s": "fish"}, "weFloat": {"c": "#ffd83d", "s": "orb"}, "weFlower": {"c": "#ffd83d", "s": "petals"}, "weFoam": {"c": "#ffd83d", "s": "wave"}, "weFuel": {"c": "#ffd83d", "s": "orb"}, "weGlow": {"c": "#ffd83d", "s": "star"}, "weGrass": {"c": "#69d66f", "s": "orb"}, "weHolo": {"c": "#ffd83d", "s": "orb"}, "weJet": {"c": "#ffd83d", "s": "orb"}, "weLeaf": {"c": "#69d66f", "s": "petals"}, "weLight": {"c": "#ffe27a", "s": "beam"}, "weMeteor": {"c": "#ffd83d", "s": "star"}, "weMoon": {"c": "#f5f0dc", "s": "orb"}, "weOrbit": {"c": "#ffd83d", "s": "ring"}, "wePaper": {"c": "#ffd83d", "s": "orb"}, "wePetal": {"c": "#ffb7d5", "s": "petals"}, "wePlasma": {"c": "#35c4ff", "s": "orb"}, "wePollen": {"c": "#69d66f", "s": "petals"}, "weRainbow": {"c": "#4db8ff", "s": "orb"}, "weRipple": {"c": "#ffd83d", "s": "wave"}, "weRobot": {"c": "#b8c4d0", "s": "orb"}, "weRock": {"c": "#e8c88a", "s": "orb"}, "weSand": {"c": "#e8c88a", "s": "orb"}, "weSignal": {"c": "#ffd83d", "s": "orb"}, "weSmoke": {"c": "#ffd83d", "s": "swirl"}, "weSolar": {"c": "#ffe27a", "s": "orb"}, "weSpark": {"c": "#ffe27a", "s": "star"}, "weSpin": {"c": "#ffd83d", "s": "orb"}, "weSprout": {"c": "#ffd83d", "s": "orb"}, "weStar": {"c": "#ffe27a", "s": "star"}, "weSteam": {"c": "#ffd83d", "s": "swirl"}, "weSun": {"c": "#ffe27a", "s": "orb"}, "weSunrise": {"c": "#ffe27a", "s": "orb"}, "weSunset": {"c": "#ffe27a", "s": "orb"}, "weTrash": {"c": "#ffd83d", "s": "orb"}, "weVine": {"c": "#69d66f", "s": "orb"}, "weWave": {"c": "#4db8ff", "s": "wave"}, "weWind": {"c": "#9fe8d8", "s": "orb"}, "wwBell": {"c": "#ffd23f", "s": "orb"}, "wwBird": {"c": "#ffd83d", "s": "bird"}, "wwButterfly": {"c": "#ffd83d", "s": "bird"}, "wwCampfire": {"c": "#ff7a2e", "s": "orb"}, "wwCloud": {"c": "#ffd83d", "s": "swirl"}, "wwDryLeaf": {"c": "#69d66f", "s": "petals"}, "wwDust": {"c": "#ffd83d", "s": "swirl"}, "wwFlow": {"c": "#ffd83d", "s": "wave"}, "wwFlower": {"c": "#ffd83d", "s": "petals"}, "wwFoam": {"c": "#ffd83d", "s": "wave"}, "wwGlow": {"c": "#ffd83d", "s": "star"}, "wwHawk": {"c": "#ffd83d", "s": "bird"}, "wwHeat": {"c": "#ffd83d", "s": "orb"}, "wwHorse": {"c": "#ffd83d", "s": "orb"}, "wwLight": {"c": "#ffe27a", "s": "beam"}, "wwMeteor": {"c": "#ffd83d", "s": "star"}, "wwSand": {"c": "#e8c88a", "s": "orb"}, "wwSmoke": {"c": "#ffd83d", "s": "swirl"}, "wwStar": {"c": "#ffe27a", "s": "star"}, "wwSteam": {"c": "#ffd83d", "s": "swirl"}, "wwSun": {"c": "#ffe27a", "s": "orb"}, "wwSunrise": {"c": "#ffe27a", "s": "orb"}, "wwSunset": {"c": "#ffe27a", "s": "orb"}, "wwTumbleweed": {"c": "#ffd83d", "s": "orb"}, "wwWave": {"c": "#4db8ff", "s": "wave"}};
+const UNI_POLE = {"marvel": [{"name": "Cột thép Stark", "bodyTop": "#3a3f46", "bodyBottom": "#14161a", "crossarm": "#2b2f36", "accent": "#35c4ff", "wire": "#1c1e22"}, {"name": "Cột vibranium Wakanda", "bodyTop": "#1c1c22", "bodyBottom": "#0a0a0d", "crossarm": "#141419", "accent": "#a855f7", "wire": "#1c1e22"}, {"name": "Cột vàng Asgard", "bodyTop": "#d4a437", "bodyBottom": "#8a6d1f", "crossarm": "#c9972e", "accent": "#ffd75e", "wire": "#5c4a1a"}], "onepiece": {"name": "Cột gỗ tàu hải tặc", "bodyTop": "#6b4a2f", "bodyBottom": "#3d2716", "crossarm": "#5a3d24", "accent": "#e8c33a", "wire": "#2a1c10"}, "doraemon": [{"name": "Cột xanh mèo máy", "bodyTop": "#2f7fd0", "bodyBottom": "#1c4f86", "crossarm": "#2a6cb0", "accent": "#ffd23f", "wire": "#1a3a5c"}, {"name": "Cột gỗ Nhật Bản", "bodyTop": "#7a5230", "bodyBottom": "#4a2f1a", "crossarm": "#6b4526", "accent": "#ff5a4d", "wire": "#3a2412"}], "galaxy": {"name": "Cột tím tinh vân", "bodyTop": "#6b3fa0", "bodyBottom": "#2a1650", "crossarm": "#553a85", "accent": "#ff7ad9", "wire": "#241040"}, "dragonball": {"name": "Cột ngọc rồng", "bodyTop": "#2a2a30", "bodyBottom": "#0f0f12", "crossarm": "#1e1e24", "accent": "#ff9f1c", "wire": "#1c1e22"}, "naruto": {"name": "Cột đá Hokage", "bodyTop": "#8a8a86", "bodyBottom": "#55554f", "crossarm": "#75756f", "accent": "#7fae7a", "wire": "#3c3c38"}, "harrypotter": {"name": "Cột đá Hogwarts", "bodyTop": "#8a8d90", "bodyBottom": "#5d6066", "crossarm": "#6e7278", "accent": "#f5c542", "wire": "#b48cff"}, "starwars": {"name": "Cột đá Jedi Temple", "bodyTop": "#b9b3a4", "bodyBottom": "#8d8778", "crossarm": "#a39d8c", "accent": "#2fd6ff", "wire": "#c8d6e5"}, "dc": {"name": "Cột dơi Gotham", "bodyTop": "#1c1e26", "bodyBottom": "#0d0e13", "crossarm": "#14161d", "accent": "#ffd60a", "wire": "#8b5cf6"}, "genshin": {"name": "Cột phong Anemo", "bodyTop": "#e8ddc4", "bodyBottom": "#c9b48a", "crossarm": "#d9c9a3", "accent": "#3fd8b0", "wire": "#7fe7d0"}, "minecraft": {"name": "Cột gỗ sồi", "bodyTop": "#8a5a2b", "bodyBottom": "#5f3d1c", "crossarm": "#7a4e24", "accent": "#ffb700", "wire": "#4caf50"}, "pandora": {"name": "Cột Cây Linh Hồn", "bodyTop": "#e9e4d8", "bodyBottom": "#b9c4a8", "crossarm": "#d8d2c0", "accent": "#3ef2c8", "wire": "#7df0d4"}, "aot": {"name": "Cột tường đá", "bodyTop": "#8a8d90", "bodyBottom": "#6b6e71", "crossarm": "#7d8083", "accent": "#4a90d9", "wire": "#3a3d40"}, "onepunchman": {"name": "Cột năng lượng quái vật", "bodyTop": "#2b2531", "bodyBottom": "#17131c", "crossarm": "#251f2c", "accent": "#a64dff", "wire": "#4a4450"}, "alice": {"name": "Cột đồng hồ Thỏ Trắng", "bodyTop": "#8b5e3c", "bodyBottom": "#6b4226", "crossarm": "#7a4f2e", "accent": "#f2c14e", "wire": "#d4af37"}, "httyd": {"name": "Cột đá núi lửa", "bodyTop": "#3d3a38", "bodyBottom": "#2a2726", "crossarm": "#353130", "accent": "#ff7a1a", "wire": "#55504c"}, "mario": {"name": "Cột ống xanh Warp Pipe", "bodyTop": "#37b24d", "bodyBottom": "#2b8a3e", "crossarm": "#2f9e44", "accent": "#ffd43b", "wire": "#2b8a3e"}, "jurassic": {"name": "Cột xương hóa thạch", "bodyTop": "#e8dcc3", "bodyBottom": "#cbb894", "crossarm": "#dfd2b0", "accent": "#f2a541", "wire": "#d8c9a8"}, "iceage": {"name": "Cột đá núi băng", "bodyTop": "#8FB8C9", "bodyBottom": "#5E7F92", "crossarm": "#A8C8D8", "accent": "#7FE3FF", "wire": "#6B7A80"}, "greek": {"name": "Cột đá cẩm thạch Parthenon", "bodyTop": "#F2EDE3", "bodyBottom": "#D8CDB8", "crossarm": "#EFE7D6", "accent": "#FFD24A", "wire": "#E8E2D2"}, "egypt": {"name": "Cột đá sa thạch Obelisk", "bodyTop": "#E3B96A", "bodyBottom": "#B98A3E", "crossarm": "#D9A94F", "accent": "#FFD700", "wire": "#C9A86A"}, "walle": {"name": "Cột pin mặt trời", "bodyTop": "#1E4E8C", "bodyBottom": "#14365F", "crossarm": "#2A63B0", "accent": "#FFD23F", "wire": "#3E7AC2"}, "wildwest": {"name": "Cột gỗ thông cổ", "bodyTop": "#8A5A33", "bodyBottom": "#5E3A1E", "crossarm": "#7A4E2A", "accent": "#C0C0C0", "wire": "#6B4A2F"}, "backrooms": {"name": "Cột bê tông SCP", "bodyTop": "#7A7F85", "bodyBottom": "#55595E", "crossarm": "#6B7076", "accent": "#FF2A2A", "wire": "#8A8F94"}};
+const UNI_WIRE: Record<string, Array<[string, number]>> = {"marvel": [["rgba(53,196,255,0.30)", 4.2], ["#ccf0ff", 1.4]], "onepiece": [["rgba(232,195,58,0.30)", 4.2], ["#f9f0ce", 1.4]], "doraemon": [["rgba(255,210,63,0.30)", 4.2], ["#fff4cf", 1.4]], "galaxy": [["rgba(255,122,217,0.30)", 4.2], ["#ffdef6", 1.4]], "dragonball": [["rgba(255,159,28,0.30)", 4.2], ["#ffe7c6", 1.4]], "naruto": [["rgba(127,174,122,0.30)", 4.2], ["#dfebde", 1.4]], "harrypotter": [["rgba(245,197,66,0.30)", 4.2], ["#fcf0d0", 1.4]], "starwars": [["rgba(47,214,255,0.30)", 4.2], ["#cbf5ff", 1.4]], "dc": [["rgba(255,214,10,0.30)", 4.2], ["#fff5c2", 1.4]], "genshin": [["rgba(63,216,176,0.30)", 4.2], ["#cff5eb", 1.4]], "minecraft": [["rgba(255,183,0,0.30)", 4.2], ["#ffedbf", 1.4]], "pandora": [["rgba(62,242,200,0.30)", 4.2], ["#cffcf1", 1.4]], "aot": [["rgba(74,144,217,0.30)", 4.2], ["#d2e3f6", 1.4]], "onepunchman": [["rgba(166,77,255,0.30)", 4.2], ["#e9d2ff", 1.4]], "alice": [["rgba(242,193,78,0.30)", 4.2], ["#fcf0d3", 1.4]], "httyd": [["rgba(255,122,26,0.30)", 4.2], ["#ffdec6", 1.4]], "mario": [["rgba(255,212,59,0.30)", 4.2], ["#fff4ce", 1.4]], "jurassic": [["rgba(242,165,65,0.30)", 4.2], ["#fce8d0", 1.4]], "iceage": [["rgba(127,227,255,0.30)", 4.2], ["#dff8ff", 1.4]], "greek": [["rgba(255,210,74,0.30)", 4.2], ["#fff4d2", 1.4]], "egypt": [["rgba(255,215,0,0.30)", 4.2], ["#fff5bf", 1.4]], "walle": [["rgba(255,210,63,0.30)", 4.2], ["#fff4cf", 1.4]], "wildwest": [["rgba(192,192,192,0.30)", 4.2], ["#efefef", 1.4]], "backrooms": [["rgba(255,42,42,0.30)", 4.2], ["#ffcaca", 1.4]]};
+const UNI_FLAG = {"marvel": {"c1": "#35c4ff", "c2": "#14161a"}, "onepiece": {"c1": "#e8c33a", "c2": "#3d2716"}, "doraemon": {"c1": "#ffd23f", "c2": "#1c4f86"}, "galaxy": {"c1": "#ff7ad9", "c2": "#2a1650"}, "dragonball": {"c1": "#ff9f1c", "c2": "#0f0f12"}, "naruto": {"c1": "#7fae7a", "c2": "#55554f"}, "harrypotter": {"c1": "#f5c542", "c2": "#5d6066"}, "starwars": {"c1": "#2fd6ff", "c2": "#8d8778"}, "dc": {"c1": "#ffd60a", "c2": "#0d0e13"}, "genshin": {"c1": "#3fd8b0", "c2": "#c9b48a"}, "minecraft": {"c1": "#ffb700", "c2": "#5f3d1c"}, "pandora": {"c1": "#3ef2c8", "c2": "#b9c4a8"}, "aot": {"c1": "#4a90d9", "c2": "#6b6e71"}, "onepunchman": {"c1": "#a64dff", "c2": "#17131c"}, "alice": {"c1": "#f2c14e", "c2": "#6b4226"}, "httyd": {"c1": "#ff7a1a", "c2": "#2a2726"}, "mario": {"c1": "#ffd43b", "c2": "#2b8a3e"}, "jurassic": {"c1": "#f2a541", "c2": "#cbb894"}, "iceage": {"c1": "#7FE3FF", "c2": "#5E7F92"}, "greek": {"c1": "#FFD24A", "c2": "#D8CDB8"}, "egypt": {"c1": "#FFD700", "c2": "#B98A3E"}, "walle": {"c1": "#FFD23F", "c2": "#14365F"}, "wildwest": {"c1": "#C0C0C0", "c2": "#5E3A1E"}, "backrooms": {"c1": "#FF2A2A", "c2": "#55595E"}};
+const UNI_SPECIAL = {"marvel": {"lamp": "#35c4ff", "pot": "#8a5a2b", "bell": "#35c4ff"}, "onepiece": {"lamp": "#e8c33a", "pot": "#8a5a2b", "bell": "#e8c33a"}, "doraemon": {"lamp": "#ffd23f", "pot": "#8a5a2b", "bell": "#ffd23f"}, "galaxy": {"lamp": "#ff7ad9", "pot": "#8a5a2b", "bell": "#ff7ad9"}, "dragonball": {"lamp": "#ff9f1c", "pot": "#8a5a2b", "bell": "#ff9f1c"}, "naruto": {"lamp": "#7fae7a", "pot": "#8a5a2b", "bell": "#7fae7a"}, "harrypotter": {"lamp": "#f5c542", "pot": "#8a5a2b", "bell": "#f5c542"}, "starwars": {"lamp": "#2fd6ff", "pot": "#8a5a2b", "bell": "#2fd6ff"}, "dc": {"lamp": "#ffd60a", "pot": "#8a5a2b", "bell": "#ffd60a"}, "genshin": {"lamp": "#3fd8b0", "pot": "#8a5a2b", "bell": "#3fd8b0"}, "minecraft": {"lamp": "#ffb700", "pot": "#8a5a2b", "bell": "#ffb700"}, "pandora": {"lamp": "#3ef2c8", "pot": "#8a5a2b", "bell": "#3ef2c8"}, "aot": {"lamp": "#4a90d9", "pot": "#8a5a2b", "bell": "#4a90d9"}, "onepunchman": {"lamp": "#a64dff", "pot": "#8a5a2b", "bell": "#a64dff"}, "alice": {"lamp": "#f2c14e", "pot": "#8a5a2b", "bell": "#f2c14e"}, "httyd": {"lamp": "#ff7a1a", "pot": "#8a5a2b", "bell": "#ff7a1a"}, "mario": {"lamp": "#ffd43b", "pot": "#8a5a2b", "bell": "#ffd43b"}, "jurassic": {"lamp": "#f2a541", "pot": "#8a5a2b", "bell": "#f2a541"}, "iceage": {"lamp": "#7FE3FF", "pot": "#8a5a2b", "bell": "#7FE3FF"}, "greek": {"lamp": "#FFD24A", "pot": "#8a5a2b", "bell": "#FFD24A"}, "egypt": {"lamp": "#FFD700", "pot": "#8a5a2b", "bell": "#FFD700"}, "walle": {"lamp": "#FFD23F", "pot": "#8a5a2b", "bell": "#FFD23F"}, "wildwest": {"lamp": "#C0C0C0", "pot": "#8a5a2b", "bell": "#C0C0C0"}, "backrooms": {"lamp": "#FF2A2A", "pot": "#8a5a2b", "bell": "#FF2A2A"}};
+const UNI_NEWS = {"marvel": {"txt": "DAILY BUGLE", "col": "#35c4ff"}, "onepiece": {"txt": "TIN TỨC THẾ GIỚI", "col": "#e8c33a"}, "doraemon": {"txt": "TIN TỨC NOBITA", "col": "#ffd23f"}, "galaxy": {"txt": "TIN VŨ TRỤ", "col": "#ff7ad9"}, "dragonball": {"txt": "BÁO TÂY ĐÔ", "col": "#ff9f1c"}, "naruto": {"txt": "TIN LÀNG LÁ", "col": "#7fae7a"}, "harrypotter": {"txt": "DAILY PROPHET", "col": "#f5c542"}, "starwars": {"txt": "HOLONET NEWS", "col": "#2fd6ff"}, "dc": {"txt": "DAILY PLANET", "col": "#ffd60a"}, "genshin": {"txt": "BÁO KỊ SĨ TÂY PHONG", "col": "#3fd8b0"}, "minecraft": {"txt": "MINECRAFT TIMES", "col": "#ffb700"}, "pandora": {"txt": "PANDORA TIMES", "col": "#3ef2c8"}, "aot": {"txt": "TRINH SÁT BÁO", "col": "#4a90d9"}, "onepunchman": {"txt": "ANH HÙNG BÁO", "col": "#a64dff"}, "alice": {"txt": "BÁO XỨ SỞ THẦN TIÊN", "col": "#f2c14e"}, "httyd": {"txt": "BÁO BERK", "col": "#ff7a1a"}, "mario": {"txt": "TOAD TIMES", "col": "#ffd43b"}, "jurassic": {"txt": "ISLA NUBLAR TIMES", "col": "#f2a541"}, "iceage": {"txt": "BÁO BĂNG GIÁ", "col": "#7FE3FF"}, "greek": {"txt": "BÁO OLYMPUS", "col": "#FFD24A"}, "egypt": {"txt": "BÁO SÔNG NILE", "col": "#FFD700"}, "walle": {"txt": "BÁO TRÁI ĐẤT", "col": "#FFD23F"}, "wildwest": {"txt": "BÁO MIỀN TÂY HOANG DÃ", "col": "#C0C0C0"}, "backrooms": {"txt": "BÁO BACKROOMS", "col": "#FF2A2A"}};
+const UNI_WANTED: Record<string, string> = {"marvel": "WANTED: LOKI", "onepiece": "TRUY NÃ: RÂU ĐEN", "doraemon": "TRUY NÃ: GIAN", "galaxy": "WANTED: NGƯỜI NGOÀI HÀNH TINH", "dragonball": "TRUY NÃ: PILAF", "naruto": "TRUY NÃ: AKATSUKI", "harrypotter": "WANTED: SIRIUS BLACK", "starwars": "WANTED: HAN SOLO", "dc": "WANTED: JOKER", "genshin": "TRUY NÃ: KẺ TRỘM BÁU VẬT", "minecraft": "WANTED: CREEPER", "pandora": "WANTED: JAKE SULLY", "aot": "TRUY NÃ: KẺ PHẢN BỘI", "onepunchman": "TRUY NÃ: QUÁI VẬT", "alice": "TRUY NÃ: THỎ TRẮNG", "httyd": "TRUY NÃ: RỒNG HOANG", "mario": "WANTED: BOWSER", "jurassic": "WANTED: INDOMINUS REX", "iceage": "TRUY NÃ: KẺ TRỘM HẠT DẺ", "greek": "TRUY NÃ: KẺ TRỘM LỬA THIÊNG", "egypt": "TRUY NÃ: KẺ TRỘM VÀNG", "walle": "TRUY NÃ: ROBOT TRỘM CÂY", "wildwest": "TRUY NÃ: KẺ CƯỚP NGÂN HÀNG", "backrooms": "TRUY NÃ: DỊ THỂ LẠC"};
+const UNI_DANGER: Record<string, string[]> = {"marvel": ["ARC REACTOR", "HIGH VOLTAGE"], "onepiece": ["CẤM VÀO", "CĂN CỨ HẢI QUÂN"], "doraemon": ["CẤM DÙNG", "CỬA THẦN KỲ"], "galaxy": ["NĂNG LƯỢNG MẶT TRỜI", "CAO ÁP"], "dragonball": ["NGUY HIỂM", "PHÒNG TRỌNG LỰC"], "naruto": ["CHAKRA", "NGUY HIỂM"], "harrypotter": ["CẤM DÙNG PHÉP", "KHU VỰC MUGGLE"], "starwars": ["CẤM DÙNG LIGHTSABER", "KHU VỰC DÂN SỰ"], "dc": ["KRYPTONITE", "NGUY HIỂM"], "genshin": ["NGUY HIỂM", "MA VẬT"], "minecraft": ["TNT", "NGUY HIỂM NỔ"], "pandora": ["UNOBTANIUM", "NGUY HIỂM"], "aot": ["NGUY HIỂM", "TITAN"], "onepunchman": ["NGUY HIỂM", "QUÁI VẬT"], "alice": ["NGUY HIỂM", "MÊ CUNG"], "httyd": ["VẢY RỒNG", "NGUY HIỂM"], "mario": ["ỐNG WARP", "NGUY HIỂM"], "jurassic": ["KHU VỰC T. REX", "NGUY HIỂM"], "iceage": ["BĂNG NỨT", "NGUY HIỂM"], "greek": ["CẨN THẬN", "MÊ CUNG PHÍA TRƯỚC"], "egypt": ["CÁT LÚN", "NGUY HIỂM"], "walle": ["RÁC CHẤT CAO", "NGUY HIỂM"], "wildwest": ["CÁT LÚN", "NGUY HIỂM"], "backrooms": ["KHU VỰC CẤM", "SCP"]};
+const UNI_LOST: Record<string, string[]> = {"marvel": ["TÌM CHÓ", "LẠC"], "onepiece": ["TÌM THÚ CƯNG", "LẠC"], "doraemon": ["TÌM MÈO", "LẠC"], "galaxy": ["TÌM MÈO", "LẠC"], "dragonball": ["TÌM MÈO", "LẠC"], "naruto": ["TÌM ẾCH", "LẠC"], "harrypotter": ["TÌM CÚ", "LẠC"], "starwars": ["TÌM DROID", "LẠC"], "dc": ["TÌM CHÓ", "LẠC"], "genshin": ["TÌM PAIMON", "LẠC"], "minecraft": ["TÌM LẠC", "CHÓ SÓI"], "pandora": ["TÌM LẠC", "IKRAN"], "aot": ["TÌM NGỰA", "LẠC"], "onepunchman": ["TÌM CHÓ", "LẠC"], "alice": ["TÌM THỎ TRẮNG", "LẠC"], "httyd": ["TÌM RỒNG", "LẠC"], "mario": ["TÌM YOSHI", "LẠC"], "jurassic": ["TÌM KHỦNG LONG", "LẠC"], "iceage": ["TÌM HẠT DẺ", "LẠC"], "greek": ["TÌM BÒ VÀNG", "LẠC"], "egypt": ["TÌM MÈO", "LẠC"], "walle": ["TÌM ROBOT", "LẠC"], "wildwest": ["TÌM NGỰA", "LẠC"], "backrooms": ["TÌM NGƯỜI", "LẠC"]};
+const UNI_ADS = {"marvel": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#35c4ff", "lines": ["TUYỂN", "AVENGERS"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "MARVEL"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO MARVEL"]}], "onepiece": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#e8c33a", "lines": ["TUYỂN", "HẢI TẶC"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "ONE PIECE"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO ONE PIECE"]}], "doraemon": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ffd23f", "lines": ["CẦN BÁN", "CHONG CHÓNG TRE"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "DORAEMON"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO DORAEMON"]}], "galaxy": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ff7ad9", "lines": ["TUYỂN PHI", "HÀNH GIA"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "GALAXY"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO GALAXY"]}], "dragonball": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ff9f1c", "lines": ["TUYỂN VÕ SĨ", "THIÊN HẠ ĐỆ NHẤT"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "DRAGON BALL"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO DRAGON BALL"]}], "naruto": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#7fae7a", "lines": ["TUYỂN NINJA", "HẠ CẤP"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "NARUTO"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO NARUTO"]}], "harrypotter": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#f5c542", "lines": ["TUYỂN", "THẦN SÁNG"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "HARRY POTTER"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO HARRY POTTER"]}], "starwars": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#2fd6ff", "lines": ["TUYỂN PHI", "CÔNG X-WING"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "STAR WARS"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO STAR WARS"]}], "dc": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ffd60a", "lines": ["TUYỂN TITANS"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "DC"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO DC"]}], "genshin": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#3fd8b0", "lines": ["TUYỂN NHÀ", "MẠO HIỂM"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "GENSHIN IMPA"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO GENSHIN IMPA"]}], "minecraft": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ffb700", "lines": ["TUYỂN THỢ MỎ"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "MINECRAFT"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO MINECRAFT"]}], "pandora": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#3ef2c8", "lines": ["TUYỂN THỢ", "MỎ UNOBTANIUM"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "PANDORA"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO PANDORA"]}], "aot": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#4a90d9", "lines": ["TUYỂN", "TRINH SÁT"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "ATTACK ON TI"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO ATTACK ON TI"]}], "onepunchman": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#a64dff", "lines": ["TUYỂN", "ANH HÙNG"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "ONE PUNCH MA"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO ONE PUNCH MA"]}], "alice": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#f2c14e", "lines": ["TUYỂN NGƯỜI", "DỰ TIỆC TRÀ"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "ALICE IN WON"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO ALICE IN WON"]}], "httyd": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ff7a1a", "lines": ["TUYỂN KỴ", "SĨ RỒNG"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "HOW TO TRAIN"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO HOW TO TRAIN"]}], "mario": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#ffd43b", "lines": ["TUYỂN THỢ", "ỐNG NƯỚC"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "MARIO"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO MARIO"]}], "jurassic": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#f2a541", "lines": ["TUYỂN NHÂN", "VIÊN CÔNG VIÊN"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "JURASSIC"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO JURASSIC"]}], "iceage": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#7FE3FF", "lines": ["TUYỂN NGƯỜI", "GIỮ HẠT DẺ"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "KỶ BĂNG HÀ"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO KỶ BĂNG HÀ"]}], "greek": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#FFD24A", "lines": ["TUYỂN NGƯỜI", "TRÔNG ĐỀN"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "THẦN THOẠI H"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO THẦN THOẠI H"]}], "egypt": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#FFD700", "lines": ["TUYỂN NGƯỜI XÂY", "KIM TỰ THÁP"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "AI CẬP CỔ"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO AI CẬP CỔ"]}], "walle": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#FFD23F", "lines": ["TUYỂN ROBOT", "DỌN RÁC"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "WALL-E"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO WALL-E"]}], "wildwest": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#C0C0C0", "lines": ["TUYỂN CAO", "BỒI CHĂN BÒ"]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "MIỀN TÂY HOA"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO MIỀN TÂY HOA"]}], "backrooms": [{"dx": -2, "dy": -13, "rot": -0.07, "bg": "#fdfdf8", "col": "#FF2A2A", "lines": ["TUYỂN NHÂN", "VIÊN M.E.G."]}, {"dx": 2, "dy": 0, "rot": 0.06, "bg": "#fdf3c8", "col": "#1c5fa8", "lines": ["THAM QUAN", "BACKROOMS &"]}, {"dx": -1, "dy": 13, "rot": -0.04, "bg": "#e8f2fd", "col": "#2b2b2b", "lines": ["VÉ", "VÀO BACKROOMS &"]}]};
+const UNI_STREET: Record<string, string[]> = {"marvel": ["BLEECKER ST"], "onepiece": ["ĐƯỜNG GRAND LINE"], "doraemon": ["PHỐ NOBITA"], "galaxy": ["ĐƯỜNG DẢI NGÂN HÀ"], "dragonball": ["ĐƯỜNG KAME"], "naruto": ["PHỐ ICHIRAKU"], "harrypotter": ["DIAGON ALLEY"], "starwars": ["MOS EISLEY BOULEVARD"], "dc": ["PARK ROW"], "genshin": ["ĐƯỜNG NARUKAMI"], "minecraft": ["CREEPER ST"], "pandora": ["HOMETREE ST"], "aot": ["ĐƯỜNG SHIGANSHINA"], "onepunchman": ["ĐƯỜNG SAITAMA"], "alice": ["ĐƯỜNG HANG THỎ"], "httyd": ["ĐƯỜNG BERK"], "mario": ["PEACH CASTLE RD"], "jurassic": ["JURASSIC PARK RD"], "iceage": ["ĐƯỜNG HALF-PEAK"], "greek": ["ĐƯỜNG OLYMPUS"], "egypt": ["ĐƯỜNG KIM TỰ THÁP"], "walle": ["ĐƯỜNG AXIOM"], "wildwest": ["ĐƯỜNG TOMBSTONE"], "backrooms": ["ĐƯỜNG LEVEL 0"]};
+const UNI_PLATE: Record<string, string> = {"marvel": "#35c4ff", "onepiece": "#e8c33a", "doraemon": "#ffd23f", "galaxy": "#ff7ad9", "dragonball": "#ff9f1c", "naruto": "#7fae7a", "harrypotter": "#f5c542", "starwars": "#2fd6ff", "dc": "#ffd60a", "genshin": "#3fd8b0", "minecraft": "#ffb700", "pandora": "#3ef2c8", "aot": "#4a90d9", "onepunchman": "#a64dff", "alice": "#f2c14e", "httyd": "#ff7a1a", "mario": "#ffd43b", "jurassic": "#f2a541", "iceage": "#7FE3FF", "greek": "#FFD24A", "egypt": "#FFD700", "walle": "#FFD23F", "wildwest": "#C0C0C0", "backrooms": "#FF2A2A"};
+const UNI_POLEBASE: Record<string, string> = {"marvel": "#2b2f36", "onepiece": "#5a3d24", "doraemon": "#2a6cb0", "galaxy": "#553a85", "dragonball": "#1e1e24", "naruto": "#75756f", "harrypotter": "#6e7278", "starwars": "#a39d8c", "dc": "#14161d", "genshin": "#d9c9a3", "minecraft": "#7a4e24", "pandora": "#d8d2c0", "aot": "#7d8083", "onepunchman": "#251f2c", "alice": "#7a4f2e", "httyd": "#353130", "mario": "#2f9e44", "jurassic": "#dfd2b0", "iceage": "#A8C8D8", "greek": "#EFE7D6", "egypt": "#D9A94F", "walle": "#2A63B0", "wildwest": "#7A4E2A", "backrooms": "#6B7076"};
+const UNI_SHARE: Record<string, string> = {"marvel": "MARVEL • ", "onepiece": "ONE PIECE • ", "doraemon": "DORAEMON • ", "galaxy": "GALAXY • ", "dragonball": "DRAGON BALL • ", "naruto": "NARUTO • ", "harrypotter": "HARRY POTTER • ", "starwars": "STAR WARS • ", "dc": "DC • ", "genshin": "GENSHIN IMPACT • ", "minecraft": "MINECRAFT • ", "pandora": "PANDORA • ", "aot": "ATTACK ON TITAN • ", "onepunchman": "ONE PUNCH MAN • ", "alice": "ALICE IN WONDERLAND • ", "httyd": "HOW TO TRAIN YOUR DRAGON • ", "mario": "MARIO • ", "jurassic": "JURASSIC • ", "iceage": "KỶ BĂNG HÀ • ", "greek": "THẦN THOẠI HY LẠP • ", "egypt": "AI CẬP CỔ • ", "walle": "WALL-E • ", "wildwest": "MIỀN TÂY HOANG DÃ • ", "backrooms": "BACKROOMS & SCP • "};
+
+/* ===== 24 MAP VU TRU (6/12/2026, vua duyet tat ca — lenh "Cho ca 24 map vao game luon") =====
+   Bang du lieu rieng tung map (XXX_FX / XXX_SCENE_RAW / SIGN_LINES_XXX) giu dung mau 31 map cu.
+   Renderer dung chung cho 24 map (khong viet tay ~2000 dong/map): updateUniFx/drawUniFx
+   + drawUniFxOne ve hieu ung theo ma (ma moi theo bang UNI_FX_STYLE, ma chung ve gon),
+   cot/co/bien the dac biet theo bang UNI_POLE/UNI_FLAG/UNI_SPECIAL. */
+let uniFade = 0;        // mo vao/ra cua ca bo hieu ung vu tru khi doi canh / doi map
+let uniDay = 1;         // 1 = troi sang, 0 = dem: hieu ung ngay mo dan luc dem
+let uniSceneSeen = -1, uniMapSeen = "";
+function updateUniFx(dt){
+  const on = UNI_MAP_IDS.indexOf(save.map) >= 0;
+  if(on && (uniSceneSeen !== curSceneIdx() || uniMapSeen !== save.map)){ uniSceneSeen = curSceneIdx(); uniMapSeen = save.map; uniFade = Math.min(uniFade, 0.2); }
+  uniFade += ((on ? 1 : 0) - uniFade) * Math.min(1, dt*2.4);
+  uniDay += (((weather.phase === "day" || weather.phase === "sunset") ? 1 : 0) - uniDay) * Math.min(1, dt*1.5);
+}
+function drawUniFx(){
+  if(UNI_MAP_IDS.indexOf(save.map) < 0 || uniFade < 0.02) return;
+  const table = UNI_FX[save.map];
+  const list = table ? table[curSceneIdx()] : undefined;
+  if(!list) return;
+  const seed = (curSceneIdx() + 1)*131;
+  ctx.save();
+  list.forEach((spec, k) => drawUniFxOne(spec[0], spec[1], seed + k*57));
+  ctx.restore();
+  ctx.globalAlpha = 1;
+}
+function uniRgba(hex, a){
+  const n = parseInt(String(hex).slice(1), 16);
+  return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
+}
+function uniPoleCfg(p){
+  const cfgs = UNI_POLE[save.map];
+  if(!cfgs) return { bodyTop: "#6e747b", bodyBottom: "#4a4e54", crossarm: "#5d646c", accent: "#ffd83d", wire: "#1c1e22" };
+  if(Array.isArray(cfgs)) return cfgs[(p && typeof p.uniVariant === "number" ? p.uniVariant : 0) % cfgs.length] || cfgs[0];
+  return cfgs;
+}
+function drawUniPoleBody(y0, y1, isTop, p){
+  const hw = POLE_W/2;
+  const cfg = uniPoleCfg(p);
+  const g = ctx.createLinearGradient(-hw, 0, hw, 0);
+  g.addColorStop(0, cfg.bodyBottom); g.addColorStop(0.5, cfg.bodyTop); g.addColorStop(1, cfg.bodyBottom);
+  ctx.fillStyle = g; ctx.fillRect(-hw, y0, POLE_W, y1 - y0);
+  /* vet sang doc giua than cot theo mau nhan dien cua map */
+  ctx.fillStyle = uniRgba(cfg.accent, 0.45);
+  ctx.fillRect(-2.2, y0, 4.4, y1 - y0);
+  /* go ngang mo moi 26px theo toa do tuyet doi de noi lien qua khe ho */
+  ctx.fillStyle = "rgba(0,0,0,.10)";
+  for(let y = Math.floor(y0/26)*26; y < y1; y += 26){ ctx.fillRect(-hw, Math.max(y, y0), POLE_W, 2); }
+  /* dau cot phia khe ho: de ngang + cham sang mau nhan dien */
+  const capY = isTop ? y1 : y0, dir = isTop ? 1 : -1;
+  ctx.save(); ctx.translate(0, capY); ctx.scale(1, dir);
+  ctx.fillStyle = cfg.crossarm; ctx.fillRect(-8, 0, 16, 3);
+  ctx.fillStyle = cfg.accent; ctx.beginPath(); ctx.arc(0, 9, 5.5, 0, 7); ctx.fill();
+  ctx.restore();
+}
+function drawUniFlag(armY, p){
+  const f = UNI_FLAG[save.map];
+  const bx = 6, top = armY - 40;
+  ctx.strokeStyle = "#5d646c"; ctx.lineWidth = 2.4; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.moveTo(bx, armY + 2); ctx.lineTo(bx, top); ctx.stroke();
+  const w1 = Math.sin(timeNow*6 + p.seed)*2.2, w2 = Math.sin(timeNow*6 + p.seed + 1.2)*3.4;
+  const c1 = f ? f.c1 : "#d92b1f", c2 = f ? f.c2 : "#8a1f16";
+  ctx.fillStyle = c1;
+  ctx.beginPath();
+  ctx.moveTo(bx, top);
+  ctx.quadraticCurveTo(bx + 13, top + 2 + w1, bx + 27, top + 3 + w2);
+  ctx.quadraticCurveTo(bx + 14, top + 9 + w1, bx, top + 15);
+  ctx.closePath(); ctx.fill();
+  ctx.fillStyle = c2;
+  ctx.beginPath();
+  ctx.moveTo(bx, top + 7);
+  ctx.quadraticCurveTo(bx + 13, top + 9 + w1, bx + 26, top + 10 + w2);
+  ctx.quadraticCurveTo(bx + 14, top + 13 + w1, bx, top + 15);
+  ctx.closePath(); ctx.fill();
+  ctx.save(); ctx.translate(bx + 12.5, top + 7.5 + w1*0.7); ctx.rotate(w2*0.03);
+  ctx.fillStyle = "#ffffff";
+  ctx.beginPath();
+  ctx.moveTo(0, -4.4);
+  for(let i = 0; i < 5; i++){
+    const a = -Math.PI/2 + i*2*Math.PI/5, a2 = a + Math.PI/5;
+    ctx.lineTo(Math.cos(a)*4.4, Math.sin(a)*4.4);
+    ctx.lineTo(Math.cos(a2)*1.9, Math.sin(a2)*1.9);
+  }
+  ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+function drawUniSpecial(which, armY, p){
+  const s = UNI_SPECIAL[save.map];
+  const col = s ? s.lamp : "#ffd83d";
+  const hx = POLE_W/2 + 11;
+  const sway = Math.sin(timeNow*1.8 + p.seed)*2.8;
+  ctx.strokeStyle = "rgba(60,50,40,.8)"; ctx.lineWidth = 1.4;
+  ctx.beginPath(); ctx.moveTo(hx, armY + 4);
+  ctx.quadraticCurveTo(hx + sway*0.5, armY + 10, hx + sway, armY + 15); ctx.stroke();
+  ctx.save(); ctx.translate(hx + sway, armY + 15);
+  if(which === 40){
+    /* bien the 40: vong phat sang treo tren cot (den arc-reactor / den rieng tung map) */
+    if(darkness() > 0.3){ ctx.save(); ctx.globalAlpha = Math.min(0.75, (darkness() - 0.3)*1.6); ctx.drawImage(SPR.lampGlow, -26, -4, 52, 52); ctx.restore(); }
+    ctx.strokeStyle = col; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(0, 10, 8, 0, 7); ctx.stroke();
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 10, 3, 0, 7); ctx.fill();
+  } else if(which === 53){
+    /* bien the 53: chau cay nho treo tren cot */
+    ctx.fillStyle = "#8a5a2b";
+    ctx.beginPath(); ctx.moveTo(-7, 8); ctx.lineTo(7, 8); ctx.lineTo(5, 18); ctx.lineTo(-5, 18); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = "#2e8b3a"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(0, 8); ctx.quadraticCurveTo(-3, 0, -6, -2); ctx.moveTo(0, 8); ctx.quadraticCurveTo(3, -1, 6, -3); ctx.stroke();
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, -2, 2.4, 0, 7); ctx.fill();
+  } else {
+    /* bien the 73: khien / vat treo tron tren cot */
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 12, 9, 0, 7); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(0, 12, 6, 0, 7); ctx.fill();
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 12, 3.2, 0, 7); ctx.fill();
+  }
+  ctx.restore();
+}
+function drawUniStyled(st, opt, seed, px, py, A){
+  const c = st.c;
+  const mx = ((timeNow*26 + seed*53) % (W + 160)) - 80;
+  const dir = (seed % 2 === 0) ? 1 : -1;
+  const cx = dir > 0 ? mx : W - mx;
+  if(st.s === "beam"){
+    const g = ctx.createLinearGradient(0, py - 70, 0, py + 70);
+    g.addColorStop(0, uniRgba(c, 0)); g.addColorStop(0.5, uniRgba(c, 0.55*A)); g.addColorStop(1, uniRgba(c, 0));
+    ctx.fillStyle = g; ctx.fillRect(px - 7, py - 70, 14, 140);
+    ctx.fillStyle = uniRgba(c, 0.8*A); ctx.fillRect(px - 2, py - 70, 4, 140);
+  } else if(st.s === "ring"){
+    const rot = timeNow*0.9 + seed;
+    ctx.save(); ctx.translate(px, py); ctx.rotate(rot*0.2);
+    ctx.strokeStyle = uniRgba(c, 0.85*A); ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.ellipse(0, 0, 26, 10, 0, 0, 7); ctx.stroke();
+    ctx.fillStyle = uniRgba(c, 0.9*A);
+    ctx.beginPath(); ctx.arc(26, 0, 3.4, 0, 7); ctx.fill();
+    ctx.restore();
+  } else if(st.s === "bolt"){
+    const fl = 0.6 + 0.4*Math.sin(timeNow*13 + seed);
+    ctx.strokeStyle = uniRgba(c, 0.35*A); ctx.lineWidth = 7; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.beginPath(); ctx.moveTo(px + 6, py - 46); ctx.lineTo(px - 6, py - 12); ctx.lineTo(px + 8, py - 2); ctx.lineTo(px - 4, py + 30); ctx.lineTo(px + 4, py + 48); ctx.stroke();
+    ctx.strokeStyle = uniRgba("#ffffff", 0.9*A*fl); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(px + 6, py - 46); ctx.lineTo(px - 6, py - 12); ctx.lineTo(px + 8, py - 2); ctx.lineTo(px - 4, py + 30); ctx.lineTo(px + 4, py + 48); ctx.stroke();
+  } else if(st.s === "ship"){
+    const bob = Math.sin(timeNow*1.5 + seed)*4;
+    ctx.save(); ctx.translate(cx, py - 40 + bob); ctx.scale(dir, 1);
+    ctx.globalAlpha = A*0.95;
+    ctx.fillStyle = c;
+    ctx.beginPath(); ctx.ellipse(0, 0, 20, 6, 0, 0, 7); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(14, -2); ctx.lineTo(24, -8); ctx.lineTo(20, 2); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = uniRgba("#ffffff", 0.8*A);
+    ctx.beginPath(); ctx.ellipse(-4, -4, 7, 3.4, 0, 0, 7); ctx.fill();
+    ctx.restore();
+  } else if(st.s === "bird"){
+    const by = py - 30 + Math.sin(timeNow*2.2 + seed)*8;
+    ctx.strokeStyle = uniRgba("#2b2b33", 0.85*A); ctx.lineWidth = 1.8; ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(cx - 9, by); ctx.quadraticCurveTo(cx - 4, by - 7, cx, by);
+    ctx.quadraticCurveTo(cx + 4, by - 7, cx + 9, by);
+    ctx.stroke();
+  } else if(st.s === "petals"){
+    for(let k = 0; k < 6; k++){
+      const fx = px - 30 + ((seed + k*47) % 60);
+      const fy = 70 + ((timeNow*(14 + (k % 3)*5) + seed + k*61) % (GY - 140));
+      ctx.save(); ctx.translate(fx, fy); ctx.rotate(Math.sin(timeNow*2 + k)*0.8);
+      ctx.fillStyle = uniRgba(c, (0.55 + 0.3*Math.sin(timeNow*3 + k*2))*A);
+      ctx.beginPath(); ctx.ellipse(0, 0, 4.5, 2.8, 0, 0, 7); ctx.fill();
+      ctx.restore();
+    }
+  } else if(st.s === "wave"){
+    ctx.strokeStyle = uniRgba(c, 0.7*A); ctx.lineWidth = 2;
+    for(let r = 0; r < 3; r++){
+      ctx.beginPath();
+      for(let x = -40; x <= 40; x += 8){
+        const y = py + r*10 + Math.sin((x + timeNow*40)*0.06 + seed)*4;
+        if(x === -40) ctx.moveTo(px + x, y); else ctx.lineTo(px + x, y);
+      }
+      ctx.stroke();
+    }
+  } else if(st.s === "fish"){
+    const fy = GY - 110 + Math.sin(timeNow*1.4 + seed)*6;
+    ctx.save(); ctx.translate(cx, fy); ctx.scale(dir, 1);
+    ctx.globalAlpha = A*0.95;
+    ctx.fillStyle = c;
+    ctx.beginPath(); ctx.ellipse(0, 0, 14, 5.5, 0, 0, 7); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(-12, 0); ctx.lineTo(-20, -6); ctx.lineTo(-20, 6); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  } else if(st.s === "star"){
+    const tw = 0.5 + 0.5*Math.sin(timeNow*4 + seed);
+    ctx.save(); ctx.translate(px, py); ctx.rotate(timeNow*0.4);
+    ctx.globalAlpha = A*(0.5 + 0.5*tw);
+    ctx.fillStyle = c;
+    ctx.beginPath();
+    ctx.moveTo(0, -11); ctx.lineTo(2.6, -2.6); ctx.lineTo(11, 0); ctx.lineTo(2.6, 2.6);
+    ctx.lineTo(0, 11); ctx.lineTo(-2.6, 2.6); ctx.lineTo(-11, 0); ctx.lineTo(-2.6, -2.6);
+    ctx.closePath(); ctx.fill();
+    ctx.restore();
+  } else if(st.s === "swirl"){
+    for(let k = 0; k < 9; k++){
+      const a = timeNow*1.1 + k*0.7 + seed;
+      const r = 6 + k*3.2;
+      ctx.fillStyle = uniRgba(c, (0.75 - k*0.05)*A);
+      ctx.beginPath(); ctx.arc(px + Math.cos(a)*r, py + Math.sin(a)*r*0.7, 3.2 - k*0.2, 0, 7); ctx.fill();
+    }
+  } else {
+    /* orb mac dinh: quang phat sang nhip + loi dac */
+    const pul = 0.75 + 0.25*Math.sin(timeNow*2.4 + seed);
+    ctx.globalAlpha = A*0.55*pul;
+    ctx.drawImage(SPR.lampGlow, px - 30, py - 30, 60, 60);
+    ctx.globalAlpha = A;
+    ctx.fillStyle = c;
+    ctx.beginPath(); ctx.arc(px, py, 8*pul + 2, 0, 7); ctx.fill();
+    ctx.fillStyle = uniRgba("#ffffff", 0.85*A);
+    ctx.beginPath(); ctx.arc(px, py, 3.4, 0, 7); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+function drawUniFxOne(kind, opt, seed){
+  const A = uniFade;
+  const dayA = A * uniDay;
+  const R = (n)=>{ const x = Math.sin(seed*12.9898 + n*78.233)*43758.5453; return x - Math.floor(x); };
+  const px = 46 + R(1)*(W - 92);
+  const py = 96 + R(2)*(GY - 260);
+  const st = UNI_FX_STYLE[kind];
+  if(st){ drawUniStyled(st, opt, seed, px, py, A); return; }
+  const mx = ((timeNow*26 + seed*53) % (W + 160)) - 80;
+  const dir = (seed % 2 === 0) ? 1 : -1;
+  const cx = dir > 0 ? mx : W - mx;
+  switch(kind){
+    case "birds": {
+      ctx.strokeStyle = "rgba(43,43,51,.85)"; ctx.lineWidth = 1.8; ctx.lineCap = "round";
+      ctx.globalAlpha = dayA;
+      for(let k = 0; k < 3; k++){
+        const bx = cx + k*26*dir, by = py - 20 + (k % 2)*14 + Math.sin(timeNow*2 + k)*3;
+        ctx.beginPath();
+        ctx.moveTo(bx - 8, by); ctx.quadraticCurveTo(bx - 4, by - 6, bx, by);
+        ctx.quadraticCurveTo(bx + 4, by - 6, bx + 8, by);
+        ctx.stroke();
+      }
+      break;
+    }
+    case "boat": {
+      const by = (opt === "ship" || opt === "sail") ? GY - 168 : GY - 104;
+      const bob = Math.sin(timeNow*1.5 + seed)*2.2;
+      ctx.save(); ctx.translate(cx, by + bob); ctx.scale(dir, 1);
+      ctx.globalAlpha = dayA*0.95;
+      ctx.strokeStyle = "rgba(255,255,255,.5)"; ctx.lineWidth = 1.1;
+      ctx.beginPath(); ctx.ellipse(0, 9, 30, 2.6, 0, 0, 7); ctx.stroke();
+      if(opt === "swan"){
+        ctx.fillStyle = "#ffffff";
+        ctx.beginPath(); ctx.ellipse(0, 1, 17, 6.5, 0, 0, 7); ctx.fill();
+        ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 3.4; ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(12, -2); ctx.quadraticCurveTo(18, -12, 15, -16); ctx.stroke();
+      } else {
+        ctx.fillStyle = "#7a4a21";
+        ctx.beginPath(); ctx.moveTo(-15, 0); ctx.lineTo(15, 0); ctx.lineTo(10, 6); ctx.lineTo(-10, 6); ctx.closePath(); ctx.fill();
+        if(opt !== "motor" && opt !== "kayak"){
+          ctx.fillStyle = "rgba(255,255,255,.96)";
+          ctx.beginPath(); ctx.moveTo(0, -30); ctx.lineTo(0, -3); ctx.lineTo(17, -3); ctx.closePath(); ctx.fill();
+        }
+      }
+      ctx.restore();
+      break;
+    }
+    case "vehicle": {
+      const vy = GY - 46;
+      ctx.save(); ctx.translate(cx, vy);
+      ctx.globalAlpha = dayA*0.95;
+      ctx.fillStyle = opt === "taxi" ? "#ffd23f" : opt === "bus" ? "#2f9fd8" : "#c0392b";
+      ctx.fillRect(-20, -10, 40, 12);
+      ctx.fillStyle = "rgba(180,230,255,.9)";
+      ctx.fillRect(-12, -8, 22, 6);
+      ctx.fillStyle = "#222222";
+      ctx.beginPath(); ctx.arc(-11, 3, 4.4, 0, 7); ctx.arc(11, 3, 4.4, 0, 7); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case "flag": {
+      const w1 = Math.sin(timeNow*6 + seed)*2.2;
+      ctx.save(); ctx.translate(px, py - 20);
+      ctx.strokeStyle = "#5d646c"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, 22); ctx.lineTo(0, -16); ctx.stroke();
+      ctx.fillStyle = "#e23b2e";
+      ctx.beginPath();
+      ctx.moveTo(0, -16);
+      ctx.quadraticCurveTo(13, -14 + w1, 26, -13);
+      ctx.quadraticCurveTo(13, -8 + w1, 0, -4);
+      ctx.closePath(); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case "beam": {
+      const g = ctx.createLinearGradient(0, py - 70, 0, py + 70);
+      g.addColorStop(0, "rgba(255,240,170,0)"); g.addColorStop(0.5, "rgba(255,240,170," + (0.5*A) + ")"); g.addColorStop(1, "rgba(255,240,170,0)");
+      ctx.fillStyle = g; ctx.fillRect(px - 7, py - 70, 14, 140);
+      break;
+    }
+    case "sparkle": {
+      for(let k = 0; k < 8; k++){
+        const sx = 30 + R(3 + k*2)*(W - 60), sy = 70 + R(4 + k*2)*(GY - 200);
+        const tw = 0.4 + 0.6*Math.abs(Math.sin(timeNow*3 + seed + k*1.7));
+        ctx.globalAlpha = A*tw;
+        ctx.fillStyle = "#fff6c8";
+        ctx.fillRect(sx - 1.2, sy - 4, 2.4, 8);
+        ctx.fillRect(sx - 4, sy - 1.2, 8, 2.4);
+      }
+      break;
+    }
+    case "flash": {
+      ctx.globalAlpha = A*(0.2 + 0.14*Math.sin(timeNow*5 + seed));
+      ctx.drawImage(SPR.lampGlow, px - 60, py - 60, 120, 120);
+      break;
+    }
+    case "waves": {
+      ctx.strokeStyle = "rgba(190,230,255," + (0.65*A) + ")"; ctx.lineWidth = 2;
+      for(let r = 0; r < 3; r++){
+        ctx.beginPath();
+        for(let x = -50; x <= 50; x += 10){
+          const y = GY - 60 + r*12 + Math.sin((x + timeNow*36)*0.06 + seed)*4;
+          if(x === -50) ctx.moveTo(px + x, y); else ctx.lineTo(px + x, y);
+        }
+        ctx.stroke();
+      }
+      break;
+    }
+    case "plane": {
+      const fy = py - 60 + Math.sin(timeNow*1.3 + seed)*5;
+      ctx.save(); ctx.translate(cx, fy); ctx.scale(dir, 1);
+      ctx.globalAlpha = dayA*0.95;
+      if(opt === "heli"){
+        ctx.fillStyle = "#3a3f46";
+        ctx.beginPath(); ctx.ellipse(0, 0, 13, 5, 0, 0, 7); ctx.fill();
+        const rot = timeNow*22 + seed;
+        ctx.strokeStyle = "rgba(58,63,70,.8)"; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(-16*Math.cos(rot), -8); ctx.lineTo(16*Math.cos(rot), -8); ctx.stroke();
+      } else {
+        ctx.fillStyle = "#e8ecf0";
+        ctx.beginPath(); ctx.ellipse(0, 0, 16, 4.4, 0, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(-2, -2); ctx.lineTo(-8, -12); ctx.lineTo(-2, -2); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(4, 2); ctx.lineTo(10, 10); ctx.lineTo(12, 2); ctx.closePath(); ctx.fill();
+      }
+      ctx.restore();
+      break;
+    }
+    case "clouds": case "cloudTop": {
+      ctx.globalAlpha = A*0.8;
+      ctx.fillStyle = "rgba(255,255,255,.92)";
+      for(let k = 0; k < 3; k++){
+        const cxp = ((px + k*70 + timeNow*4) % (W + 120)) - 60;
+        const cyp = kind === "cloudTop" ? 66 + k*16 : py - 40 + k*22;
+        ctx.beginPath();
+        ctx.ellipse(cxp, cyp, 26, 10, 0, 0, 7);
+        ctx.ellipse(cxp + 16, cyp + 3, 18, 8, 0, 0, 7);
+        ctx.fill();
+      }
+      break;
+    }
+    case "waterfall": {
+      ctx.strokeStyle = "rgba(200,235,255," + (0.55*A) + ")"; ctx.lineWidth = 2.4;
+      for(let k = 0; k < 5; k++){
+        const wx = px - 24 + k*12;
+        const off = (timeNow*60 + k*47) % 90;
+        ctx.beginPath(); ctx.moveTo(wx, py - 40 + off*0.4); ctx.lineTo(wx, py - 40 + off); ctx.stroke();
+      }
+      break;
+    }
+    case "dust": {
+      for(let k = 0; k < 10; k++){
+        const dx = 30 + R(5 + k)*(W - 60) + Math.sin(timeNow*0.7 + k)*14;
+        const dy = 80 + R(6 + k)*(GY - 180);
+        ctx.globalAlpha = A*(0.25 + 0.2*Math.sin(timeNow*2 + k));
+        ctx.fillStyle = "#d8c9a8";
+        ctx.beginPath(); ctx.arc(dx, dy, 1.8 + (k % 3)*0.8, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "bubbles": {
+      for(let k = 0; k < 8; k++){
+        const bx = px - 30 + ((seed + k*37) % 60);
+        const by = GY - 60 - ((timeNow*24 + k*41) % 150);
+        ctx.globalAlpha = A*0.6;
+        ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.arc(bx, by, 3 + (k % 3)*1.6, 0, 7); ctx.stroke();
+      }
+      break;
+    }
+    case "fountain": {
+      const fx0 = px, fy0 = GY - 30;
+      for(let k = 0; k < 10; k++){
+        const t = (timeNow*0.9 + k*0.13) % 1;
+        const ang = -Math.PI/2 + (k % 5 - 2)*0.32;
+        const dx = fx0 + Math.cos(ang)*46*t, dy = fy0 + Math.sin(ang)*62*t + 30*t*t;
+        ctx.globalAlpha = A*(1 - t*0.6);
+        ctx.fillStyle = "#bfe8ff";
+        ctx.beginPath(); ctx.arc(dx, dy, 2, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "shafts": {
+      ctx.fillStyle = "rgba(255,244,190," + (0.13*A) + ")";
+      for(let k = 0; k < 3; k++){
+        const sx = px - 40 + k*40;
+        ctx.beginPath();
+        ctx.moveTo(sx, 60); ctx.lineTo(sx + 26, 60);
+        ctx.lineTo(sx + 66, GY - 40); ctx.lineTo(sx + 34, GY - 40);
+        ctx.closePath(); ctx.fill();
+      }
+      break;
+    }
+    case "glowpulse": {
+      const pul = 0.7 + 0.3*Math.sin(timeNow*2.4 + seed);
+      ctx.globalAlpha = A*0.6*pul;
+      ctx.drawImage(SPR.lampGlow, px - 40, py - 40, 80, 80);
+      break;
+    }
+    case "perch": {
+      ctx.strokeStyle = "rgba(90,60,30,.9)"; ctx.lineWidth = 2.4;
+      ctx.beginPath(); ctx.moveTo(px - 24, py + 8); ctx.lineTo(px + 24, py + 8); ctx.stroke();
+      ctx.fillStyle = "#3a3f46";
+      ctx.beginPath(); ctx.ellipse(px, py, 8, 5.5, 0, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(px + 8, py - 4, 3.6, 0, 7); ctx.fill();
+      break;
+    }
+    case "reflect": {
+      ctx.strokeStyle = "rgba(255,255,255," + (0.4*A) + ")"; ctx.lineWidth = 1.6;
+      for(let r = 0; r < 3; r++){
+        const yy = py + r*9;
+        const wob = Math.sin(timeNow*2.4 + seed + r)*8;
+        ctx.beginPath(); ctx.moveTo(px - 34 + wob, yy); ctx.lineTo(px + 34 + wob, yy); ctx.stroke();
+      }
+      break;
+    }
+    case "flame": {
+      const fl = 0.75 + 0.25*Math.sin(timeNow*11 + seed)*Math.sin(timeNow*7.3);
+      ctx.globalAlpha = A*(0.55 + 0.3*fl);
+      ctx.drawImage(SPR.lampGlow, px - 34, py - 34, 68, 68);
+      ctx.globalAlpha = A;
+      ctx.fillStyle = "#ff9a2e";
+      ctx.beginPath(); ctx.ellipse(px, py, 5.2, 10.5*fl + 3, Math.sin(timeNow*9)*0.14, 0, 7); ctx.fill();
+      ctx.fillStyle = "#ffd94d";
+      ctx.beginPath(); ctx.ellipse(px, py + 2.5, 2.8, 5.5*fl + 1.5, 0, 0, 7); ctx.fill();
+      break;
+    }
+    case "neon": {
+      const col = (opt === "blue" || opt === "cyan") ? "#4fe8ff" : opt === "green" ? "#69f0ae" : opt === "yellow" ? "#ffd83d" : "#ff4fc3";
+      const pul = 0.7 + 0.3*Math.sin(timeNow*5 + seed);
+      ctx.globalAlpha = A*0.5*pul;
+      ctx.fillStyle = col; ctx.fillRect(px - 60, py - 5, 120, 10);
+      ctx.globalAlpha = A*0.95*pul;
+      ctx.fillStyle = "#ffffff"; ctx.fillRect(px - 60, py - 1.6, 120, 3.2);
+      break;
+    }
+    case "cables": {
+      ctx.strokeStyle = "rgba(35,35,40,.7)"; ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.moveTo(px - 60, py - 20);
+      ctx.quadraticCurveTo(px, py - 20 + 16 + Math.sin(timeNow*1.5 + seed)*3, px + 60, py - 20);
+      ctx.stroke();
+      break;
+    }
+    case "toplights": {
+      for(let k = 0; k < 6; k++){
+        const lx = 30 + k*((W - 60)/5);
+        const tw = 0.5 + 0.5*Math.sin(timeNow*3 + seed + k*1.3);
+        ctx.globalAlpha = A*(0.4 + 0.5*tw);
+        ctx.fillStyle = k % 2 ? "#ffd83d" : "#ff9a5c";
+        ctx.beginPath(); ctx.arc(lx, 72, 3.4, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "animal": {
+      const ay = GY - 52;
+      ctx.save(); ctx.translate(cx, ay); ctx.scale(dir, 1);
+      ctx.globalAlpha = dayA*0.95;
+      ctx.fillStyle = "#8a6d4b";
+      ctx.beginPath(); ctx.ellipse(0, 0, 14, 7, 0, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(14, -6, 5, 0, 7); ctx.fill();
+      ctx.strokeStyle = "#8a6d4b"; ctx.lineWidth = 2.4;
+      const lp = Math.sin(timeNow*6 + seed)*3;
+      ctx.beginPath();
+      ctx.moveTo(-9, 4); ctx.lineTo(-9 + lp, 12);
+      ctx.moveTo(9, 4); ctx.lineTo(9 - lp, 12);
+      ctx.stroke();
+      ctx.restore();
+      break;
+    }
+    case "kitesurf": {
+      const kx = cx, ky = py - 70;
+      ctx.save(); ctx.translate(kx, ky); ctx.rotate(Math.sin(timeNow*1.8 + seed)*0.2);
+      ctx.globalAlpha = A*0.9;
+      ctx.fillStyle = "#e2543e";
+      ctx.beginPath(); ctx.moveTo(0, -12); ctx.lineTo(10, 0); ctx.lineTo(0, 12); ctx.lineTo(-10, 0); ctx.closePath(); ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = "rgba(60,60,66,.7)"; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.moveTo(kx, ky + 10); ctx.lineTo(cx, GY - 96); ctx.stroke();
+      ctx.fillStyle = "#3a3f46";
+      ctx.fillRect(cx - 12, GY - 98, 24, 3);
+      break;
+    }
+    case "carpet": {
+      const cy = py - 50 + Math.sin(timeNow*1.6 + seed)*6;
+      ctx.save(); ctx.translate(cx, cy);
+      ctx.globalAlpha = A*0.95;
+      ctx.fillStyle = "#b03a8c";
+      ctx.beginPath();
+      ctx.moveTo(-22, -4); ctx.lineTo(22, -4); ctx.lineTo(18, 4); ctx.lineTo(-18, 4);
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#ffd83d";
+      ctx.fillRect(-22, -1.4, 44, 2.8);
+      ctx.restore();
+      break;
+    }
+    case "bell": {
+      ctx.save(); ctx.translate(px, py - 10); ctx.rotate(Math.sin(timeNow*2.2 + seed)*0.16);
+      ctx.globalAlpha = A*0.95;
+      ctx.fillStyle = "#d4a437";
+      ctx.beginPath(); ctx.moveTo(-8, 10); ctx.lineTo(-8, -2); ctx.quadraticCurveTo(-8, -12, 0, -12); ctx.quadraticCurveTo(8, -12, 8, -2); ctx.lineTo(8, 10); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#8a6d1f"; ctx.beginPath(); ctx.arc(0, 13, 2.6, 0, 7); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case "bloom": case "petals": {
+      for(let k = 0; k < 7; k++){
+        const fx = px - 34 + ((seed + k*53) % 68);
+        const fy = 70 + ((timeNow*(12 + (k % 3)*5) + seed + k*71) % (GY - 150));
+        ctx.save(); ctx.translate(fx, fy); ctx.rotate(Math.sin(timeNow*2 + k)*0.9);
+        ctx.fillStyle = "rgba(255,183,213," + (0.8*A) + ")";
+        ctx.beginPath(); ctx.ellipse(0, 0, 4.6, 2.8, 0, 0, 7); ctx.fill();
+        ctx.restore();
+      }
+      break;
+    }
+    case "drips": {
+      ctx.fillStyle = "rgba(190,230,255," + (0.75*A) + ")";
+      for(let k = 0; k < 5; k++){
+        const dx = px - 30 + k*15;
+        const dy = 70 + ((timeNow*46 + k*53) % (GY - 160));
+        ctx.beginPath(); ctx.ellipse(dx, dy, 2.2, 3.6, 0, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "fishArc": {
+      const t = (timeNow*0.45 + seed*0.13) % 1;
+      const fx = px - 60 + t*120;
+      const fy = (GY - 90) - Math.sin(t*Math.PI)*70;
+      ctx.save(); ctx.translate(fx, fy); ctx.rotate(-0.5 + t*1.0);
+      ctx.globalAlpha = A*0.95;
+      ctx.fillStyle = "#ff9a5c";
+      ctx.beginPath(); ctx.ellipse(0, 0, 12, 4.6, 0, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(-10, 0); ctx.lineTo(-17, -5); ctx.lineTo(-17, 5); ctx.closePath(); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case "flow": {
+      ctx.strokeStyle = "rgba(120,200,255," + (0.55*A) + ")"; ctx.lineWidth = 2;
+      for(let r = 0; r < 3; r++){
+        ctx.beginPath();
+        for(let x = -50; x <= 50; x += 10){
+          const y = py + r*11 + Math.sin((x + timeNow*44)*0.05 + seed + r)*5;
+          if(x === -50) ctx.moveTo(px + x, y); else ctx.lineTo(px + x, y);
+        }
+        ctx.stroke();
+      }
+      break;
+    }
+    case "ice": {
+      for(let k = 0; k < 5; k++){
+        const ix = 40 + R(7 + k*3)*(W - 80), iy = 80 + R(8 + k*3)*(GY - 220);
+        ctx.save(); ctx.translate(ix, iy); ctx.rotate(timeNow*0.5 + k);
+        ctx.globalAlpha = A*(0.6 + 0.3*Math.sin(timeNow*3 + k));
+        ctx.fillStyle = "#bfe8ff";
+        ctx.fillRect(-3.4, -3.4, 6.8, 6.8);
+        ctx.restore();
+      }
+      break;
+    }
+    case "lava": {
+      ctx.globalAlpha = A*0.5;
+      ctx.drawImage(SPR.lampGlow, px - 46, GY - 130, 92, 92);
+      ctx.globalAlpha = A;
+      for(let k = 0; k < 4; k++){
+        const bx = px - 24 + k*16;
+        const by = GY - 70 - ((timeNow*20 + k*37) % 60);
+        ctx.fillStyle = "#ff7a2e";
+        ctx.beginPath(); ctx.arc(bx, by, 3 + (k % 2)*1.6, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "shadow": {
+      ctx.globalAlpha = A*0.35;
+      ctx.fillStyle = "#1c1c22";
+      ctx.beginPath(); ctx.ellipse(cx, py, 26, 12, 0, 0, 7); ctx.fill();
+      break;
+    }
+    case "sway": {
+      ctx.strokeStyle = "rgba(87,181,46," + (0.8*A) + ")"; ctx.lineWidth = 2;
+      for(let k = 0; k < 5; k++){
+        const gx = px - 30 + k*15;
+        const sw = Math.sin(timeNow*1.8 + seed + k)*7;
+        ctx.beginPath(); ctx.moveTo(gx, GY - 40); ctx.quadraticCurveTo(gx + sw*0.5, GY - 66, gx + sw, GY - 84); ctx.stroke();
+      }
+      break;
+    }
+    case "swirl": {
+      for(let k = 0; k < 9; k++){
+        const a = timeNow*1.1 + k*0.7 + seed;
+        const r = 6 + k*3.2;
+        ctx.fillStyle = "rgba(255,255,255," + ((0.75 - k*0.05)*A) + ")";
+        ctx.beginPath(); ctx.arc(px + Math.cos(a)*r, py + Math.sin(a)*r*0.7, 3.2 - k*0.2, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "wheel": {
+      ctx.save(); ctx.translate(px, py); ctx.rotate(timeNow*0.8 + seed);
+      ctx.globalAlpha = A*0.9;
+      ctx.strokeStyle = "#8a6d4b"; ctx.lineWidth = 2.4;
+      ctx.beginPath(); ctx.arc(0, 0, 14, 0, 7); ctx.stroke();
+      for(let k = 0; k < 4; k++){
+        const a = k*Math.PI/2;
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a)*14, Math.sin(a)*14); ctx.stroke();
+      }
+      ctx.restore();
+      break;
+    }
+    case "rainFx": {
+      ctx.strokeStyle = "rgba(174,194,224," + (0.6*A) + ")"; ctx.lineWidth = 1.4;
+      for(let k = 0; k < 24; k++){
+        const rx = ((seed + k*67) % (W + 40)) - 20;
+        const ry = ((timeNow*320 + k*83) % (GY + 40)) - 20;
+        ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 4, ry + 14); ctx.stroke();
+      }
+      break;
+    }
+    case "snowFx": {
+      for(let k = 0; k < 16; k++){
+        const sx = ((seed + k*71) % (W + 40)) - 20 + Math.sin(timeNow*1.2 + k)*10;
+        const sy = ((timeNow*(14 + (k % 3)*6) + k*97) % (GY + 20)) - 10;
+        ctx.globalAlpha = A*0.9;
+        ctx.fillStyle = "#ffffff";
+        ctx.beginPath(); ctx.arc(sx, sy, 2 + (k % 3)*0.8, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    case "windFx": {
+      ctx.strokeStyle = "rgba(255,255,255," + (0.45*A) + ")"; ctx.lineWidth = 1.6;
+      for(let k = 0; k < 8; k++){
+        const wx = ((timeNow*(160 + (k % 3)*40) + k*173 + seed) % (W + 160)) - 80;
+        const wy = 90 + ((seed + k*37) % (GY - 220));
+        ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(wx + 34, wy); ctx.stroke();
+      }
+      break;
+    }
+    case "rainbowFx": {
+      ctx.save(); ctx.translate(W/2, GY - 30);
+      ctx.globalAlpha = A*0.75;
+      const cols = ["#e23b2e", "#e8862a", "#ffd83d", "#57b52e", "#2f9fd8"];
+      for(let k = 0; k < 5; k++){
+        ctx.strokeStyle = cols[k]; ctx.lineWidth = 7;
+        ctx.beginPath(); ctx.arc(0, 0, 92 - k*8, Math.PI, 2*Math.PI); ctx.stroke();
+      }
+      ctx.restore();
+      break;
+    }
+    case "smoke": {
+      for(let k = 0; k < 5; k++){
+        const t = (timeNow*0.24 + k*0.2) % 1;
+        const sx = px - 16 + k*8 + Math.sin(timeNow + k)*6;
+        const sy = py - t*70;
+        ctx.globalAlpha = A*(0.4*(1 - t));
+        ctx.fillStyle = "#9a9a9a";
+        ctx.beginPath(); ctx.arc(sx, sy, 5 + t*9, 0, 7); ctx.fill();
+      }
+      break;
+    }
+    default: {
+      ctx.globalAlpha = A*0.7;
+      ctx.drawImage(SPR.lampGlow, px - 26, py - 26, 52, 52);
+      break;
+    }
+  }
+  ctx.globalAlpha = 1;
+}
+
+function updateMarvelFx(dt){ if(save.map !== "marvel") return; updateUniFx(dt); }
+function drawMarvelFx(){ if(save.map !== "marvel") return; drawUniFx(); }
+function updateOnepieceFx(dt){ if(save.map !== "onepiece") return; updateUniFx(dt); }
+function drawOnepieceFx(){ if(save.map !== "onepiece") return; drawUniFx(); }
+function updateDoraemonFx(dt){ if(save.map !== "doraemon") return; updateUniFx(dt); }
+function drawDoraemonFx(){ if(save.map !== "doraemon") return; drawUniFx(); }
+function updateGalaxyFx(dt){ if(save.map !== "galaxy") return; updateUniFx(dt); }
+function drawGalaxyFx(){ if(save.map !== "galaxy") return; drawUniFx(); }
+function updateDragonballFx(dt){ if(save.map !== "dragonball") return; updateUniFx(dt); }
+function drawDragonballFx(){ if(save.map !== "dragonball") return; drawUniFx(); }
+function updateNarutoFx(dt){ if(save.map !== "naruto") return; updateUniFx(dt); }
+function drawNarutoFx(){ if(save.map !== "naruto") return; drawUniFx(); }
+function updateHarrypotterFx(dt){ if(save.map !== "harrypotter") return; updateUniFx(dt); }
+function drawHarrypotterFx(){ if(save.map !== "harrypotter") return; drawUniFx(); }
+function updateStarwarsFx(dt){ if(save.map !== "starwars") return; updateUniFx(dt); }
+function drawStarwarsFx(){ if(save.map !== "starwars") return; drawUniFx(); }
+function updateDcFx(dt){ if(save.map !== "dc") return; updateUniFx(dt); }
+function drawDcFx(){ if(save.map !== "dc") return; drawUniFx(); }
+function updateGenshinFx(dt){ if(save.map !== "genshin") return; updateUniFx(dt); }
+function drawGenshinFx(){ if(save.map !== "genshin") return; drawUniFx(); }
+function updateMinecraftFx(dt){ if(save.map !== "minecraft") return; updateUniFx(dt); }
+function drawMinecraftFx(){ if(save.map !== "minecraft") return; drawUniFx(); }
+function updatePandoraFx(dt){ if(save.map !== "pandora") return; updateUniFx(dt); }
+function drawPandoraFx(){ if(save.map !== "pandora") return; drawUniFx(); }
+function updateAotFx(dt){ if(save.map !== "aot") return; updateUniFx(dt); }
+function drawAotFx(){ if(save.map !== "aot") return; drawUniFx(); }
+function updateOnepunchmanFx(dt){ if(save.map !== "onepunchman") return; updateUniFx(dt); }
+function drawOnepunchmanFx(){ if(save.map !== "onepunchman") return; drawUniFx(); }
+function updateAliceFx(dt){ if(save.map !== "alice") return; updateUniFx(dt); }
+function drawAliceFx(){ if(save.map !== "alice") return; drawUniFx(); }
+function updateHttydFx(dt){ if(save.map !== "httyd") return; updateUniFx(dt); }
+function drawHttydFx(){ if(save.map !== "httyd") return; drawUniFx(); }
+function updateMarioFx(dt){ if(save.map !== "mario") return; updateUniFx(dt); }
+function drawMarioFx(){ if(save.map !== "mario") return; drawUniFx(); }
+function updateJurassicFx(dt){ if(save.map !== "jurassic") return; updateUniFx(dt); }
+function drawJurassicFx(){ if(save.map !== "jurassic") return; drawUniFx(); }
+function updateIceageFx(dt){ if(save.map !== "iceage") return; updateUniFx(dt); }
+function drawIceageFx(){ if(save.map !== "iceage") return; drawUniFx(); }
+function updateGreekFx(dt){ if(save.map !== "greek") return; updateUniFx(dt); }
+function drawGreekFx(){ if(save.map !== "greek") return; drawUniFx(); }
+function updateEgyptFx(dt){ if(save.map !== "egypt") return; updateUniFx(dt); }
+function drawEgyptFx(){ if(save.map !== "egypt") return; drawUniFx(); }
+function updateWalleFx(dt){ if(save.map !== "walle") return; updateUniFx(dt); }
+function drawWalleFx(){ if(save.map !== "walle") return; drawUniFx(); }
+function updateWildwestFx(dt){ if(save.map !== "wildwest") return; updateUniFx(dt); }
+function drawWildwestFx(){ if(save.map !== "wildwest") return; drawUniFx(); }
+function updateBackroomsFx(dt){ if(save.map !== "backrooms") return; updateUniFx(dt); }
+function drawBackroomsFx(){ if(save.map !== "backrooms") return; drawUniFx(); }
 function updateNeonFx(dt){
   const on = save.map === "neon";
   if(on && (neSceneSeen !== curSceneIdx() || neMapSeen !== save.map)){ neSceneSeen = curSceneIdx(); neMapSeen = save.map; neFade = Math.min(neFade, 0.2); }
@@ -35179,7 +38971,7 @@ for(let v = 1; v <= 140; v++){ if(v !== 138 && v !== 140) VARIANT_IDS.push(v); }
    và bảng SIGN_LINES của map như mọi biển chữ khác. Các map còn lại
    (Việt Nam, Mỹ, Trung Quốc, Mây Trời, Hang Pha Lê) không có dãy
    biển số nên pool giữ nguyên 138 như cũ. */
-const SIGN_EXT_LEN: Record<string, number> = { garden: 22, toy: 22, desert: 22, witch: 22, volcano: 22, haunted: 22, painting: 26, mars: 26, atlantis: 26, clock: 22, music: 22, mushroom: 22, dragon: 22, computer: 22, rainbow: 22, france: 22, italy: 22, england: 22, russia: 22, canada: 22, netherlands: 22, switzerland: 22, blackwhite: 22, crayon: 22, coin: 22, neon: 22 };
+const SIGN_EXT_LEN: Record<string, number> = { garden: 22, toy: 22, desert: 22, witch: 22, volcano: 22, haunted: 22, painting: 26, mars: 26, atlantis: 26, clock: 22, music: 22, mushroom: 22, dragon: 22, computer: 22, rainbow: 22, france: 22, italy: 22, england: 22, russia: 22, canada: 22, netherlands: 22, switzerland: 22, blackwhite: 22, crayon: 22, coin: 22, neon: 22, marvel: 22, onepiece: 22, doraemon: 22, galaxy: 22, dragonball: 22, naruto: 22, harrypotter: 22, starwars: 22, dc: 22, genshin: 22, minecraft: 22, pandora: 22, aot: 22, onepunchman: 22, alice: 22, httyd: 22, mario: 22, jurassic: 22, iceage: 22, greek: 22, egypt: 22, walle: 22, wildwest: 22, backrooms: 22 };
 const extPoolCache = new Map<string, number[]>();
 function variantPool(){
   const n = SIGN_EXT_LEN[save.map] ?? 0;
@@ -35206,7 +38998,7 @@ function spawnPole(x){
   /* Dây phơi đồ chỉ có ở map Việt Nam — cột Mỹ/Trung Quốc không phơi
      đồ trên dây điện (danh sách cột theo map đã duyệt). */
   const p = { x:x, gapY: lo + Math.random()*(hi - lo), passed:false, clothes: save.map === "vn" && Math.random() < 0.55,
-    variant, seed: Math.random()*1000, lean: 0 };
+    variant, seed: Math.random()*1000, lean: 0, uniVariant: save.map === "marvel" ? (poleSeq - 1) % 3 : save.map === "doraemon" ? (poleSeq - 1) % 2 : 0 };
   if(variant === 5) p.lean = (Math.random() < 0.5 ? -1 : 1) * 0.065;
   poles.push(p);
 }
@@ -35714,7 +39506,7 @@ function drawWires(){
      neo sau khi vẽ xong các lượt dây. Map Sa Mạc Ả Rập: dây là DÂY
      ĐÈN LỒNG NHỎ — sợi dây vàng mảnh, kèm đèn lồng nhỏ phát sáng
      tại mỗi điểm neo sau khi vẽ xong các lượt dây. */
-  const wirePasses: Array<[string, number]> = save.map === "crystal"
+  const wirePasses: Array<[string, number]> = UNI_WIRE[save.map] ?? (save.map === "crystal"
     ? [["rgba(120,200,255,.30)", 4.4], ["rgba(228,246,255,.95)", 1.5]]
     : save.map === "garden" ? [["rgba(30,92,38,.9)", 2.6], ["rgba(87,181,46,.85)", 1.3]]
     : save.map === "toy" ? [["rgba(255,110,60,.4)", 3.4], ["rgba(255,205,60,.92)", 1.6]]
@@ -35743,7 +39535,7 @@ function drawWires(){
     : save.map === "coin" ? [["rgba(146,96,8,.85)", 2.6], ["rgba(255,205,60,.9)", 1.3]]
     : save.map === "rainbow" ? [["rgba(255,255,255,.30)", 8]]
     : save.map === "sky" ? [["rgba(255,255,255,.6)", 2]]
-    : [["rgba(35,35,40,.75)", 1.6]];
+    : [["rgba(35,35,40,.75)", 1.6]]);
   wirePasses.forEach(([wStyle, wWidth]) => {
   ctx.strokeStyle = wStyle;
   ctx.lineWidth = wWidth;
@@ -36436,7 +40228,13 @@ function drawNewspaper(cx, cy, p){
   ctx.save(); ctx.translate(cx, cy); ctx.rotate(-0.05 + vrnd(p, 7)*0.1);
   ctx.fillStyle = "#ece1c4"; ctx.fillRect(-13, -17, 26, 34);
   ctx.strokeStyle = "rgba(90,80,60,.5)"; ctx.lineWidth = 1; ctx.strokeRect(-13, -17, 26, 34);
-  if(save.map === "crystal"){
+  const uniNews = UNI_NEWS[save.map];
+  if(uniNews){
+    /* tờ báo 24 map vũ trụ: đầu đề riêng theo map */
+    ctx.fillStyle = uniNews.col; ctx.textAlign = "center";
+    fitFontPx(uniNews.txt, 21, 5.6);
+    ctx.fillText(uniNews.txt, 0, -9.2);
+  } else if(save.map === "crystal"){
     /* tờ báo của map Hang Pha Lê (danh sách đã duyệt): đầu đề
        "TIN ĐÁ QUÝ" thay cho thanh đầu đề thường */
     ctx.fillStyle = "#6d3fc0"; ctx.textAlign = "center";
@@ -36639,7 +40437,7 @@ function drawWanted(cx, cy, p){
   ctx.fillStyle = isNeonW ? "#e0218a" : "#b3312a"; ctx.fillRect(-13, -18, 26, 8);
   ctx.fillStyle = "#fff"; ctx.textAlign = "center";
   /* chữ trên băng đỏ theo map: TRUY NÃ / WANTED / 通缉 */
-  const wantedTxt = save.map === "usa" ? "WANTED" : save.map === "china" ? "通缉" : "TRUY NÃ";
+  const wantedTxt = UNI_WANTED[save.map] ?? (save.map === "usa" ? "WANTED" : save.map === "china" ? "通缉" : "TRUY NÃ");
   fitFontPx(wantedTxt, 23, 6.5);
   ctx.fillText(wantedTxt, 0, -11.6);
   ctx.fillStyle = isNeonW ? "#4a2a52" : "#6b6252";
@@ -36653,7 +40451,7 @@ function drawWanted(cx, cy, p){
    map: Việt Nam cho thuê/bán đất/sửa xe; Mỹ FOR RENT / FOR SALE /
    YARD SALE; Trung Quốc 出租 / 出售 / 维修. */
 function drawAds(cx, cy){
-  const ads = save.map === "usa" ? [
+  const ads = UNI_ADS[save.map] ?? (save.map === "usa" ? [
     { dx: -2, dy: -13, rot: -0.07, bg: "#fdfdf8", col: "#c22e22", lines: ["FOR", "RENT"] },
     { dx: 2, dy: 0, rot: 0.06, bg: "#fdf3c8", col: "#1c5fa8", lines: ["FOR", "SALE"] },
     { dx: -1, dy: 13, rot: -0.04, bg: "#e8f2fd", col: "#2b2b2b", lines: ["YARD", "SALE"] },
@@ -36777,7 +40575,7 @@ function drawAds(cx, cy){
     { dx: -2, dy: -13, rot: -0.07, bg: "#fdfdf8", col: "#c22e22", lines: ["CHO THUÊ", "NHÀ"] },
     { dx: 2, dy: 0, rot: 0.06, bg: "#fdf3c8", col: "#1c5fa8", lines: ["BÁN ĐẤT", "GIÁ RẺ"] },
     { dx: -1, dy: 13, rot: -0.04, bg: "#e8f2fd", col: "#2b2b2b", lines: ["THỢ SỬA", "XE"] },
-  ];
+  ]);
   ctx.textAlign = "center";
   for(const a of ads){
     ctx.save(); ctx.translate(cx + a.dx, cy + a.dy); ctx.rotate(a.rot);
@@ -37001,7 +40799,7 @@ const STREET_NAMES_COIN = ["ĐƯỜNG ĐỒNG XU"];
 const STREET_NAMES_NEON = ["ĐƯỜNG ĐÈN NEON"];
 
 function drawStreetSign(cy, p){
-  const names = save.map === "usa" ? STREET_NAMES_USA : save.map === "china" ? STREET_NAMES_CHINA : save.map === "sky" ? STREET_NAMES_SKY : save.map === "crystal" ? STREET_NAMES_CRYSTAL : save.map === "garden" ? STREET_NAMES_GARDEN : save.map === "toy" ? STREET_NAMES_TOY : save.map === "desert" ? STREET_NAMES_DESERT : save.map === "witch" ? STREET_NAMES_WITCH : save.map === "volcano" ? STREET_NAMES_VOLCANO : save.map === "haunted" ? STREET_NAMES_HAUNTED : save.map === "painting" ? STREET_NAMES_PAINTING : save.map === "mars" ? STREET_NAMES_MARS : save.map === "atlantis" ? STREET_NAMES_ATLANTIS : save.map === "clock" ? STREET_NAMES_CLOCK : save.map === "music" ? STREET_NAMES_MUSIC : save.map === "mushroom" ? STREET_NAMES_MUSHROOM : save.map === "dragon" ? STREET_NAMES_DRAGON : save.map === "computer" ? STREET_NAMES_COMPUTER : save.map === "rainbow" ? STREET_NAMES_RAINBOW : save.map === "france" ? STREET_NAMES_FRANCE : save.map === "italy" ? STREET_NAMES_ITALY : save.map === "england" ? STREET_NAMES_ENGLAND : save.map === "russia" ? STREET_NAMES_RUSSIA : save.map === "canada" ? STREET_NAMES_CANADA : save.map === "netherlands" ? STREET_NAMES_NETHERLANDS : save.map === "switzerland" ? STREET_NAMES_SWITZERLAND : save.map === "blackwhite" ? STREET_NAMES_BLACKWHITE : save.map === "crayon" ? STREET_NAMES_CRAYON : save.map === "coin" ? STREET_NAMES_COIN : save.map === "neon" ? STREET_NAMES_NEON : STREET_NAMES;
+  const names = UNI_STREET[save.map] ?? (save.map === "usa" ? STREET_NAMES_USA : save.map === "china" ? STREET_NAMES_CHINA : save.map === "sky" ? STREET_NAMES_SKY : save.map === "crystal" ? STREET_NAMES_CRYSTAL : save.map === "garden" ? STREET_NAMES_GARDEN : save.map === "toy" ? STREET_NAMES_TOY : save.map === "desert" ? STREET_NAMES_DESERT : save.map === "witch" ? STREET_NAMES_WITCH : save.map === "volcano" ? STREET_NAMES_VOLCANO : save.map === "haunted" ? STREET_NAMES_HAUNTED : save.map === "painting" ? STREET_NAMES_PAINTING : save.map === "mars" ? STREET_NAMES_MARS : save.map === "atlantis" ? STREET_NAMES_ATLANTIS : save.map === "clock" ? STREET_NAMES_CLOCK : save.map === "music" ? STREET_NAMES_MUSIC : save.map === "mushroom" ? STREET_NAMES_MUSHROOM : save.map === "dragon" ? STREET_NAMES_DRAGON : save.map === "computer" ? STREET_NAMES_COMPUTER : save.map === "rainbow" ? STREET_NAMES_RAINBOW : save.map === "france" ? STREET_NAMES_FRANCE : save.map === "italy" ? STREET_NAMES_ITALY : save.map === "england" ? STREET_NAMES_ENGLAND : save.map === "russia" ? STREET_NAMES_RUSSIA : save.map === "canada" ? STREET_NAMES_CANADA : save.map === "netherlands" ? STREET_NAMES_NETHERLANDS : save.map === "switzerland" ? STREET_NAMES_SWITZERLAND : save.map === "blackwhite" ? STREET_NAMES_BLACKWHITE : save.map === "crayon" ? STREET_NAMES_CRAYON : save.map === "coin" ? STREET_NAMES_COIN : save.map === "neon" ? STREET_NAMES_NEON : STREET_NAMES);
   const name = names[Math.floor(vrnd(p, 5)*names.length)] ?? names[0] ?? "MAIN ST";
   const label = save.map === "vn" ? "PHỐ " + name : name;
   ctx.save(); ctx.translate(0, cy);
@@ -37014,7 +40812,7 @@ function drawStreetSign(cy, p){
   const plateW = Math.max(84, tw + 18);
   const cx = 2 + plateW/2;
   ctx.fillStyle = "#5d646c"; ctx.fillRect(-2, -3, 6, 6);
-  ctx.fillStyle = save.map === "usa" ? "#1e7a3c" : save.map === "sky" ? "#4a90c4" : save.map === "crystal" ? "#6d3fc0" : save.map === "garden" ? "#2e8b3a" : save.map === "toy" ? "#e8762a" : save.map === "desert" ? "#a87c2e" : save.map === "witch" ? "#5d2e96" : save.map === "volcano" ? "#a02c0c" : save.map === "haunted" ? "#2e4038" : save.map === "painting" ? "#b03a8c" : save.map === "mars" ? "#c1440e" : save.map === "atlantis" ? "#0e7a8a" : save.map === "clock" ? "#a87c10" : save.map === "music" ? "#7d3c98" : save.map === "mushroom" ? "#1d7a4c" : save.map === "dragon" ? "#b3312a" : save.map === "computer" ? "#0e6e4e" : save.map === "rainbow" ? "#7a3fc0" : save.map === "france" ? "#27408b" : save.map === "italy" ? "#1d7a46" : save.map === "england" ? "#2c4a7c" : save.map === "russia" ? "#b3312a" : save.map === "canada" ? "#d52b1e" : save.map === "netherlands" ? "#e8710a" : save.map === "switzerland" ? "#d52b1e" : save.map === "blackwhite" ? "#161616" : save.map === "crayon" ? "#e23b2e" : save.map === "coin" ? "#b8860b" : save.map === "neon" ? "#e0218a" : "#1450a0"; ctx.fillRect(2, -13, plateW, 26);
+  ctx.fillStyle = UNI_PLATE[save.map] ?? (save.map === "usa" ? "#1e7a3c" : save.map === "sky" ? "#4a90c4" : save.map === "crystal" ? "#6d3fc0" : save.map === "garden" ? "#2e8b3a" : save.map === "toy" ? "#e8762a" : save.map === "desert" ? "#a87c2e" : save.map === "witch" ? "#5d2e96" : save.map === "volcano" ? "#a02c0c" : save.map === "haunted" ? "#2e4038" : save.map === "painting" ? "#b03a8c" : save.map === "mars" ? "#c1440e" : save.map === "atlantis" ? "#0e7a8a" : save.map === "clock" ? "#a87c10" : save.map === "music" ? "#7d3c98" : save.map === "mushroom" ? "#1d7a4c" : save.map === "dragon" ? "#b3312a" : save.map === "computer" ? "#0e6e4e" : save.map === "rainbow" ? "#7a3fc0" : save.map === "france" ? "#27408b" : save.map === "italy" ? "#1d7a46" : save.map === "england" ? "#2c4a7c" : save.map === "russia" ? "#b3312a" : save.map === "canada" ? "#d52b1e" : save.map === "netherlands" ? "#e8710a" : save.map === "switzerland" ? "#d52b1e" : save.map === "blackwhite" ? "#161616" : save.map === "crayon" ? "#e23b2e" : save.map === "coin" ? "#b8860b" : save.map === "neon" ? "#e0218a" : "#1450a0"); ctx.fillRect(2, -13, plateW, 26);
   ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.6; ctx.strokeRect(4.5, -10.5, plateW - 5, 21);
   ctx.fillStyle = "#fff"; ctx.textAlign = "center";
   ctx.fillText(label, cx, 3.5);
@@ -37125,6 +40923,7 @@ function drawFlag(armY, p){
   if(save.map === "crayon") return drawCrayonFlag(armY, p);
   if(save.map === "coin") return drawCoinFlag(armY, p);
   if(save.map === "neon") return drawNeonFlag(armY, p);
+  if(UNI_FLAG[save.map]) return drawUniFlag(armY, p);
   const bx = 6, top = armY - 40;
   ctx.strokeStyle = "#5d646c"; ctx.lineWidth = 2.4; ctx.lineCap = "round";
   ctx.beginPath(); ctx.moveTo(bx, armY + 2); ctx.lineTo(bx, top); ctx.stroke();
@@ -38302,7 +42101,7 @@ function drawDangerSign(cy){
   ctx.textAlign = "center";
   /* chữ cảnh báo theo map: ĐIỆN CAO THẾ / HIGH VOLTAGE / 高压危险 /
      NGUY HIỂM MÂY DÔNG (map Mây Trời) */
-  const dangerLines = save.map === "usa" ? ["HIGH", "VOLTAGE"] : save.map === "china" ? ["高压", "危险"] : save.map === "sky" ? ["NGUY HIỂM", "MÂY DÔNG"] : save.map === "crystal" ? ["NGUY HIỂM", "ĐÁ RƠI"] : save.map === "garden" ? ["NGUY HIỂM", "GAI HỒNG"] : save.map === "toy" ? ["NGUY HIỂM", "ĐỒ CHƠI"] : save.map === "desert" ? ["NGUY HIỂM", "BÃO CÁT"] : save.map === "witch" ? ["NGUY HIỂM", "PHÉP THUẬT"] : save.map === "volcano" ? ["NGUY HIỂM", "DUNG NHAM"] : save.map === "haunted" ? ["NGUY HIỂM", "MA ÁM"] : save.map === "painting" ? ["NGUY HIỂM", "SƠN ƯỚT"] : save.map === "mars" ? ["NGUY HIỂM", "BÃO BỤI"] : save.map === "atlantis" ? ["NGUY HIỂM", "DÒNG CHẢY"] : save.map === "clock" ? ["NGUY HIỂM", "BÁNH RĂNG"] : save.map === "music" ? ["NGUY HIỂM", "ÂM THANH LỚN"] : save.map === "mushroom" ? ["NGUY HIỂM", "NẤM ĐỘC"] : save.map === "dragon" ? ["NGUY HIỂM", "LỬA RỒNG"] : save.map === "computer" ? ["NGUY HIỂM", "MẠCH ĐIỆN"] : save.map === "rainbow" ? ["NGUY HIỂM", "CẦU VỒNG"] : save.map === "france" ? ["NGUY HIỂM", "EIFFEL"] : save.map === "italy" ? ["NGUY HIỂM", "PISA"] : save.map === "england" ? ["NGUY HIỂM", "BIG BEN"] : save.map === "russia" ? ["NGUY HIỂM", "KREMLIN"] : save.map === "canada" ? ["NGUY HIỂM", "LÁ PHONG"] : save.map === "netherlands" ? ["NGUY HIỂM", "TULIP"] : save.map === "switzerland" ? ["NGUY HIỂM", "TUYẾT LỞ"] : save.map === "blackwhite" ? ["NGUY HIỂM", "DÂY PHIM"] : save.map === "crayon" ? ["NGUY HIỂM", "SÁP MÀU"] : save.map === "neon" ? ["NGUY HIỂM", "ĐÈN NEON"] : save.map === "coin" ? ["NGUY HIỂM", "ĐỒNG XU"] : ["ĐIỆN", "CAO THẾ"];
+  const dangerLines = UNI_DANGER[save.map] ?? (save.map === "usa" ? ["HIGH", "VOLTAGE"] : save.map === "china" ? ["高压", "危险"] : save.map === "sky" ? ["NGUY HIỂM", "MÂY DÔNG"] : save.map === "crystal" ? ["NGUY HIỂM", "ĐÁ RƠI"] : save.map === "garden" ? ["NGUY HIỂM", "GAI HỒNG"] : save.map === "toy" ? ["NGUY HIỂM", "ĐỒ CHƠI"] : save.map === "desert" ? ["NGUY HIỂM", "BÃO CÁT"] : save.map === "witch" ? ["NGUY HIỂM", "PHÉP THUẬT"] : save.map === "volcano" ? ["NGUY HIỂM", "DUNG NHAM"] : save.map === "haunted" ? ["NGUY HIỂM", "MA ÁM"] : save.map === "painting" ? ["NGUY HIỂM", "SƠN ƯỚT"] : save.map === "mars" ? ["NGUY HIỂM", "BÃO BỤI"] : save.map === "atlantis" ? ["NGUY HIỂM", "DÒNG CHẢY"] : save.map === "clock" ? ["NGUY HIỂM", "BÁNH RĂNG"] : save.map === "music" ? ["NGUY HIỂM", "ÂM THANH LỚN"] : save.map === "mushroom" ? ["NGUY HIỂM", "NẤM ĐỘC"] : save.map === "dragon" ? ["NGUY HIỂM", "LỬA RỒNG"] : save.map === "computer" ? ["NGUY HIỂM", "MẠCH ĐIỆN"] : save.map === "rainbow" ? ["NGUY HIỂM", "CẦU VỒNG"] : save.map === "france" ? ["NGUY HIỂM", "EIFFEL"] : save.map === "italy" ? ["NGUY HIỂM", "PISA"] : save.map === "england" ? ["NGUY HIỂM", "BIG BEN"] : save.map === "russia" ? ["NGUY HIỂM", "KREMLIN"] : save.map === "canada" ? ["NGUY HIỂM", "LÁ PHONG"] : save.map === "netherlands" ? ["NGUY HIỂM", "TULIP"] : save.map === "switzerland" ? ["NGUY HIỂM", "TUYẾT LỞ"] : save.map === "blackwhite" ? ["NGUY HIỂM", "DÂY PHIM"] : save.map === "crayon" ? ["NGUY HIỂM", "SÁP MÀU"] : save.map === "neon" ? ["NGUY HIỂM", "ĐÈN NEON"] : save.map === "coin" ? ["NGUY HIỂM", "ĐỒNG XU"] : ["ĐIỆN", "CAO THẾ"]);
   fitFontPx(dangerLines[0] ?? "", 26, 5.5);
   ctx.fillText(dangerLines[0] ?? "", 0, 10.5);
   fitFontPx(dangerLines[1] ?? "", 26, 5.5);
@@ -38402,6 +42201,7 @@ function drawLantern(armY, p){
   if(save.map === "crayon") return drawCrayonLamp(armY, p);
   if(save.map === "coin") return drawCoinLamp(armY, p);
   if(save.map === "neon") return drawNeonLamp(armY, p);
+  if(UNI_SPECIAL[save.map]) return drawUniSpecial(40, armY, p);
   const hx = POLE_W/2 + 11;
   const sway = Math.sin(timeNow*1.8 + p.seed)*2.8;
   ctx.strokeStyle = "rgba(60,50,40,.8)"; ctx.lineWidth = 1.4;
@@ -42340,11 +46140,1475 @@ const SIGN_LINES_NEON: Record<number, string[]> = {
   159: ["NEON", "SỐ 45"], 160: ["NEON", "SỐ 46"], 161: ["NEON", "SỐ 47"],
   162: ["NEON", "SỐ 48"],
 };
+const SIGN_LINES_MARVEL: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "THÁP STARK"],
+  63: ["GIỮ XE", "STARK"],
+  65: ["CHẬM LẠI", "SIÊU ANH HÙNG ĐANG LÀM VIỆC"],
+  66: ["WiFi MIỄN PHÍ", "STARK"],
+  77: ["ĐẠI SỨ QUÁN WAKANDA"],
+  84: ["CẤM ĐỔ RÁC", "VIBRANIUM"],
+  86: ["TAXI", "HELL'S KITCHEN"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐÔ"],
+  88: ["CẮT TÓC", "SIÊU ANH HÙNG"],
+  89: ["SHAWARMA"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "DAILY BUGLE"],
+  92: ["SANDWICH", "AVENGERS"],
+  93: ["NHÀ NGHỈ", "MADRIPOOR"],
+  94: ["KARAOKE", "GUARDIANS"],
+  95: ["TẠP HÓA", "PYM"],
+  96: ["THUỐC TÂY", "DR. STRANGE"],
+  97: ["SỬA ĐIỆN THOẠI", "STARK TECH"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "WAKANDA"],
+  100: ["QUÁN NET", "S.W.O.R.D."],
+  101: ["HOT DOG", "CONEY ISLAND"],
+  102: ["PRETZEL", "TIMES SQUARE"],
+  103: ["PIZZA", "SPIDEY"],
+  104: ["MILKSHAKE", "STARK"],
+  105: ["SMOOTHIE", "HULK"],
+  106: ["LEMONADE"],
+  107: ["POP-TARTS", "THOR"],
+  108: ["OYSTERS"],
+  109: ["HOTPOT"],
+  110: ["GRILL"],
+  111: ["RICE BOWL"],
+  112: ["WONTON SOUP"],
+  113: ["RAMEN"],
+  114: ["RICE ROLLS"],
+  115: ["STICKY RICE"],
+  116: ["STEAMED BUNS"],
+  117: ["RICE PORRIDGE"],
+  118: ["FRIED CHICKEN"],
+  119: ["PIZZA"],
+  120: ["BUBBLE TEA"],
+  121: ["TACOS"],
+  122: ["GRILLED SKEWERS"],
+  123: ["FISH & CHIPS"],
+  124: ["RICE CRACKERS"],
+  125: ["WRAPS"],
+  126: ["SPRING ROLLS"],
+  127: ["FRIED RICE"],
+  128: ["CHOW MEIN"],
+  129: ["CRAB NOODLE SOUP"],
+  130: ["CLAM CHOWDER"],
+  131: ["CHICKEN NOODLE SOUP"],
+  132: ["PORK CONGEE"],
+  133: ["RICE CAKES"],
+  134: ["TOFU PUDDING"],
+  135: ["STEAMED RICE CAKES"],
+  136: ["TAPIOCA DUMPLINGS"],
+  137: ["SAVORY MINI PANCAKES"],
+  139: ["UDON NOODLES"]
+};
+const SIGN_LINES_ONEPIECE: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "TÀU THOUSAND SUNNY"],
+  63: ["GIỮ TÀU", "BARATIE"],
+  65: ["CHẬM LẠI", "HẢI TẶC ĐANG LÀM VIỆC"],
+  66: ["WiFi MIỄN PHÍ", "BARATIE"],
+  77: ["ĐẠI SỨ QUÁN NGƯỜI CÁ"],
+  84: ["CẤM ĐỔ RÁC", "BIỂN ĐÔNG"],
+  86: ["TAXI BIỂN", "WATER 7"],
+  87: ["XỔ SỐ", "GIẢI 1 TỶ BELLY"],
+  88: ["CẮT TÓC", "SANJI"],
+  89: ["THỊT NƯỚNG", "LUFFY"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "BARATIE"],
+  92: ["BÁNH MÌ", "SANJI"],
+  93: ["NHÀ NGHỈ", "WATER 7"],
+  94: ["KARAOKE", "BROOK"],
+  95: ["TẠP HÓA", "ROBIN"],
+  96: ["THUỐC", "CHOPPER"],
+  97: ["SỬA ĐIỆN THOẠI", "FRANKY"],
+  98: ["GIẶT ỦI", "NAMI"],
+  99: ["LÀM NAIL", "ROBIN"],
+  100: ["QUÁN NET", "USOPP"],
+  101: ["THỊT NƯỚNG"],
+  102: ["CƠM CÀ RI"],
+  103: ["RAMEN"],
+  104: ["SUSHI"],
+  105: ["SASHIMI"],
+  106: ["TAKOYAKI"],
+  107: ["ONIGIRI"],
+  108: ["UDON"],
+  109: ["SOBA"],
+  110: ["MÌ Ý"],
+  111: ["PIZZA"],
+  112: ["HAMBURGER"],
+  113: ["BÁNH BAO"],
+  114: ["BÁNH MÌ"],
+  115: ["TRÀ SỮA"],
+  116: ["NƯỚC ÉP"],
+  117: ["BIA"],
+  118: ["RƯỢU SAKE"],
+  119: ["BÁNH NGỌT"],
+  120: ["KEM"],
+  121: ["TRÁI CÂY"],
+  122: ["HẢI SẢN NƯỚNG"],
+  123: ["CUA HẤP"],
+  124: ["TÔM HÙM"],
+  125: ["MỰC NƯỚNG"],
+  126: ["BÁNH QUY"],
+  127: ["KẸO"],
+  128: ["SÔ CÔ LA"],
+  129: ["BÁNH PUDDING"],
+  130: ["CHÈ"],
+  131: ["XÔI"],
+  132: ["CƠM RANG"],
+  133: ["PHỞ"],
+  134: ["BÚN"],
+  135: ["MÌ QUẢNG"],
+  136: ["BÁNH XÈO"],
+  137: ["NEM"],
+  139: ["CHẢ GIÒ"]
+};
+const SIGN_LINES_DORAEMON: Record<number, string[]> = {
+  49: ["ĐANG XÂY", "NHÀ TRÊN CÂY"],
+  63: ["GIỮ XE", "CHONG CHÓNG TRE"],
+  65: ["CHẬM LẠI", "MÈO MÁY QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "THẾ KỶ 22"],
+  77: ["ĐẠI SỨ QUÁN THẾ KỶ 22"],
+  84: ["CẤM ĐỔ RÁC", "BẢO BỐI"],
+  86: ["TAXI", "CHONG CHÓNG TRE"],
+  87: ["XỔ SỐ", "GIẢI BÁNH DORAYAKI"],
+  88: ["CẮT TÓC", "SUNEO"],
+  89: ["BÁNH DORAYAKI"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "NOBITA"],
+  92: ["SANDWICH", "SHIZUKA"],
+  93: ["NHÀ NGHỈ", "THẾ KỶ 22"],
+  94: ["KARAOKE", "GIAN"],
+  95: ["TẠP HÓA", "DORAEMON"],
+  96: ["THUỐC TÂY", "BÁC SĨ"],
+  97: ["SỬA CHONG CHÓNG TRE"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "SHIZUKA"],
+  100: ["QUÁN NET", "THẾ KỶ 22"],
+  101: ["HOT DOG", "BÃI ĐẤT TRỐNG"],
+  102: ["PRETZEL", "TRƯỜNG HỌC"],
+  103: ["PIZZA", "NOBITA"],
+  104: ["MILKSHAKE", "DORAEMON"],
+  105: ["SMOOTHIE", "SHIZUKA"],
+  106: ["LEMONADE"],
+  107: ["POP-TARTS", "SUNEO"],
+  108: ["OYSTERS"],
+  109: ["HOTPOT"],
+  110: ["GRILL"],
+  111: ["RICE BOWL"],
+  112: ["WONTON SOUP"],
+  113: ["RAMEN"],
+  114: ["RICE ROLLS"],
+  115: ["STICKY RICE"],
+  116: ["STEAMED BUNS"],
+  117: ["RICE PORRIDGE"],
+  118: ["FRIED CHICKEN"],
+  119: ["PIZZA"],
+  120: ["BUBBLE TEA"],
+  121: ["TACOS"],
+  122: ["GRILLED SKEWERS"],
+  123: ["FISH & CHIPS"],
+  124: ["RICE CRACKERS"],
+  125: ["WRAPS"],
+  126: ["SPRING ROLLS"],
+  127: ["FRIED RICE"],
+  128: ["CHOW MEIN"],
+  129: ["CRAB NOODLE SOUP"],
+  130: ["CLAM CHOWDER"],
+  131: ["CHICKEN NOODLE SOUP"],
+  132: ["PORK CONGEE"],
+  133: ["RICE CAKES"],
+  134: ["TOFU PUDDING"],
+  135: ["STEAMED RICE CAKES"],
+  136: ["TAPIOCA DUMPLINGS"],
+  137: ["SAVORY MINI PANCAKES"],
+  139: ["UDON NOODLES"]
+};
+const SIGN_LINES_GALAXY: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "TRẠM MẶT TRĂNG"],
+  63: ["GIỮ XE", "TÀU VŨ TRỤ"],
+  65: ["CHẬM LẠI", "PHI HÀNH GIA ĐANG LÀM VIỆC"],
+  66: ["WiFi MIỄN PHÍ", "ISS"],
+  77: ["ĐẠI SỨ QUÁN SAO HỎA"],
+  84: ["CẤM ĐỔ RÁC", "VŨ TRỤ"],
+  86: ["TAXI", "MẶT TRĂNG"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐÔ"],
+  88: ["CẮT TÓC", "PHI HÀNH GIA"],
+  89: ["TRÀ ĐÁ PHI HÀNH GIA"],
+  90: ["CÀ PHÊ", "NASA"],
+  91: ["BÁNH MÌ", "VŨ TRỤ"],
+  92: ["SANDWICH", "PHI HÀNH GIA"],
+  93: ["NHÀ NGHỈ", "MẶT TRĂNG"],
+  94: ["KARAOKE", "SAO HỎA"],
+  95: ["TẠP HÓA", "TRẠM ISS"],
+  96: ["THUỐC TÂY", "BÁC SĨ VŨ TRỤ"],
+  97: ["SỬA ĐIỆN THOẠI", "NASA TECH"],
+  98: ["GIẶT ỦI", "KHÔNG TRỌNG LỰC"],
+  99: ["LÀM NAIL", "SAO KIM"],
+  100: ["QUÁN NET", "TRẠM VŨ TRỤ"],
+  101: ["HOT DOG", "PHI HÀNH GIA"],
+  102: ["PRETZEL", "MẶT TRĂNG"],
+  103: ["PIZZA", "SAO HỎA"],
+  104: ["MILKSHAKE", "DẢI NGÂN HÀ"],
+  105: ["SMOOTHIE", "SAO MỘC"],
+  106: ["LEMONADE"],
+  107: ["POP-TARTS", "VŨ TRỤ"],
+  108: ["OYSTERS"],
+  109: ["HOTPOT"],
+  110: ["GRILL"],
+  111: ["RICE BOWL"],
+  112: ["WONTON SOUP"],
+  113: ["RAMEN"],
+  114: ["RICE ROLLS"],
+  115: ["STICKY RICE"],
+  116: ["STEAMED BUNS"],
+  117: ["RICE PORRIDGE"],
+  118: ["FRIED CHICKEN"],
+  119: ["PIZZA"],
+  120: ["BUBBLE TEA"],
+  121: ["TACOS"],
+  122: ["GRILLED SKEWERS"],
+  123: ["FISH & CHIPS"],
+  124: ["RICE CRACKERS"],
+  125: ["WRAPS"],
+  126: ["SPRING ROLLS"],
+  127: ["FRIED RICE"],
+  128: ["CHOW MEIN"],
+  129: ["CRAB NOODLE SOUP"],
+  130: ["CLAM CHOWDER"],
+  131: ["CHICKEN NOODLE SOUP"],
+  132: ["PORK CONGEE"],
+  133: ["RICE CAKES"],
+  134: ["TOFU PUDDING"],
+  135: ["STEAMED RICE CAKES"],
+  136: ["TAPIOCA DUMPLINGS"],
+  137: ["SAVORY MINI PANCAKES"],
+  139: ["UDON NOODLES"]
+};
+const SIGN_LINES_DRAGONBALL: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "CAPSULE CORP"],
+  63: ["GIỮ XE", "CAPSULE"],
+  65: ["CHẬM LẠI", "VÕ SĨ ĐANG LUYỆN TẬP"],
+  66: ["WiFi MIỄN PHÍ", "CAPSULE"],
+  77: ["ĐẠI SỨ QUÁN NAMEK"],
+  84: ["CẤM ĐỔ RÁC", "ĐẢO QUY LÃO"],
+  86: ["TAXI", "TÂY ĐÔ"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ZENI"],
+  88: ["CẮT TÓC", "VÕ SĨ"],
+  89: ["CƠM NẮM"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "BULMA"],
+  92: ["BÁNH MÌ", "KAME"],
+  93: ["NHÀ NGHỈ", "TÂY ĐÔ"],
+  94: ["KARAOKE", "SATAN"],
+  95: ["TẠP HÓA", "CAPSULE"],
+  96: ["THUỐC TÂY", "TIẾN SĨ BRIEF"],
+  97: ["SỬA MÁY ĐO SỨC MẠNH"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "CHI-CHI"],
+  100: ["QUÁN NET", "TÂY ĐÔ"],
+  101: ["MÌ RAMEN"],
+  102: ["CƠM NẮM"],
+  103: ["BÁNH BAO"],
+  104: ["GYOZA"],
+  105: ["TAKOYAKI"],
+  106: ["TRÀ XANH"],
+  107: ["DORAYAKI"],
+  108: ["SUSHI"],
+  109: ["LẨU"],
+  110: ["NƯỚNG BBQ"],
+  111: ["CƠM TẤM"],
+  112: ["HOÀNH THÁNH"],
+  113: ["MÌ UDON"],
+  114: ["CƠM CUỘN"],
+  115: ["XÔI"],
+  116: ["BÁNH BAO CHIÊN"],
+  117: ["CHÁO"],
+  118: ["GÀ RÁN"],
+  119: ["PIZZA"],
+  120: ["TRÀ SỮA"],
+  121: ["BÁNH TACO"],
+  122: ["XIÊN NƯỚNG"],
+  123: ["CÁ CHIÊN"],
+  124: ["BÁNH GẠO"],
+  125: ["BÁNH CUỘN"],
+  126: ["CHẢ GIÒ"],
+  127: ["CƠM CHIÊN"],
+  128: ["MÌ XÀO"],
+  129: ["MÌ CUA"],
+  130: ["SÚP NGHÊU"],
+  131: ["MÌ GÀ"],
+  132: ["CHÁO THỊT"],
+  133: ["BÁNH GẠO NẾP"],
+  134: ["ĐẬU HŨ NON"],
+  135: ["BÁNH BỘT GẠO"],
+  136: ["BÁNH BỘT NĂNG"],
+  137: ["BÁNH XÈO"],
+  139: ["MÌ SOBA"]
+};
+const SIGN_LINES_NARUTO: Record<number, string[]> = {
+  49: ["ĐANG XÂY", "TƯỢNG HOKAGE"],
+  63: ["GIỮ XE", "ẾCH MYOBOKU"],
+  65: ["CHẬM LẠI", "NINJA ĐANG LUYỆN TẬP"],
+  66: ["WiFi MIỄN PHÍ", "LÀNG LÁ"],
+  77: ["ĐẠI SỨ QUÁN LÀNG CÁT"],
+  84: ["CẤM ĐỔ RÁC", "RỪNG CHẾT"],
+  86: ["TAXI", "LÀNG LÁ"],
+  87: ["XỔ SỐ", "GIẢI MÌ ICHIRAKU"],
+  88: ["CẮT TÓC", "NARUTO"],
+  89: ["MÌ RAMEN ICHIRAKU"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "LÀNG LÁ"],
+  92: ["BÁNH DANGO"],
+  93: ["NHÀ NGHỈ", "ĐẤT SÓNG"],
+  94: ["KARAOKE", "LÀNG MÂY"],
+  95: ["TẠP HÓA", "LÀNG CÁT"],
+  96: ["THUỐC", "BÀ TSUNADE"],
+  97: ["SỬA KUNAI", "LÀNG LÁ"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "LÀNG SƯƠNG MÙ"],
+  100: ["QUÁN NET", "AKATSUKI"],
+  101: ["MÌ RAMEN"],
+  102: ["MÌ UDON"],
+  103: ["BÁNH DANGO"],
+  104: ["THỊT NƯỚNG"],
+  105: ["CƠM NẮM ONIGIRI"],
+  106: ["TRÀ XANH"],
+  107: ["BÁNH MÌ"],
+  108: ["SUSHI"],
+  109: ["LẨU"],
+  110: ["NƯỚNG"],
+  111: ["CƠM"],
+  112: ["MÌ SOBA"],
+  113: ["MÌ RAMEN TÔM"],
+  114: ["CƠM CUỘN"],
+  115: ["BÁNH NẾP"],
+  116: ["BÁNH BAO"],
+  117: ["CHÁO"],
+  118: ["GÀ RÁN"],
+  119: ["PIZZA"],
+  120: ["TRÀ SỮA"],
+  121: ["XIÊN NƯỚNG"],
+  122: ["CÁ NƯỚNG"],
+  123: ["KHOAI TÂY CHIÊN"],
+  124: ["BÁNH GẠO"],
+  125: ["BÁNH CUỘN"],
+  126: ["CHẢ GIÒ"],
+  127: ["CƠM RANG"],
+  128: ["MÌ XÀO"],
+  129: ["MÌ CUA"],
+  130: ["SÚP NGHÊU"],
+  131: ["MÌ GÀ"],
+  132: ["CHÁO THỊT"],
+  133: ["BÁNH NẾP"],
+  134: ["ĐẬU HŨ"],
+  135: ["BÁNH HẤP"],
+  136: ["BÁNH BAO NHÂN"],
+  137: ["BÁNH RÁN"],
+  139: ["MÌ UDON BÒ"]
+};
+const SIGN_LINES_HARRYPOTTER: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "HẺM XÉO"],
+  63: ["GIỮ CHỔI", "HOGWARTS"],
+  65: ["CHẬM LẠI", "PHÙ THỦY TẬP BAY"],
+  66: ["BỘT FLOO MIỄN PHÍ", "LÒ SƯỞI CÔNG CỘNG"],
+  77: ["ĐẠI SỨ QUÁN", "BEAUXBATONS"],
+  84: ["CẤM ĐỔ RÁC", "ĐỘC DƯỢC"],
+  86: ["XE NGỰA", "HOGSMEADE"],
+  87: ["XỔ SỐ", "GIẢI 1000 GALLEON"],
+  88: ["CẮT TÓC", "PHÙ THỦY"],
+  89: ["BIA BƠ"],
+  90: ["NƯỚC BÍ NGÔ"],
+  91: ["ẾCH SÔ-CÔ-LA"],
+  92: ["KẸO PHÉP THUẬT", "HONEYDUKES"],
+  93: ["NHÀ NGHỈ", "CÁI VẠC LỦNG"],
+  94: ["ĐÙA PHÉP", "WEASLEY"],
+  95: ["TẠP HÓA", "HẺM XÉO"],
+  96: ["THUỐC PHÉP", "ST MUNGO"],
+  97: ["SỬA ĐŨA PHÉP", "OLLIVANDERS"],
+  98: ["GIẶT ỦI", "GIA TINH"],
+  99: ["LÀM MÓNG", "HOGSMEADE"],
+  100: ["QUÁN CÚ", "HOGSMEADE"],
+  101: ["BÁNH BÍ NGÔ"],
+  102: ["ẾCH SÔ-CÔ-LA"],
+  103: ["KẸO ĐẬU ĐỦ VỊ", "BERTIE BOTTS"],
+  104: ["BÁNH VẠC"],
+  105: ["BÁNH TREACLE"],
+  106: ["BIA BƠ"],
+  107: ["NƯỚC BÍ NGÔ"],
+  108: ["ĐŨA CAM THẢO"],
+  109: ["KẸO CHUA NỔ"],
+  110: ["KẸO GIÁN"],
+  111: ["ONG NỔ"],
+  112: ["CÓC BẠC HÀ"],
+  113: ["CHUỘT BĂNG"],
+  114: ["KẸO CAO SU DROOBLE"],
+  115: ["BÁNH NỔ"],
+  116: ["BÚT LÔNG ĐƯỜNG"],
+  117: ["SÊN THẠCH"],
+  118: ["BÁNH NGỌT HONEYDUKES"],
+  119: ["BÁNH MÌ PHÉP THUẬT"],
+  120: ["TRÀ BÍ NGÔ"],
+  121: ["BÁNH QUY GỪNG"],
+  122: ["KẸO DẺO PHÉP THUẬT"],
+  123: ["FISH & CHIPS", "HOGSMEADE"],
+  124: ["BÁNH NƯỚNG HOGWARTS"],
+  125: ["BÁNH CUỘN PHÉP THUẬT"],
+  126: ["BÁNH MÌ KẸP", "CÁI VẠC LỦNG"],
+  127: ["CƠM CHIÊN PHÉP THUẬT"],
+  128: ["MÌ PHÉP THUẬT"],
+  129: ["SÚP BÍ NGÔ"],
+  130: ["SÚP HÀNH PHÉP THUẬT"],
+  131: ["SÚP GÀ", "BỆNH XÁ"],
+  132: ["CHÁO YẾN", "MẠCH HOGWARTS"],
+  133: ["BÁNH GẠO PHÉP THUẬT"],
+  134: ["PUDDING PHÉP THUẬT"],
+  135: ["BÁNH HẤP", "HOGWARTS"],
+  136: ["BÁNH BAO PHÉP THUẬT"],
+  137: ["BÁNH RÁN PHÉP THUẬT"],
+  139: ["MÌ UDON", "HOGSMEADE"]
+};
+const SIGN_LINES_STARWARS: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "DEATH STAR"],
+  63: ["GIỮ TÀU", "MOS EISLEY"],
+  65: ["CHẬM LẠI", "PODRACER TẬP LÁI"],
+  66: ["PIN DROID MIỄN PHÍ", "TRẠM SẠC CÔNG CỘNG"],
+  77: ["ĐẠI SỨ QUÁN NABOO"],
+  84: ["CẤM ĐỔ RÁC", "PHẾ LIỆU TÀU"],
+  86: ["XE CÁT", "TATOOINE"],
+  87: ["XỔ SỐ", "GIẢI 1000 CREDIT"],
+  88: ["CẮT TÓC", "DROID"],
+  89: ["SỮA XANH BLUE MILK"],
+  90: ["NƯỚC JURI JUICE"],
+  91: ["BÁNH WOOKIEE COOKIE"],
+  92: ["ĐỒ CHƠI DROID", "MOS ESPA"],
+  93: ["NHÀ NGHỈ", "CANTINA"],
+  94: ["VŨ KHÍ", "BLASTER"],
+  95: ["TẠP HÓA", "MOS EISLEY"],
+  96: ["THUỐC", "BACTA"],
+  97: ["SỬA LIGHTSABER", "JEDI TEMPLE"],
+  98: ["GIẶT ỦI", "DROID"],
+  99: ["LÀM MÓNG", "CORUSCANT"],
+  100: ["QUÁN DROID", "TATOOINE"],
+  101: ["SỮA XANH BLUE MILK"],
+  102: ["SỮA XANH LÁ", "GREEN MILK"],
+  103: ["BÍT TẾT BANTHA"],
+  104: ["THỊT NERF NƯỚNG"],
+  105: ["TRÁI MEILOORUN"],
+  106: ["TRÁI JOGAN"],
+  107: ["BÁNH PORG NƯỚNG"],
+  108: ["SÚP NERF"],
+  109: ["BÁNH MÌ TATOOINE"],
+  110: ["BÁNH QUY WOOKIEE"],
+  111: ["KẸO JAWAS"],
+  112: ["NƯỚC JURI JUICE"],
+  113: ["TRÀ DAGOBAH"],
+  114: ["CÀ PHÊ CORUSCANT"],
+  115: ["BÁNH NƯỚNG NABOO"],
+  116: ["BÁNH GẠO ENDOR"],
+  117: ["SÚP CÁ GUNGAN"],
+  118: ["BÁNH KẸP MOS EISLEY"],
+  119: ["MÌ HOTH"],
+  120: ["CHÁO YẾN MẠCH JEDI"],
+  121: ["BÁNH NGỌT THEED"],
+  122: ["KẸO DẺO TATOOINE"],
+  123: ["CÁ NƯỚNG AHCH-TO"],
+  124: ["BÁNH NƯỚNG", "CLOUD CITY"],
+  125: ["BÁNH CUỘN CORUSCANT"],
+  126: ["BÁNH MÌ KẸP", "CANTINA"],
+  127: ["CƠM CHIÊN TATOOINE"],
+  128: ["MÌ SCARIF"],
+  129: ["SÚP BÍ NABOO"],
+  130: ["SÚP HÀNH DAGOBAH"],
+  131: ["SÚP GÀ", "BỆNH XÁ BACTA"],
+  132: ["CHÁO YẾN MẠCH HOTH"],
+  133: ["BÁNH GẠO KASHYYYK"],
+  134: ["PUDDING BLUE MILK"],
+  135: ["BÁNH HẤP", "ENDOR"],
+  136: ["BÁNH BAO NABOO"],
+  137: ["BÁNH RÁN JAKKU"],
+  139: ["MÌ UDON", "CORUSCANT"]
+};
+const SIGN_LINES_DC: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "WAYNE TOWER"],
+  63: ["GIỮ XE", "WAYNE"],
+  65: ["CHẬM LẠI", "BATMAN ĐANG LÀM VIỆC"],
+  66: ["WIFI MIỄN PHÍ", "WAYNE"],
+  77: ["ĐẠI SỨ QUÁN", "THEMYSCIRA"],
+  84: ["CẤM ĐỔ RÁC", "GOTHAM"],
+  86: ["TAXI", "GOTHAM CITY"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐÔ"],
+  88: ["CẮT TÓC", "SIÊU ANH HÙNG"],
+  89: ["HOT DOG", "GOTHAM"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÀ PHÊ", "DAILY PLANET"],
+  92: ["SANDWICH", "WAYNE"],
+  93: ["NHÀ NGHỈ", "BLÜDHAVEN"],
+  94: ["KARAOKE", "TITANS"],
+  95: ["TẠP HÓA", "S.T.A.R. LABS"],
+  96: ["THUỐC TÂY", "DR. FATE"],
+  97: ["SỬA ĐIỆN THOẠI", "LEXCORP"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "THEMYSCIRA"],
+  100: ["QUÁN NET", "WATCHTOWER"],
+  101: ["HOT DOG", "AMUSEMENT MILE"],
+  102: ["PRETZEL", "GOTHAM"],
+  103: ["PIZZA", "FLASH"],
+  104: ["MILKSHAKE", "WAYNE"],
+  105: ["SMOOTHIE", "SUPERMAN"],
+  106: ["LEMONADE"],
+  107: ["POP-TARTS", "BATMAN"],
+  108: ["OYSTERS"],
+  109: ["HOTPOT"],
+  110: ["GRILL"],
+  111: ["RICE BOWL"],
+  112: ["WONTON SOUP"],
+  113: ["RAMEN"],
+  114: ["RICE ROLLS"],
+  115: ["STICKY RICE"],
+  116: ["STEAMED BUNS"],
+  117: ["RICE PORRIDGE"],
+  118: ["FRIED CHICKEN"],
+  119: ["PIZZA"],
+  120: ["BUBBLE TEA"],
+  121: ["TACOS"],
+  122: ["GRILLED SKEWERS"],
+  123: ["FISH & CHIPS"],
+  124: ["RICE CRACKERS"],
+  125: ["WRAPS"],
+  126: ["SPRING ROLLS"],
+  127: ["FRIED RICE"],
+  128: ["CHOW MEIN"],
+  129: ["CRAB NOODLE SOUP"],
+  130: ["CLAM CHOWDER"],
+  131: ["CHICKEN NOODLE SOUP"],
+  132: ["PORK CONGEE"],
+  133: ["RICE CAKES"],
+  134: ["TOFU PUDDING"],
+  135: ["STEAMED RICE CAKES"],
+  136: ["TAPIOCA DUMPLINGS"],
+  137: ["SAVORY MINI PANCAKES"],
+  139: ["UDON NOODLES"]
+};
+const SIGN_LINES_GENSHIN: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "QUỲNH ĐÀI NGỌC"],
+  63: ["GIỮ XE NGỰA", "MONDSTADT"],
+  65: ["CHẬM LẠI", "SEELIE ĐANG BAY"],
+  66: ["WIFI MIỄN PHÍ", "QUÁN RƯỢU"],
+  77: ["ĐẠI SỨ QUÁN", "SNEZHNAYA"],
+  84: ["CẤM ĐỔ RÁC", "HỒ CIDER"],
+  86: ["XE NGỰA", "MONDSTADT"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU MORA"],
+  88: ["CẮT TÓC", "INAZUMA"],
+  89: ["CÁ NƯỚNG MONDSTADT"],
+  90: ["GÀ NGỌT MADAME"],
+  91: ["TRỨNG CHIÊN TEYVAT"],
+  92: ["CANH CỦ CẢI"],
+  93: ["THỊT MORA"],
+  94: ["MÓN NGON TIÊN NHÂN"],
+  95: ["BÁNH NGỌC"],
+  96: ["TÔM VÀNG"],
+  97: ["GÀ CAY TUYỆT VÂN"],
+  98: ["ĐẬU HŨ HẠNH NHÂN"],
+  99: ["BÁNH HOA SEN"],
+  100: ["BÁNH MOCHI ANH ĐÀO"],
+  101: ["DANGO BA MÀU"],
+  102: ["CƠM NẮM ONIGIRI"],
+  103: ["MÌ UDON"],
+  104: ["CƠM HÒA BÌNH"],
+  105: ["BÁNH BAO HẤP"],
+  106: ["SÚP NẤM"],
+  107: ["XIÊN THỊT NƯỚNG"],
+  108: ["TÔM XÀO"],
+  109: ["BÁNH MÌ MONDSTADT"],
+  110: ["SÚP GÀ NẤM"],
+  111: ["MÌ RAMEN INAZUMA"],
+  112: ["SASHIMI"],
+  113: ["MÌ LẠNH SOBA"],
+  114: ["CƠM LƯƠN NƯỚNG"],
+  115: ["SÚP BÍ NGÔ"],
+  116: ["THỊT HẦM"],
+  117: ["CÁ HỒI NƯỚNG"],
+  118: ["SALAD RAU"],
+  119: ["PIZZA NẤM"],
+  120: ["BÁNH PANCAKE"],
+  121: ["KEM DÂU"],
+  122: ["NƯỚC CHANH"],
+  123: ["TRÀ ĐÁ"],
+  124: ["BÁNH FLAN"],
+  125: ["MÌ SỢI"],
+  126: ["CƠM GÀ"],
+  127: ["CHÁO GÀ"],
+  128: ["SÚP CÀ CHUA"],
+  129: ["TRỨNG ỐP LA"],
+  130: ["THỊT NƯỚNG"],
+  131: ["CÁ CHIÊN"],
+  132: ["BÁNH TART TRỨNG"],
+  133: ["SÔ CÔ LA NÓNG"],
+  134: ["TRÀ HOA SEN"],
+  135: ["CÀ PHÊ SUMERU"],
+  136: ["SÚP HÀNH", "TÂY FONTAINE"],
+  137: ["BÁNH NGỌT FONTAINE"],
+  139: ["RƯỢU VANG", "BỒ CÔNG ANH"]
+};
+const SIGN_LINES_MINECRAFT: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "LÂU ĐÀI"],
+  63: ["GIỮ NGỰA", "CHUỒNG NGỰA"],
+  65: ["CHẬM LẠI", "CREEPER ĐANG LÀM VIỆC"],
+  66: ["WIFI MIỄN PHÍ", "THƯ VIỆN"],
+  77: ["ĐẠI SỨ QUÁN NETHER"],
+  84: ["CẤM ĐỔ RÁC", "DUNG NHAM"],
+  86: ["XE NGỰA", "LÀNG"],
+  87: ["XỔ SỐ", "GIẢI KIM CƯƠNG"],
+  88: ["CẮT TÓC", "THỢ RÈN"],
+  89: ["BÁNH BÍ NGÔ"],
+  90: ["THỊT NƯỚNG"],
+  91: ["BÁNH MÌ"],
+  92: ["TÁO VÀNG"],
+  93: ["QUÁN RƯỢU", "PHÙ THỦY"],
+  94: ["KARAOKE", "DÂN LÀNG"],
+  95: ["TẠP HÓA", "THỢ MỎ"],
+  96: ["THUỐC", "PHÙ THỦY"],
+  97: ["SỬA KIẾM", "THỢ RÈN"],
+  98: ["GIẶT ỦI", "DÂN LÀNG"],
+  99: ["LÀM ĐẸP", "PHÙ THỦY"],
+  100: ["QUÁN NET", "REDSTONE"],
+  101: ["BÁNH BÍ NGÔ"],
+  102: ["THỊT BÒ NƯỚNG"],
+  103: ["THỊT LỢN NƯỚNG"],
+  104: ["GÀ NƯỚNG"],
+  105: ["CÁ NƯỚNG"],
+  106: ["KHOAI TÂY NƯỚNG"],
+  107: ["CÀ RỐT VÀNG"],
+  108: ["TÁO VÀNG"],
+  109: ["BÁNH MÌ"],
+  110: ["BÁNH NGỌT"],
+  111: ["SÚP NẤM"],
+  112: ["SÚP CỦ DỀN"],
+  113: ["THỊT CỪU NƯỚNG"],
+  114: ["THỊT THỎ NƯỚNG"],
+  115: ["CÁ HỒI NƯỚNG"],
+  116: ["BÁNH QUY"],
+  117: ["DƯA HẤU"],
+  118: ["BÍ NGÔ"],
+  119: ["KHOAI TÂY ĐỘC"],
+  120: ["THỊT THỐI"],
+  121: ["MẮT NHỆN"],
+  122: ["SỮA"],
+  123: ["MẬT ONG"],
+  124: ["BÁNH KEM"],
+  125: ["TÁO"],
+  126: ["CÀ RỐT"],
+  127: ["KHOAI TÂY"],
+  128: ["CỦ DỀN"],
+  129: ["HẠT BÍ NGÔ"],
+  130: ["HẠT DƯA"],
+  131: ["ĐƯỜNG"],
+  132: ["BỘT MÌ"],
+  133: ["TRỨNG"],
+  134: ["NƯỚC"],
+  135: ["RƯỢU PHÙ THỦY"],
+  136: ["THỊT GÀ SỐNG"],
+  137: ["CÁ SỐNG"],
+  139: ["SÚP THỎ"]
+};
+const SIGN_LINES_PANDORA: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "NHÀ CÂY"],
+  63: ["GIỮ IKRAN", "CHUỒNG IKRAN"],
+  65: ["CHẬM LẠI", "IKRAN ĐANG BAY"],
+  66: ["WIFI MIỄN PHÍ", "CỔNG ĐỊA NGỤC"],
+  77: ["ĐẠI SỨ QUÁN NA'VI"],
+  84: ["CẤM ĐỔ RÁC", "BIỂN PANDORA"],
+  86: ["XE NGỰA", "LÀNG NA'VI"],
+  87: ["XỔ SỐ", "GIẢI UNOBTANIUM"],
+  88: ["CẮT TÓC", "THỢ NA'VI"],
+  89: ["QUẢ HOMETREE"],
+  90: ["NẤM PHÁT SÁNG NƯỚNG"],
+  91: ["BÁNH RỄ CÂY"],
+  92: ["TRÁI CÂY", "RỪNG PANDORA"],
+  93: ["QUÁN RƯỢU", "NA'VI"],
+  94: ["KARAOKE", "LÀNG OMATICAYA"],
+  95: ["TẠP HÓA", "TRẠM RDA"],
+  96: ["THUỐC", "THẦY THUỐC NA'VI"],
+  97: ["SỬA CUNG", "THỢ NA'VI"],
+  98: ["GIẶT ỦI", "LÀNG NA'VI"],
+  99: ["LÀM ĐẸP", "NA'VI"],
+  100: ["QUÁN NET", "TRẠM RDA"],
+  101: ["QUẢ HOMETREE"],
+  102: ["NẤM PHÁT SÁNG NƯỚNG"],
+  103: ["THỊT HEXAPEDE NƯỚNG"],
+  104: ["CÁ PANDORA NƯỚNG"],
+  105: ["SÚP NẤM PHÁT SÁNG"],
+  106: ["BÁNH RỄ CÂY"],
+  107: ["TRÁI CÂY", "RỪNG PANDORA"],
+  108: ["QUẢ PHÁT SÁNG"],
+  109: ["BÁNH MÌ RỄ CÂY"],
+  110: ["BÁNH NGỌT TRÁI CÂY"],
+  111: ["SÚP RỄ CÂY"],
+  112: ["SÚP LÁ RỪNG"],
+  113: ["THỊT STURM", "BEEST NƯỚNG"],
+  114: ["THỊT", "TETRAPTERON NƯỚNG"],
+  115: ["CÁ SAN HÔ NƯỚNG"],
+  116: ["BÁNH QUY RỄ CÂY"],
+  117: ["DƯA RỪNG PANDORA"],
+  118: ["BÍ RỪNG PANDORA"],
+  119: ["NẤM ĐỘC RỪNG"],
+  120: ["QUẢ ĐỘC RỪNG"],
+  121: ["HẠT PHÁT SÁNG"],
+  122: ["SỮA HEXAPEDE"],
+  123: ["MẬT ONG RỪNG PANDORA"],
+  124: ["BÁNH KEM TRÁI CÂY"],
+  125: ["QUẢ RỪNG"],
+  126: ["RỄ CÂY NƯỚNG"],
+  127: ["KHOAI RỪNG"],
+  128: ["CỦ RỪNG"],
+  129: ["HẠT HOMETREE"],
+  130: ["HẠT DƯA RỪNG"],
+  131: ["ĐƯỜNG RỄ CÂY"],
+  132: ["BỘT RỄ CÂY"],
+  133: ["TRỨNG CHIM RỪNG"],
+  134: ["NƯỚC SUỐI PHÁT SÁNG"],
+  135: ["RƯỢU TRÁI CÂY RỪNG"],
+  136: ["THỊT HEXAPEDE SỐNG"],
+  137: ["CÁ SỐNG"],
+  139: ["SÚP CÁ SAN HÔ"]
+};
+const SIGN_LINES_AOT: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "TƯỜNG MARIA"],
+  63: ["GIỮ NGỰA", "TRINH SÁT"],
+  65: ["CHẬM LẠI", "TITAN ĐANG ĐI"],
+  66: ["WIFI MIỄN PHÍ", "QUÁN RƯỢU"],
+  77: ["ĐẠI SỨ QUÁN", "MARLEY"],
+  84: ["CẤM ĐỔ RÁC", "TƯỜNG MARIA"],
+  86: ["XE NGỰA", "SHIGANSHINA"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU"],
+  88: ["CẮT TÓC", "TRINH SÁT"],
+  89: ["BÁNH MÌ", "SHIGANSHINA"],
+  90: ["THỊT NƯỚNG", "TROST"],
+  91: ["SÚP KHOAI", "TÂY"],
+  92: ["TRÀ ĐÁ"],
+  93: ["CÀ PHÊ", "MITRAS"],
+  94: ["BÁNH NGỌT", "STOHESS"],
+  95: ["THỊT HẦM"],
+  96: ["BIA", "LIBERIO"],
+  97: ["RƯỢU VANG", "MARLEY"],
+  98: ["BÁNH BAO", "LIBERIO"],
+  99: ["MÌ", "MARLEY"],
+  100: ["CÁ NƯỚNG", "CẢNG"],
+  101: ["HOT DOG", "LIBERIO"],
+  102: ["PIZZA", "MARLEY"],
+  103: ["SANDWICH", "TRINH SÁT"],
+  104: ["KEM", "MITRAS"],
+  105: ["BÁNH QUY"],
+  106: ["TRÀ THẢO MỘC"],
+  107: ["NƯỚC ÉP"],
+  108: ["BÁNH MÌ", "KẸP THỊT"],
+  109: ["SÚP CÀ CHUA"],
+  110: ["CƠM CHIÊN"],
+  111: ["MÌ Ý"],
+  112: ["BÁNH BAO", "CHIÊN"],
+  113: ["KHOAI TÂY", "CHIÊN"],
+  114: ["GÀ RÁN"],
+  115: ["BÁNH NGỌT", "PHÁP"],
+  116: ["TRÀ SỮA"],
+  117: ["CÀ PHÊ ĐEN"],
+  118: ["NƯỚC CHANH"],
+  119: ["BÁNH MÌ", "BƠ TỎI"],
+  120: ["SÚP BÍ ĐỎ"],
+  121: ["BÁNH PUDDING"],
+  122: ["KẸO"],
+  123: ["HẠT DẺ RANG"],
+  124: ["BÁNH MÌ", "NƯỚNG"],
+  125: ["SỮA TƯƠI"],
+  126: ["NƯỚC NGỌT"],
+  127: ["BÁNH KẾP"],
+  128: ["TRỨNG CHIÊN"],
+  129: ["THỊT XÔNG", "KHÓI"],
+  130: ["BÁNH MÌ PHÁP"],
+  131: ["SÚP NẤM"],
+  132: ["BÁNH TART"],
+  133: ["KEM SOCOLA"],
+  134: ["NƯỚC CAM"],
+  135: ["BÁNH QUY BƠ"],
+  136: ["SÚP GÀ"],
+  137: ["BÁNH MÌ", "SANDWICH"],
+  139: ["MÌ UDON", "MARLEY"]
+};
+const SIGN_LINES_ONEPUNCHMAN: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "THÀNH PHỐ Z"],
+  63: ["GIỮ XE", "HIỆP HỘI"],
+  65: ["CHẬM LẠI", "QUÁI VẬT ĐANG ĐI"],
+  66: ["WIFI MIỄN PHÍ", "QUÁN MÌ"],
+  77: ["CHI NHÁNH", "HIỆP HỘI"],
+  84: ["CẤM ĐỔ RÁC", "THÀNH PHỐ Z"],
+  86: ["XE BUÝT", "THÀNH PHỐ A"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU"],
+  88: ["CẮT TÓC", "ANH HÙNG"],
+  89: ["MÌ GÓI", "SAITAMA"],
+  90: ["THỊT NƯỚNG", "THÀNH PHỐ Z"],
+  91: ["SÚP KHOAI", "TÂY"],
+  92: ["TRÀ ĐÁ"],
+  93: ["CÀ PHÊ", "THÀNH PHỐ A"],
+  94: ["BÁNH NGỌT", "SIÊU THỊ"],
+  95: ["CƠM TRỨNG"],
+  96: ["BIA", "QUÁN MÌ"],
+  97: ["RƯỢU SAKE"],
+  98: ["BÁNH BAO", "CHỢ Z"],
+  99: ["MÌ RAMEN"],
+  100: ["CÁ NƯỚNG", "CẢNG J"],
+  101: ["HOT DOG", "THÀNH PHỐ A"],
+  102: ["PIZZA", "HIỆP HỘI"],
+  103: ["SANDWICH", "ANH HÙNG"],
+  104: ["KEM", "THÀNH PHỐ A"],
+  105: ["BÁNH QUY"],
+  106: ["TRÀ THẢO MỘC"],
+  107: ["NƯỚC ÉP"],
+  108: ["BÁNH MÌ", "KẸP THỊT"],
+  109: ["SÚP CÀ CHUA"],
+  110: ["CƠM CHIÊN"],
+  111: ["MÌ Ý"],
+  112: ["BÁNH BAO", "CHIÊN"],
+  113: ["KHOAI TÂY", "CHIÊN"],
+  114: ["GÀ RÁN"],
+  115: ["BÁNH NGỌT", "PHÁP"],
+  116: ["TRÀ SỮA"],
+  117: ["CÀ PHÊ ĐEN"],
+  118: ["NƯỚC CHANH"],
+  119: ["BÁNH MÌ", "BƠ TỎI"],
+  120: ["SÚP BÍ ĐỎ"],
+  121: ["BÁNH PUDDING"],
+  122: ["KẸO"],
+  123: ["HẠT DẺ RANG"],
+  124: ["BÁNH MÌ", "NƯỚNG"],
+  125: ["SỮA TƯƠI"],
+  126: ["NƯỚC NGỌT"],
+  127: ["BÁNH KẾP"],
+  128: ["TRỨNG CHIÊN"],
+  129: ["THỊT XÔNG", "KHÓI"],
+  130: ["BÁNH MÌ PHÁP"],
+  131: ["SÚP NẤM"],
+  132: ["BÁNH TART"],
+  133: ["KEM SOCOLA"],
+  134: ["NƯỚC CAM"],
+  135: ["BÁNH QUY BƠ"],
+  136: ["SÚP GÀ"],
+  137: ["BÁNH MÌ", "SANDWICH"],
+  139: ["MÌ UDON", "SIÊU THỊ Z"]
+};
+const SIGN_LINES_ALICE: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "LÂU ĐÀI ĐỎ"],
+  63: ["GIỮ XE NGỰA", "TIỆC TRÀ"],
+  65: ["CHẬM LẠI", "MÈO CHESHIRE ĐANG NGỦ"],
+  66: ["WIFI MIỄN PHÍ", "QUÁN TRÀ"],
+  77: ["ĐẠI SỨ QUÁN NỮ", "HOÀNG TRẮNG"],
+  84: ["CẤM ĐỔ RÁC", "HỒ NƯỚC MẮT"],
+  86: ["XE NGỰA", "HANG THỎ"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU"],
+  88: ["CẮT TÓC", "NỮ HOÀNG ĐỎ"],
+  89: ["BÁNH", "UỐNG TÔI"],
+  90: ["BÁNH ĂN TÔI"],
+  91: ["TRÀ CHIỀU"],
+  92: ["BÁNH QUY TRÀ"],
+  93: ["MỨT CAM"],
+  94: ["BÁNH MÌ BƠ"],
+  95: ["TRÀ BẠC HÀ"],
+  96: ["BÁNH NGỌT", "HOA HỒNG"],
+  97: ["KẸO HÌNH", "TRÁI TIM"],
+  98: ["BÁNH PUDDING"],
+  99: ["NƯỚC CHANH"],
+  100: ["BÁNH MÌ", "NƯỚNG"],
+  101: ["BÁNH", "TART DÂU"],
+  102: ["BÁNH KEM TRÀ"],
+  103: ["TRÀ HOA CÚC"],
+  104: ["BÁNH QUY BƠ"],
+  105: ["MỨT DÂU"],
+  106: ["BÁNH MÌ PHÁP"],
+  107: ["SÚP NẤM"],
+  108: ["TRÀ SỮA"],
+  109: ["BÁNH NGỌT"],
+  110: ["KẸO BẠC HÀ"],
+  111: ["BÁNH PUDDING", "VANI"],
+  112: ["NƯỚC CAM"],
+  113: ["BÁNH KẾP"],
+  114: ["TRỨNG CHIÊN"],
+  115: ["THỊT XÔNG", "KHÓI"],
+  116: ["BÁNH MÌ KẸP"],
+  117: ["SÚP CÀ CHUA"],
+  118: ["CƠM CHIÊN"],
+  119: ["MÌ Ý"],
+  120: ["BÁNH BAO"],
+  121: ["KHOAI TÂY", "CHIÊN"],
+  122: ["GÀ RÁN"],
+  123: ["BÁNH NGỌT", "PHÁP"],
+  124: ["TRÀ ĐÀO"],
+  125: ["CÀ PHÊ"],
+  126: ["NƯỚC ÉP"],
+  127: ["BÁNH MÌ", "BƠ TỎI"],
+  128: ["SÚP BÍ ĐỎ"],
+  129: ["BÁNH PUDDING", "SOCOLA"],
+  130: ["KẸO DẺO"],
+  131: ["HẠT DẺ RANG"],
+  132: ["BÁNH MÌ", "NƯỚNG BƠ"],
+  133: ["SỮA TƯƠI"],
+  134: ["NƯỚC NGỌT"],
+  135: ["BÁNH KẾP", "MẬT ONG"],
+  136: ["TRỨNG ỐP LA"],
+  137: ["BÁNH TART", "CHANH"],
+  139: ["MÌ UDON", "TIỆC TRÀ"]
+};
+const SIGN_LINES_HTTYD: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "ĐẤU TRƯỜNG RỒNG"],
+  63: ["GIỮ XE", "BERK"],
+  65: ["CHẬM LẠI", "RỒNG ĐANG BAY"],
+  66: ["WIFI MIỄN PHÍ", "ĐẠI SẢNH"],
+  77: ["ĐẠI SỨ", "QUÁN BERK"],
+  84: ["CẤM ĐỔ RÁC", "VẢY RỒNG"],
+  86: ["TAXI", "BERK"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU XU"],
+  88: ["CẮT TÓC", "VIKING"],
+  89: ["THỊT NƯỚNG", "VIKING"],
+  90: ["TRÀ ĐÁ"],
+  91: ["CÁ NƯỚNG", "BERK"],
+  92: ["SÚP CÁ", "VIKING"],
+  93: ["NHÀ NGHỈ", "BERK"],
+  94: ["QUÁN RƯỢU", "VIKING"],
+  95: ["TẠP HÓA", "GOBBER"],
+  96: ["THUỐC", "VALKA"],
+  97: ["SỬA VŨ KHÍ", "LÒ RÈN"],
+  98: ["GIẶT ỦI", "BERK"],
+  99: ["LÀM TÓC", "VIKING"],
+  100: ["QUÁN TRÀ", "BERK"],
+  101: ["THỊT CỪU", "NƯỚNG"],
+  102: ["CÁ HỒI NƯỚNG"],
+  103: ["BÁNH MÌ ĐEN"],
+  104: ["SÚP CÁ HỒI"],
+  105: ["THỊT HEO", "QUAY"],
+  106: ["GÀ NƯỚNG", "MẬT ONG"],
+  107: ["BÁNH YẾN", "MẠCH"],
+  108: ["PHÔ MAI", "VIKING"],
+  109: ["TRỨNG CHIÊN"],
+  110: ["XÚC XÍCH", "NƯỚNG"],
+  111: ["KHOAI TÂY", "NƯỚNG"],
+  112: ["CÁ TUYẾT", "CHIÊN"],
+  113: ["TÔM NƯỚNG"],
+  114: ["MỰC NƯỚNG"],
+  115: ["SÒ ĐIỆP", "NƯỚNG"],
+  116: ["CANH RAU CỦ"],
+  117: ["BÁNH TÁO"],
+  118: ["MẬT ONG BERK"],
+  119: ["BIA VIKING"],
+  120: ["RƯỢU MẬT ONG"],
+  121: ["THỊT BÒ HẦM"],
+  122: ["CÁ MÒI NƯỚNG"],
+  123: ["BÁNH QUẾ"],
+  124: ["SỮA DÊ"],
+  125: ["BƠ VIKING"],
+  126: ["THỊT NAI", "NƯỚNG"],
+  127: ["CANH NẤM"],
+  128: ["BÁNH HẠNH", "NHÂN"],
+  129: ["TRÁI CÂY", "RỪNG"],
+  130: ["HẠT DẺ NƯỚNG"],
+  131: ["BÁNH GỪNG"],
+  132: ["THỊT GÀ HẦM"],
+  133: ["CÁ CHIÊN", "GIÒN"],
+  134: ["SÚP BÍ ĐỎ"],
+  135: ["BÁNH MÌ", "BƠ TỎI"],
+  136: ["TRÀ THẢO MỘC"],
+  137: ["NƯỚC ÉP TÁO"],
+  139: ["MÌ SỢI", "VIKING"]
+};
+const SIGN_LINES_MARIO: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "LÂU ĐÀI PEACH"],
+  63: ["GIỮ XE", "MARIO KART"],
+  65: ["CHẬM LẠI", "GOOMBA ĐANG QUA ĐƯỜNG"],
+  66: ["WIFI MIỄN PHÍ", "TOAD TOWN"],
+  77: ["ĐẠI SỨ QUÁN", "VƯƠNG QUỐC NẤM"],
+  84: ["CẤM ĐỔ RÁC", "VƯƠNG QUỐC NẤM"],
+  86: ["TAXI", "TOAD TOWN"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU XU"],
+  88: ["CẮT TÓC", "MARIO"],
+  89: ["BÁNH NẤM", "1-UP"],
+  90: ["NƯỚC TĂNG LỰC", "MARIO"],
+  91: ["CÀ PHÊ", "TOAD TOWN"],
+  92: ["SANDWICH", "MARIO"],
+  93: ["NHÀ NGHỈ", "DELFINO"],
+  94: ["KARAOKE", "NEW DONK"],
+  95: ["TẠP HÓA", "TOAD"],
+  96: ["THUỐC", "DR. MARIO"],
+  97: ["SỬA ỐNG NƯỚC", "MARIO BROS"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "PEACH"],
+  100: ["QUÁN NET", "MARIO KART"],
+  101: ["PIZZA NẤM"],
+  102: ["PRETZEL", "TOAD"],
+  103: ["PIZZA", "MARIO"],
+  104: ["MILKSHAKE", "PEACH"],
+  105: ["SMOOTHIE", "YOSHI"],
+  106: ["LEMONADE"],
+  107: ["KẸO SAO"],
+  108: ["SÒ ĐIỆP"],
+  109: ["LẨU NẤM"],
+  110: ["NƯỚNG", "LUNCHEON"],
+  111: ["CƠM NẤM"],
+  112: ["SÚP NẤM"],
+  113: ["MÌ Ý", "MARIO"],
+  114: ["BÁNH CUỐN"],
+  115: ["XÔI NẤM"],
+  116: ["BÁNH BAO NẤM"],
+  117: ["CHÁO NẤM"],
+  118: ["GÀ RÁN"],
+  119: ["PIZZA"],
+  120: ["TRÀ SỮA"],
+  121: ["TACOS"],
+  122: ["XIÊN NƯỚNG"],
+  123: ["CÁ CHIÊN"],
+  124: ["BÁNH GẠO"],
+  125: ["BÁNH MÌ KẸP"],
+  126: ["NEM CUỐN"],
+  127: ["CƠM CHIÊN"],
+  128: ["MÌ XÀO"],
+  129: ["BÚN CUA"],
+  130: ["SÚP NGHÊU"],
+  131: ["MÌ GÀ"],
+  132: ["CHÁO THỊT"],
+  133: ["BÁNH GẠO NẾP"],
+  134: ["ĐẬU HŨ NON"],
+  135: ["BÁNH BÈO"],
+  136: ["BÁNH BỘT LỌC"],
+  137: ["BÁNH KẾP MẶN"],
+  139: ["MÌ UDON"]
+};
+const SIGN_LINES_JURASSIC: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "KHU MOSASAURUS"],
+  63: ["GIỮ XE", "GYROSPHERE"],
+  65: ["CHẬM LẠI", "KHỦNG LONG QUA ĐƯỜNG"],
+  66: ["WIFI MIỄN PHÍ", "VISITOR CENTER"],
+  77: ["ĐẠI SỨ QUÁN", "ISLA NUBLAR"],
+  84: ["CẤM ĐỔ RÁC", "ISLA NUBLAR"],
+  86: ["TAXI", "MAIN STREET"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐÔ"],
+  88: ["CẮT TÓC", "JURASSIC"],
+  89: ["BÁNH DINO"],
+  90: ["NƯỚC TĂNG LỰC", "T. REX"],
+  91: ["CÀ PHÊ", "MAIN STREET"],
+  92: ["SANDWICH", "JURASSIC"],
+  93: ["NHÀ NGHỈ", "ISLA NUBLAR"],
+  94: ["KARAOKE", "INNOVATION CENTER"],
+  95: ["TẠP HÓA", "VISITOR CENTER"],
+  96: ["THUỐC", "DR. WU"],
+  97: ["SỬA HÀNG RÀO", "JURASSIC"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "CLAIRE"],
+  100: ["QUÁN NET", "JURASSIC WORLD"],
+  101: ["PIZZA DINO"],
+  102: ["PRETZEL", "NUBLAR"],
+  103: ["PIZZA", "JURASSIC"],
+  104: ["MILKSHAKE", "T. REX"],
+  105: ["SMOOTHIE", "VELOCIRAPTOR"],
+  106: ["LEMONADE"],
+  107: ["KẸO HỔ PHÁCH"],
+  108: ["SÒ ĐIỆP"],
+  109: ["LẨU DINO"],
+  110: ["NƯỚNG", "LAVA"],
+  111: ["CƠM DINO"],
+  112: ["SÚP DINO"],
+  113: ["MÌ Ý", "JURASSIC"],
+  114: ["BÁNH CUỐN"],
+  115: ["XÔI DINO"],
+  116: ["BÁNH BAO", "DINO"],
+  117: ["CHÁO DINO"],
+  118: ["GÀ RÁN"],
+  119: ["PIZZA"],
+  120: ["TRÀ SỮA"],
+  121: ["TACOS"],
+  122: ["XIÊN NƯỚNG"],
+  123: ["CÁ CHIÊN"],
+  124: ["BÁNH GẠO"],
+  125: ["BÁNH MÌ KẸP"],
+  126: ["NEM CUỐN"],
+  127: ["CƠM CHIÊN"],
+  128: ["MÌ XÀO"],
+  129: ["BÚN CUA"],
+  130: ["SÚP NGHÊU"],
+  131: ["MÌ GÀ"],
+  132: ["CHÁO THỊT"],
+  133: ["BÁNH GẠO NẾP"],
+  134: ["ĐẬU HŨ NON"],
+  135: ["BÁNH BÈO"],
+  136: ["BÁNH BỘT LỌC"],
+  137: ["BÁNH KẾP MẶN"],
+  139: ["MÌ UDON"]
+};
+const SIGN_LINES_ICEAGE: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "NƠI TRÚ ẨN BẦY THÚ"],
+  63: ["GIỮ XE", "BĂNG TRÔI"],
+  65: ["CHẬM LẠI", "VOI MA MÚT QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "HANG BĂNG"],
+  77: ["ĐẠI SỨ QUÁN GEOTOPIA"],
+  84: ["CẤM ĐỔ RÁC", "THUNG LŨNG BĂNG"],
+  86: ["TAXI", "BĂNG TRÔI"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU HẠT DẺ"],
+  88: ["CẮT TÓC", "SID"],
+  89: ["HẠT DẺ NƯỚNG"],
+  90: ["NƯỚC SUỐI NÓNG", "GEOTOPIA"],
+  91: ["CÀ PHÊ", "HANG BĂNG"],
+  92: ["SANDWICH", "BẦY THÚ"],
+  93: ["NHÀ NGHỈ", "THUNG LŨNG BĂNG"],
+  94: ["KARAOKE", "HANG PHA LÊ"],
+  95: ["TẠP HÓA", "SID"],
+  96: ["THUỐC", "HANG BĂNG"],
+  97: ["SỬA CẦU BĂNG", "MANNY"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "ELLIE"],
+  100: ["QUÁN NET", "KỶ BĂNG HÀ"],
+  101: ["PIZZA HẠT DẺ"],
+  102: ["BÁNH HẠT DẺ"],
+  103: ["PIZZA", "MANNY"],
+  104: ["MILKSHAKE", "ELLIE"],
+  105: ["SMOOTHIE", "GEOTOPIA"],
+  106: ["LEMONADE BĂNG"],
+  107: ["KẸO TUYẾT"],
+  108: ["SÒ ĐIỆP BĂNG"],
+  109: ["LẨU HẠT DẺ"],
+  110: ["NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM HẠT DẺ"],
+  112: ["SÚP NẤM TUYẾT"],
+  113: ["MÌ Ý", "SID"],
+  114: ["BÁNH CUỐN BĂNG"],
+  115: ["XÔI HẠT DẺ"],
+  116: ["BÁNH BAO HẠT DẺ"],
+  117: ["CHÁO HẠT DẺ"],
+  118: ["GÀ RÁN TUYẾT"],
+  119: ["PIZZA BĂNG"],
+  120: ["TRÀ SỮA NÓNG"],
+  121: ["TACOS BĂNG"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN BĂNG"],
+  124: ["BÁNH GẠO TUYẾT"],
+  125: ["BÁNH MÌ KẸP HẠT DẺ"],
+  126: ["NEM CUỐN BĂNG"],
+  127: ["CƠM CHIÊN HẠT DẺ"],
+  128: ["MÌ XÀO TUYẾT"],
+  129: ["BÚN CUA BĂNG"],
+  130: ["SÚP NGHÊU BĂNG"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT NÓNG"],
+  133: ["BÁNH GẠO NẾP TUYẾT"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO BĂNG"],
+  136: ["BÁNH BỘT LỌC TUYẾT"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["MÌ UDON NÓNG"]
+};
+const SIGN_LINES_GREEK: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "ĐỀN PARTHENON"],
+  63: ["GIỮ XE", "NGỰA CÓ CÁNH"],
+  65: ["CHẬM LẠI", "NHÂN MÃ QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "ĐỀN ZEUS"],
+  77: ["ĐẠI SỨ QUÁN OLYMPUS"],
+  84: ["CẤM ĐỔ RÁC", "ĐỀN THỜ"],
+  86: ["TAXI", "XE NGỰA"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU DRACHMA"],
+  88: ["CẮT TÓC", "APOLLO"],
+  89: ["NHO HY LẠP"],
+  90: ["Ô-LIU MUỐI"],
+  91: ["PHÔ MAI FETA"],
+  92: ["BÁNH MÌ PITA"],
+  93: ["MẬT ONG HY LẠP"],
+  94: ["RƯỢU NHO"],
+  95: ["CÁ NƯỚNG AEGEAN"],
+  96: ["THỊT CỪU NƯỚNG"],
+  97: ["BÁNH BAKLAVA"],
+  98: ["SỮA CHUA HY LẠP"],
+  99: ["QUÁN RƯỢU", "DIONYSUS"],
+  100: ["TẠP HÓA", "HERMES"],
+  101: ["PIZZA HY LẠP"],
+  102: ["BÁNH Ô-LIU"],
+  103: ["SALAD HY LẠP"],
+  104: ["SOUVLAKI"],
+  105: ["TZATZIKI"],
+  106: ["NƯỚC NHO ÉP"],
+  107: ["KẸO MẬT ONG"],
+  108: ["SÒ ĐIỆP NƯỚNG"],
+  109: ["LẨU HẢI SẢN AEGEAN"],
+  110: ["THỊT NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM NHO KHÔ"],
+  112: ["SÚP ĐẬU LĂNG"],
+  113: ["MÌ Ý", "ATHENS"],
+  114: ["BÁNH CUỐN LÁ NHO"],
+  115: ["XÔI NHO"],
+  116: ["BÁNH BAO Ô-LIU"],
+  117: ["CHÁO YẾN MẠCH"],
+  118: ["GÀ RÁN MẬT ONG"],
+  119: ["BÁNH PITA NƯỚNG"],
+  120: ["TRÀ THẢO MỘC"],
+  121: ["BÁNH KẸP SOUVLAKI"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN GIÒN"],
+  124: ["BÁNH GẠO MẬT ONG"],
+  125: ["BÁNH MÌ KẸP FETA"],
+  126: ["NEM CUỐN LÁ NHO"],
+  127: ["CƠM CHIÊN Ô-LIU"],
+  128: ["MÌ XÀO RAU CỦ"],
+  129: ["BÚN CUA BIỂN"],
+  130: ["SÚP NGHÊU BIỂN"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT CỪU"],
+  133: ["BÁNH GẠO NẾP MẬT ONG"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO Ô-LIU"],
+  136: ["BÁNH BỘT LỌC NHO"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["TRÀ NÚI OLYMPUS"]
+};
+const SIGN_LINES_EGYPT: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "KIM TỰ THÁP KHUFU"],
+  63: ["GIỮ XE", "LẠC ĐÀ"],
+  65: ["CHẬM LẠI", "LẠC ĐÀ QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "ĐỀN KARNAK"],
+  77: ["ĐẠI SỨ QUÁN NUBIA"],
+  84: ["CẤM ĐỔ RÁC", "THUNG LŨNG CÁC VUA"],
+  86: ["TAXI", "LẠC ĐÀ"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU VÀNG"],
+  88: ["CẮT TÓC", "THỢ KIM TỰ THÁP"],
+  89: ["BÁNH MÌ NƯỚNG"],
+  90: ["NƯỚC SÔNG NILE"],
+  91: ["CÀ PHÊ", "GIZA"],
+  92: ["SANDWICH", "LẠC ĐÀ"],
+  93: ["NHÀ NGHỈ", "THUNG LŨNG CÁC VUA"],
+  94: ["KARAOKE", "ĐỀN LUXOR"],
+  95: ["TẠP HÓA", "MEMPHIS"],
+  96: ["THUỐC", "ĐỀN KARNAK"],
+  97: ["SỬA LẠC ĐÀ", "GIZA"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "NEFERTARI"],
+  100: ["QUÁN NET", "AI CẬP CỔ"],
+  101: ["PIZZA CÁ NILE"],
+  102: ["BÁNH CỌ"],
+  103: ["PIZZA", "GIZA"],
+  104: ["MILKSHAKE", "CLEOPATRA"],
+  105: ["SMOOTHIE", "NILE"],
+  106: ["LEMONADE SA MẠC"],
+  107: ["KẸO CÁT"],
+  108: ["SÒ ĐIỆP NILE"],
+  109: ["LẨU CÁ NILE"],
+  110: ["NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM CÁ NILE"],
+  112: ["SÚP ĐẬU LĂNG"],
+  113: ["MÌ Ý", "KARNAK"],
+  114: ["BÁNH CUỐN NILE"],
+  115: ["XÔI ĐẬU"],
+  116: ["BÁNH BAO CÁ"],
+  117: ["CHÁO ĐẬU"],
+  118: ["GÀ RÁN SA MẠC"],
+  119: ["PIZZA NILE"],
+  120: ["TRÀ SỮA NÓNG"],
+  121: ["TACOS SA MẠC"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN NILE"],
+  124: ["BÁNH GẠO NILE"],
+  125: ["BÁNH MÌ KẸP CÁ"],
+  126: ["NEM CUỐN NILE"],
+  127: ["CƠM CHIÊN CÁ"],
+  128: ["MÌ XÀO SA MẠC"],
+  129: ["BÚN CUA NILE"],
+  130: ["SÚP NGHÊU NILE"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT NÓNG"],
+  133: ["BÁNH GẠO NẾP NILE"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO NILE"],
+  136: ["BÁNH BỘT LỌC SA MẠC"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["MÌ UDON NÓNG"]
+};
+const SIGN_LINES_WALLE: Record<number, string[]> = {
+  49: ["ĐANG SẠC", "TẤM PIN MẶT TRỜI"],
+  63: ["GIỮ XE", "GHẾ BAY"],
+  65: ["CHẬM LẠI", "ROBOT QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "AXIOM"],
+  77: ["ĐẠI SỨ QUÁN TRÁI ĐẤT"],
+  84: ["CẤM ĐỔ RÁC", "NHÀ KÍNH"],
+  86: ["TAXI", "GHẾ BAY"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐIỂM"],
+  88: ["CẮT TÓC", "ROBOT M-O"],
+  89: ["BÁNH MÌ NƯỚNG"],
+  90: ["NƯỚC TRÁI ĐẤT"],
+  91: ["CÀ PHÊ", "AXIOM"],
+  92: ["SANDWICH", "ROBOT"],
+  93: ["NHÀ NGHỈ", "BÃI RÁC"],
+  94: ["KARAOKE", "AXIOM"],
+  95: ["TẠP HÓA", "TRÁI ĐẤT"],
+  96: ["THUỐC", "AXIOM"],
+  97: ["SỬA ROBOT", "WALL-E"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "EVE"],
+  100: ["QUÁN NET", "AXIOM"],
+  101: ["PIZZA RÁC"],
+  102: ["BÁNH PIN"],
+  103: ["PIZZA", "AXIOM"],
+  104: ["MILKSHAKE", "EVE"],
+  105: ["SMOOTHIE", "CÂY NON"],
+  106: ["LEMONADE VŨ TRỤ"],
+  107: ["KẸO SAO"],
+  108: ["SÒ ĐIỆP VŨ TRỤ"],
+  109: ["LẨU CÁ VŨ TRỤ"],
+  110: ["NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM CÁ VŨ TRỤ"],
+  112: ["SÚP ĐẬU LĂNG"],
+  113: ["MÌ Ý", "AXIOM"],
+  114: ["BÁNH CUỐN VŨ TRỤ"],
+  115: ["XÔI ĐẬU"],
+  116: ["BÁNH BAO CÁ"],
+  117: ["CHÁO ĐẬU"],
+  118: ["GÀ RÁN VŨ TRỤ"],
+  119: ["PIZZA TRÁI ĐẤT"],
+  120: ["TRÀ SỮA NÓNG"],
+  121: ["TACOS VŨ TRỤ"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN VŨ TRỤ"],
+  124: ["BÁNH GẠO VŨ TRỤ"],
+  125: ["BÁNH MÌ KẸP CÁ"],
+  126: ["NEM CUỐN VŨ TRỤ"],
+  127: ["CƠM CHIÊN CÁ"],
+  128: ["MÌ XÀO VŨ TRỤ"],
+  129: ["BÚN CUA VŨ TRỤ"],
+  130: ["SÚP NGHÊU VŨ TRỤ"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT NÓNG"],
+  133: ["BÁNH GẠO NẾP VŨ TRỤ"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO VŨ TRỤ"],
+  136: ["BÁNH BỘT LỌC VŨ TRỤ"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["MÌ UDON NÓNG"]
+};
+const SIGN_LINES_WILDWEST: Record<number, string[]> = {
+  49: ["ĐANG XÂY DỰNG", "ĐƯỜNG SẮT XUYÊN LỤC ĐỊA"],
+  63: ["GIỮ XE", "NGỰA"],
+  65: ["CHẬM LẠI", "NGỰA QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "SALOON"],
+  77: ["ĐẠI SỨ QUÁN CAO BỒI"],
+  84: ["CẤM ĐỔ RÁC", "THUNG LŨNG MONUMENT"],
+  86: ["TAXI", "XE NGỰA"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU VÀNG"],
+  88: ["CẮT TÓC", "THỢ RÈN"],
+  89: ["BÁNH MÌ NƯỚNG"],
+  90: ["NƯỚC SÔNG COLORADO"],
+  91: ["CÀ PHÊ", "TOMBSTONE"],
+  92: ["SANDWICH", "CAO BỒI"],
+  93: ["NHÀ NGHỈ", "THỊ TRẤN MA BODIE"],
+  94: ["KARAOKE", "SALOON"],
+  95: ["TẠP HÓA", "TOMBSTONE"],
+  96: ["THUỐC", "THỊ TRẤN CAO BỒI"],
+  97: ["SỬA YÊN NGỰA", "TOMBSTONE"],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "TOMBSTONE"],
+  100: ["QUÁN NET", "MIỀN TÂY HOANG DÃ"],
+  101: ["PIZZA CÁ SÔNG COLORADO"],
+  102: ["BÁNH NGÔ"],
+  103: ["PIZZA", "TOMBSTONE"],
+  104: ["MILKSHAKE", "CAO BỒI"],
+  105: ["SMOOTHIE", "SA MẠC"],
+  106: ["LEMONADE SA MẠC"],
+  107: ["KẸO ĐÁ"],
+  108: ["SÒ ĐIỆP SÔNG COLORADO"],
+  109: ["LẨU CÁ SÔNG COLORADO"],
+  110: ["NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM CÁ SÔNG COLORADO"],
+  112: ["SÚP ĐẬU"],
+  113: ["MÌ Ý", "TOMBSTONE"],
+  114: ["BÁNH CUỐN SA MẠC"],
+  115: ["XÔI ĐẬU"],
+  116: ["BÁNH BAO CÁ"],
+  117: ["CHÁO ĐẬU"],
+  118: ["GÀ RÁN SA MẠC"],
+  119: ["PIZZA SA MẠC"],
+  120: ["TRÀ SỮA NÓNG"],
+  121: ["TACOS SA MẠC"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN SÔNG COLORADO"],
+  124: ["BÁNH GẠO SA MẠC"],
+  125: ["BÁNH MÌ KẸP CÁ"],
+  126: ["NEM CUỐN SA MẠC"],
+  127: ["CƠM CHIÊN CÁ"],
+  128: ["MÌ XÀO SA MẠC"],
+  129: ["BÚN CUA SÔNG COLORADO"],
+  130: ["SÚP NGHÊU SÔNG COLORADO"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT NÓNG"],
+  133: ["BÁNH GẠO NẾP SA MẠC"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO SA MẠC"],
+  136: ["BÁNH BỘT LỌC SA MẠC"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["MÌ UDON NÓNG"]
+};
+const SIGN_LINES_BACKROOMS: Record<number, string[]> = {
+  49: ["ĐANG KHỬ TRÙNG", "PHÒNG 173"],
+  63: ["GIỮ XE", "BÃI ĐỖ TRỐNG"],
+  65: ["CHẬM LẠI", "DỊ THỂ QUA ĐƯỜNG"],
+  66: ["WiFi MIỄN PHÍ", "LEVEL 0"],
+  77: ["ĐẠI SỨ QUÁN FRONTROOMS"],
+  84: ["CẤM ĐỔ RÁC", "HỒ BƠI"],
+  86: ["TAXI", "THANG MÁY"],
+  87: ["XỔ SỐ", "GIẢI 1 TRIỆU ĐIỂM"],
+  88: ["CẮT TÓC", "SCP-999"],
+  89: ["BÁNH MÌ NƯỚNG"],
+  90: ["NƯỚC LEVEL 0"],
+  91: ["CÀ PHÊ", "SCP-294"],
+  92: ["SANDWICH", "SITE-19"],
+  93: ["NHÀ NGHỈ", "LEVEL 5"],
+  94: ["KARAOKE", "THE HUB"],
+  95: ["TẠP HÓA", "LEVEL 1"],
+  96: ["THUỐC", "SITE-19"],
+  97: ["SỬA ROBOT", "M.E.G."],
+  98: ["GIẶT ỦI", "SIÊU TỐC"],
+  99: ["LÀM NAIL", "SCP-049"],
+  100: ["QUÁN NET", "LEVEL 11"],
+  101: ["PIZZA BACKROOMS"],
+  102: ["BÁNH ALMOND"],
+  103: ["PIZZA", "SITE-19"],
+  104: ["MILKSHAKE", "SCP-999"],
+  105: ["SMOOTHIE", "CÂY NON"],
+  106: ["LEMONADE LEVEL 94"],
+  107: ["KẸO SAO"],
+  108: ["SÒ ĐIỆP LEVEL 7"],
+  109: ["LẨU CÁ LEVEL 7"],
+  110: ["NƯỚNG", "LỬA TRẠI"],
+  111: ["CƠM CÁ LEVEL 7"],
+  112: ["SÚP ĐẬU LĂNG"],
+  113: ["MÌ Ý", "SITE-19"],
+  114: ["BÁNH CUỐN LEVEL 0"],
+  115: ["XÔI ĐẬU"],
+  116: ["BÁNH BAO CÁ"],
+  117: ["CHÁO ĐẬU"],
+  118: ["GÀ RÁN LEVEL 1"],
+  119: ["PIZZA LEVEL 11"],
+  120: ["TRÀ SỮA NÓNG"],
+  121: ["TACOS LEVEL 94"],
+  122: ["XIÊN NƯỚNG LỬA TRẠI"],
+  123: ["CÁ CHIÊN LEVEL 7"],
+  124: ["BÁNH GẠO LEVEL 0"],
+  125: ["BÁNH MÌ KẸP CÁ"],
+  126: ["NEM CUỐN LEVEL 1"],
+  127: ["CƠM CHIÊN CÁ"],
+  128: ["MÌ XÀO LEVEL 1"],
+  129: ["BÚN CUA LEVEL 7"],
+  130: ["SÚP NGHÊU LEVEL 7"],
+  131: ["MÌ GÀ NÓNG"],
+  132: ["CHÁO THỊT NÓNG"],
+  133: ["BÁNH GẠO NẾP LEVEL 0"],
+  134: ["ĐẬU HŨ NON NÓNG"],
+  135: ["BÁNH BÈO LEVEL 94"],
+  136: ["BÁNH BỘT LỌC LEVEL 1"],
+  137: ["BÁNH KẾP MẶN NÓNG"],
+  139: ["MÌ UDON NÓNG"]
+};
 
 function drawTextSign(cy, p){
   const spec = SIGN_SPECS[p.variant];
   if(!spec) return;
-  const lines = (save.map === "usa" ? SIGN_LINES_USA[p.variant] : save.map === "china" ? SIGN_LINES_CHINA[p.variant] : save.map === "sky" ? SIGN_LINES_SKY[p.variant] : save.map === "crystal" ? SIGN_LINES_CRYSTAL[p.variant] : save.map === "garden" ? SIGN_LINES_GARDEN[p.variant] : save.map === "toy" ? SIGN_LINES_TOY[p.variant] : save.map === "desert" ? SIGN_LINES_DESERT[p.variant] : save.map === "witch" ? SIGN_LINES_WITCH[p.variant] : save.map === "volcano" ? SIGN_LINES_VOLCANO[p.variant] : save.map === "haunted" ? SIGN_LINES_HAUNTED[p.variant] : save.map === "painting" ? SIGN_LINES_PAINTING[p.variant] : save.map === "mars" ? SIGN_LINES_MARS[p.variant] : save.map === "atlantis" ? SIGN_LINES_ATLANTIS[p.variant] : save.map === "clock" ? SIGN_LINES_CLOCK[p.variant] : save.map === "music" ? SIGN_LINES_MUSIC[p.variant] : save.map === "mushroom" ? SIGN_LINES_MUSHROOM[p.variant] : save.map === "dragon" ? SIGN_LINES_DRAGON[p.variant] : save.map === "computer" ? SIGN_LINES_COMPUTER[p.variant] : save.map === "rainbow" ? SIGN_LINES_RAINBOW[p.variant] : save.map === "france" ? SIGN_LINES_FRANCE[p.variant] : save.map === "italy" ? SIGN_LINES_ITALY[p.variant] : save.map === "england" ? SIGN_LINES_ENGLAND[p.variant] : save.map === "russia" ? SIGN_LINES_RUSSIA[p.variant] : save.map === "canada" ? SIGN_LINES_CANADA[p.variant] : save.map === "netherlands" ? SIGN_LINES_NETHERLANDS[p.variant] : save.map === "switzerland" ? SIGN_LINES_SWITZERLAND[p.variant] : save.map === "blackwhite" ? SIGN_LINES_BLACKWHITE[p.variant] : save.map === "crayon" ? SIGN_LINES_CRAYON[p.variant] : save.map === "coin" ? SIGN_LINES_COIN[p.variant] : save.map === "neon" ? SIGN_LINES_NEON[p.variant] : undefined) ?? spec.lines;
+  const lines = (save.map === "usa" ? SIGN_LINES_USA[p.variant] : save.map === "china" ? SIGN_LINES_CHINA[p.variant] : save.map === "sky" ? SIGN_LINES_SKY[p.variant] : save.map === "crystal" ? SIGN_LINES_CRYSTAL[p.variant] : save.map === "garden" ? SIGN_LINES_GARDEN[p.variant] : save.map === "toy" ? SIGN_LINES_TOY[p.variant] : save.map === "desert" ? SIGN_LINES_DESERT[p.variant] : save.map === "witch" ? SIGN_LINES_WITCH[p.variant] : save.map === "volcano" ? SIGN_LINES_VOLCANO[p.variant] : save.map === "haunted" ? SIGN_LINES_HAUNTED[p.variant] : save.map === "painting" ? SIGN_LINES_PAINTING[p.variant] : save.map === "mars" ? SIGN_LINES_MARS[p.variant] : save.map === "atlantis" ? SIGN_LINES_ATLANTIS[p.variant] : save.map === "clock" ? SIGN_LINES_CLOCK[p.variant] : save.map === "music" ? SIGN_LINES_MUSIC[p.variant] : save.map === "mushroom" ? SIGN_LINES_MUSHROOM[p.variant] : save.map === "dragon" ? SIGN_LINES_DRAGON[p.variant] : save.map === "computer" ? SIGN_LINES_COMPUTER[p.variant] : save.map === "rainbow" ? SIGN_LINES_RAINBOW[p.variant] : save.map === "france" ? SIGN_LINES_FRANCE[p.variant] : save.map === "italy" ? SIGN_LINES_ITALY[p.variant] : save.map === "england" ? SIGN_LINES_ENGLAND[p.variant] : save.map === "russia" ? SIGN_LINES_RUSSIA[p.variant] : save.map === "canada" ? SIGN_LINES_CANADA[p.variant] : save.map === "netherlands" ? SIGN_LINES_NETHERLANDS[p.variant] : save.map === "switzerland" ? SIGN_LINES_SWITZERLAND[p.variant] : save.map === "blackwhite" ? SIGN_LINES_BLACKWHITE[p.variant] : save.map === "crayon" ? SIGN_LINES_CRAYON[p.variant] : save.map === "coin" ? SIGN_LINES_COIN[p.variant] : save.map === "neon" ? SIGN_LINES_NEON[p.variant] : save.map === "marvel" ? SIGN_LINES_MARVEL[p.variant] : save.map === "onepiece" ? SIGN_LINES_ONEPIECE[p.variant] : save.map === "doraemon" ? SIGN_LINES_DORAEMON[p.variant] : save.map === "galaxy" ? SIGN_LINES_GALAXY[p.variant] : save.map === "dragonball" ? SIGN_LINES_DRAGONBALL[p.variant] : save.map === "naruto" ? SIGN_LINES_NARUTO[p.variant] : save.map === "harrypotter" ? SIGN_LINES_HARRYPOTTER[p.variant] : save.map === "starwars" ? SIGN_LINES_STARWARS[p.variant] : save.map === "dc" ? SIGN_LINES_DC[p.variant] : save.map === "genshin" ? SIGN_LINES_GENSHIN[p.variant] : save.map === "minecraft" ? SIGN_LINES_MINECRAFT[p.variant] : save.map === "pandora" ? SIGN_LINES_PANDORA[p.variant] : save.map === "aot" ? SIGN_LINES_AOT[p.variant] : save.map === "onepunchman" ? SIGN_LINES_ONEPUNCHMAN[p.variant] : save.map === "alice" ? SIGN_LINES_ALICE[p.variant] : save.map === "httyd" ? SIGN_LINES_HTTYD[p.variant] : save.map === "mario" ? SIGN_LINES_MARIO[p.variant] : save.map === "jurassic" ? SIGN_LINES_JURASSIC[p.variant] : save.map === "iceage" ? SIGN_LINES_ICEAGE[p.variant] : save.map === "greek" ? SIGN_LINES_GREEK[p.variant] : save.map === "egypt" ? SIGN_LINES_EGYPT[p.variant] : save.map === "walle" ? SIGN_LINES_WALLE[p.variant] : save.map === "wildwest" ? SIGN_LINES_WILDWEST[p.variant] : save.map === "backrooms" ? SIGN_LINES_BACKROOMS[p.variant] : undefined) ?? spec.lines;
   ctx.save(); ctx.translate(0, cy);
   let px = 11;
   ctx.font = "bold " + px + "px " + FONT_STACK;
@@ -42701,6 +47965,7 @@ function drawBonsai(armY, p){
   if(save.map === "crayon") return drawCrayonTree(armY, p);
   if(save.map === "coin") return drawCoinTree(armY, p);
   if(save.map === "neon") return drawNeonTree(armY, p);
+  if(UNI_SPECIAL[save.map]) return drawUniSpecial(53, armY, p);
   const bx = -POLE_W/2 - 4;
   ctx.save(); ctx.translate(bx, armY - 4);
   ctx.fillStyle = "#8a4a28";
@@ -42825,7 +48090,7 @@ function drawLedBoard(cy, p){
   /* chữ chạy trên bảng LED theo map: Trung Quốc chạy chữ Hán (font
      kèm bộ chữ Hán), Mây Trời chạy chữ "MÂY TRỜI", hai map còn lại
      giữ nguyên "P-PHOENIX" */
-  const msg = save.map === "china" ? "凤凰游戏 • " : save.map === "sky" ? "MÂY TRỜI • " : save.map === "crystal" ? "PHA LÊ • " : save.map === "garden" ? "VƯỜN HOA • " : save.map === "toy" ? "ĐỒ CHƠI • " : save.map === "desert" ? "SA MẠC • " : save.map === "witch" ? "PHÙ THỦY • " : save.map === "volcano" ? "NÚI LỬA • " : save.map === "haunted" ? "MA ÁM • " : save.map === "painting" ? "TRANH VẼ • " : save.map === "mars" ? "SAO HỎA • " : save.map === "atlantis" ? "ATLANTIS • " : save.map === "clock" ? "ĐỒNG HỒ • " : save.map === "music" ? "ÂM NHẠC • " : save.map === "mushroom" ? "RỪNG NẤM • " : save.map === "dragon" ? "ĐẢO RỒNG • " : save.map === "computer" ? "MÁY TÍNH • " : save.map === "rainbow" ? "CẦU VỒNG • " : save.map === "france" ? "PHÁP • " : save.map === "italy" ? "Ý • " : save.map === "england" ? "ANH • " : save.map === "russia" ? "NGA • " : save.map === "canada" ? "CANADA • " : save.map === "netherlands" ? "HÀ LAN • " : save.map === "switzerland" ? "THỤY SĨ • " : save.map === "blackwhite" ? "ĐEN TRẮNG • " : save.map === "crayon" ? "SÁP MÀU • " : save.map === "neon" ? "ĐÈN NEON • " : save.map === "coin" ? "ĐỒNG XU • " : "P-PHOENIX • ";
+  const msg = UNI_SHARE[save.map] ?? (save.map === "china" ? "凤凰游戏 • " : save.map === "sky" ? "MÂY TRỜI • " : save.map === "crystal" ? "PHA LÊ • " : save.map === "garden" ? "VƯỜN HOA • " : save.map === "toy" ? "ĐỒ CHƠI • " : save.map === "desert" ? "SA MẠC • " : save.map === "witch" ? "PHÙ THỦY • " : save.map === "volcano" ? "NÚI LỬA • " : save.map === "haunted" ? "MA ÁM • " : save.map === "painting" ? "TRANH VẼ • " : save.map === "mars" ? "SAO HỎA • " : save.map === "atlantis" ? "ATLANTIS • " : save.map === "clock" ? "ĐỒNG HỒ • " : save.map === "music" ? "ÂM NHẠC • " : save.map === "mushroom" ? "RỪNG NẤM • " : save.map === "dragon" ? "ĐẢO RỒNG • " : save.map === "computer" ? "MÁY TÍNH • " : save.map === "rainbow" ? "CẦU VỒNG • " : save.map === "france" ? "PHÁP • " : save.map === "italy" ? "Ý • " : save.map === "england" ? "ANH • " : save.map === "russia" ? "NGA • " : save.map === "canada" ? "CANADA • " : save.map === "netherlands" ? "HÀ LAN • " : save.map === "switzerland" ? "THỤY SĨ • " : save.map === "blackwhite" ? "ĐEN TRẮNG • " : save.map === "crayon" ? "SÁP MÀU • " : save.map === "neon" ? "ĐÈN NEON • " : save.map === "coin" ? "ĐỒNG XU • " : "P-PHOENIX • ");
   ctx.font = "bold 11px " + (save.map === "china" || save.map === "sky" || save.map === "crystal" || save.map === "garden" || save.map === "toy" || save.map === "desert" || save.map === "witch" || save.map === "volcano" || save.map === "haunted" || save.map === "painting" || save.map === "mars" || save.map === "atlantis" || save.map === "clock" || save.map === "music" || save.map === "mushroom" || save.map === "dragon" || save.map === "computer" || save.map === "rainbow" || save.map === "france" || save.map === "italy" || save.map === "england" || save.map === "russia" || save.map === "canada" || save.map === "netherlands" || save.map === "switzerland" || save.map === "blackwhite" || save.map === "crayon" || save.map === "coin" || save.map === "neon" ? FONT_STACK : "monospace"); ctx.textAlign = "left";
   const mw = ctx.measureText(msg).width;
   const off = -((timeNow*26 + p.seed*20) % mw);
@@ -43218,6 +48483,7 @@ function drawTempleBell(armY, p){
   if(save.map === "crayon") return drawCrayonBell(armY, p);
   if(save.map === "coin") return drawCoinBell(armY, p);
   if(save.map === "neon") return drawNeonBell(armY, p);
+  if(UNI_SPECIAL[save.map]) return drawUniSpecial(73, armY, p);
   const hx = POLE_W/2 + 11;
   const sway = Math.sin(timeNow*1.3 + p.seed)*2;
   ctx.strokeStyle = "rgba(60,50,40,.8)"; ctx.lineWidth = 1.4;
@@ -43450,7 +48716,7 @@ function drawLostDog(cx, cy, p){
   ctx.fillStyle = "#26303a"; ctx.textAlign = "center";
   /* tiêu đề tờ tìm chó theo map: TÌM CHÓ LẠC / LOST DOG / 寻狗启事 /
      TÌM DIỀU LẠC (map Mây Trời — tìm diều bay lạc thay cho chó) */
-  const lostLines = save.map === "usa" ? ["LOST", "DOG"] : save.map === "china" ? ["寻狗", "启事"] : save.map === "sky" ? ["TÌM DIỀU", "LẠC"] : save.map === "crystal" ? ["TÌM DƠI", "LẠC"] : save.map === "garden" ? ["TÌM BƯỚM", "LẠC"] : save.map === "toy" ? ["TÌM GẤU", "LẠC"] : save.map === "desert" ? ["TÌM LẠC ĐÀ", "LẠC"] : save.map === "witch" ? ["TÌM MÈO", "LẠC"] : save.map === "volcano" ? ["TÌM ĐÁ", "LẠC"] : save.map === "haunted" ? ["TÌM MÈO ĐEN", "LẠC"] : save.map === "painting" ? ["TÌM CỌ", "LẠC"] : save.map === "mars" ? ["TÌM ROVER", "LẠC"] : save.map === "atlantis" ? ["TÌM CÁ HEO", "LẠC"] : save.map === "clock" ? ["TÌM CÚC CU", "LẠC"] : save.map === "music" ? ["TÌM ĐĨA", "THAN"] : save.map === "mushroom" ? ["TÌM ĐOM ĐÓM", "LẠC"] : save.map === "dragon" ? ["TÌM RỒNG CON", "LẠC"] : save.map === "computer" ? ["TÌM CHUỘT", "LẠC"] : save.map === "rainbow" ? ["TÌM CHIM", "LẠC"] : save.map === "france" ? ["TÌM CÚN", "LẠC"] : save.map === "italy" ? ["TÌM THUYỀN", "LẠC"] : save.map === "england" ? ["TÌM Ô", "LẠC"] : save.map === "russia" ? ["TÌM GẤU", "LẠC"] : save.map === "canada" ? ["TÌM HẢI LY", "LẠC"] : save.map === "netherlands" ? ["TÌM XE ĐẠP", "LẠC"] : save.map === "switzerland" ? ["TÌM BÒ", "LẠC"] : save.map === "blackwhite" ? ["TÌM PHIM", "LẠC"] : save.map === "crayon" ? ["TÌM SÁP", "LẠC"] : save.map === "neon" ? ["TÌM ĐÈN", "LẠC"] : save.map === "coin" ? ["TÌM XU", "LẠC"] : ["TÌM CHÓ", "LẠC"];
+  const lostLines = UNI_LOST[save.map] ?? (save.map === "usa" ? ["LOST", "DOG"] : save.map === "china" ? ["寻狗", "启事"] : save.map === "sky" ? ["TÌM DIỀU", "LẠC"] : save.map === "crystal" ? ["TÌM DƠI", "LẠC"] : save.map === "garden" ? ["TÌM BƯỚM", "LẠC"] : save.map === "toy" ? ["TÌM GẤU", "LẠC"] : save.map === "desert" ? ["TÌM LẠC ĐÀ", "LẠC"] : save.map === "witch" ? ["TÌM MÈO", "LẠC"] : save.map === "volcano" ? ["TÌM ĐÁ", "LẠC"] : save.map === "haunted" ? ["TÌM MÈO ĐEN", "LẠC"] : save.map === "painting" ? ["TÌM CỌ", "LẠC"] : save.map === "mars" ? ["TÌM ROVER", "LẠC"] : save.map === "atlantis" ? ["TÌM CÁ HEO", "LẠC"] : save.map === "clock" ? ["TÌM CÚC CU", "LẠC"] : save.map === "music" ? ["TÌM ĐĨA", "THAN"] : save.map === "mushroom" ? ["TÌM ĐOM ĐÓM", "LẠC"] : save.map === "dragon" ? ["TÌM RỒNG CON", "LẠC"] : save.map === "computer" ? ["TÌM CHUỘT", "LẠC"] : save.map === "rainbow" ? ["TÌM CHIM", "LẠC"] : save.map === "france" ? ["TÌM CÚN", "LẠC"] : save.map === "italy" ? ["TÌM THUYỀN", "LẠC"] : save.map === "england" ? ["TÌM Ô", "LẠC"] : save.map === "russia" ? ["TÌM GẤU", "LẠC"] : save.map === "canada" ? ["TÌM HẢI LY", "LẠC"] : save.map === "netherlands" ? ["TÌM XE ĐẠP", "LẠC"] : save.map === "switzerland" ? ["TÌM BÒ", "LẠC"] : save.map === "blackwhite" ? ["TÌM PHIM", "LẠC"] : save.map === "crayon" ? ["TÌM SÁP", "LẠC"] : save.map === "neon" ? ["TÌM ĐÈN", "LẠC"] : save.map === "coin" ? ["TÌM XU", "LẠC"] : ["TÌM CHÓ", "LẠC"]);
   fitFontPx(lostLines[0] ?? "", 25, 6.5);
   ctx.fillText(lostLines[0] ?? "", 0, -11.5);
   fitFontPx(lostLines[1] ?? "", 25, 6.5);
@@ -45703,6 +50969,12 @@ function drawOnePole(y0, y1, isTop, p){
        đổi thân ở trên (9/15/16/21/23) vẫn thắng cột gốc như
        các map kia. */
     drawNeonPoleBody(y0, y1, isTop, p);
+  } else if(UNI_POLE[save.map]){
+    /* Cot goc 24 map vu tru: than cot theo bang UNI_POLE (gradient +
+       vet sang doc + dau cot theo kieu da duyet); Marvel luan phien
+       3 kieu theo thu tu cot, Doraemon luan phien 2 kieu. Cac bien the
+       doi than o tren (9/15/16/21/23) van thang cot goc nhu cac map kia. */
+    drawUniPoleBody(y0, y1, isTop, p);
   } else if(save.map === "usa"){
     /* Cột gốc map Mỹ: cột GỖ nâu (danh sách cột theo map đã duyệt).
        Các biến thể đổi thân ở trên (9/15/16/21/23) vẫn thắng cột gốc. */
@@ -46515,7 +51787,7 @@ function drawOnePole(y0, y1, isTop, p){
     ctx.fillStyle = "rgba(255,217,77,.9)";
     ctx.fillRect(-hw - 15, dirA > 0 ? armY + 9.6 : armY - 10.6, POLE_W + 30, 1);
   } else {
-    ctx.fillStyle = save.map === "usa" ? "#6d4a26" : save.map === "china" ? "#565d66" : "#6e747b";
+    ctx.fillStyle = UNI_POLEBASE[save.map] ?? (save.map === "usa" ? "#6d4a26" : save.map === "china" ? "#565d66" : "#6e747b");
     ctx.fillRect(-hw - 17, armY - 4, POLE_W + 34, 8);
   }
   if(save.map === "usa"){
@@ -47254,6 +52526,30 @@ function update(dt){
   updateCrayonFx(dt); // hiệu ứng riêng map Thế Giới Sáp Màu: cùng nhịp mờ vào/ra như map Mỹ
   updateCoinFx(dt); // hiệu ứng riêng map Thế Giới Đồng Xu: cùng nhịp mờ vào/ra như map Mỹ
   updateNeonFx(dt); // hiệu ứng riêng map Thế Giới Đèn Neon: cùng nhịp mờ vào/ra như map Mỹ
+  updateMarvelFx(dt); // hieu ung rieng map Marvel: cung nhip mo vao/ra nhu map My
+  updateOnepieceFx(dt); // hieu ung rieng map One Piece: cung nhip mo vao/ra nhu map My
+  updateDoraemonFx(dt); // hieu ung rieng map Doraemon: cung nhip mo vao/ra nhu map My
+  updateGalaxyFx(dt); // hieu ung rieng map Galaxy: cung nhip mo vao/ra nhu map My
+  updateDragonballFx(dt); // hieu ung rieng map Dragon Ball: cung nhip mo vao/ra nhu map My
+  updateNarutoFx(dt); // hieu ung rieng map Naruto: cung nhip mo vao/ra nhu map My
+  updateHarrypotterFx(dt); // hieu ung rieng map Harry Potter: cung nhip mo vao/ra nhu map My
+  updateStarwarsFx(dt); // hieu ung rieng map Star Wars: cung nhip mo vao/ra nhu map My
+  updateDcFx(dt); // hieu ung rieng map DC: cung nhip mo vao/ra nhu map My
+  updateGenshinFx(dt); // hieu ung rieng map Genshin Impact: cung nhip mo vao/ra nhu map My
+  updateMinecraftFx(dt); // hieu ung rieng map Minecraft: cung nhip mo vao/ra nhu map My
+  updatePandoraFx(dt); // hieu ung rieng map Pandora: cung nhip mo vao/ra nhu map My
+  updateAotFx(dt); // hieu ung rieng map Attack on Titan: cung nhip mo vao/ra nhu map My
+  updateOnepunchmanFx(dt); // hieu ung rieng map One Punch Man: cung nhip mo vao/ra nhu map My
+  updateAliceFx(dt); // hieu ung rieng map Alice in Wonderland: cung nhip mo vao/ra nhu map My
+  updateHttydFx(dt); // hieu ung rieng map How to Train Your Dragon: cung nhip mo vao/ra nhu map My
+  updateMarioFx(dt); // hieu ung rieng map Mario: cung nhip mo vao/ra nhu map My
+  updateJurassicFx(dt); // hieu ung rieng map Jurassic: cung nhip mo vao/ra nhu map My
+  updateIceageFx(dt); // hieu ung rieng map Kỷ Băng Hà: cung nhip mo vao/ra nhu map My
+  updateGreekFx(dt); // hieu ung rieng map Thần Thoại Hy Lạp: cung nhip mo vao/ra nhu map My
+  updateEgyptFx(dt); // hieu ung rieng map Ai Cập Cổ: cung nhip mo vao/ra nhu map My
+  updateWalleFx(dt); // hieu ung rieng map Wall-E: cung nhip mo vao/ra nhu map My
+  updateWildwestFx(dt); // hieu ung rieng map Miền Tây Hoang Dã: cung nhip mo vao/ra nhu map My
+  updateBackroomsFx(dt); // hieu ung rieng map Backrooms & SCP: cung nhip mo vao/ra nhu map My
   const scrolling = (gstate === "attract" || gstate === "play" || gstate === "ready" || gstate === "count");
   if(scrolling) groundOff = (groundOff + (gstate === "play" ? SPEED : 55) * dt) % 48;
   clouds.forEach(c => { c.x += c.v * dt * (weather.precip === "storm" ? 2.4 : weather.precip === "windstorm" ? 3.4 : weather.precip === "monsoon" ? 2.6 : weather.precip === "swmonsoon" ? 2.8 : weather.precip === "gustwind" ? 2.2 : weather.precip === "blizzard" ? 2 : weather.precip === "waterspout" ? 1.7 : 1); if(c.x - 94*c.s > W) { c.x = -94*c.s; c.y = 24 + Math.random()*150; } });
@@ -51022,6 +56318,30 @@ function render(){
   /* hiệu ứng riêng từng cảnh của map Thế Giới Đèn Neon (300 hiệu ứng
      mới): cùng vị trí vẽ như map Mỹ, ngay trước cột điện */
   drawNeonFx();
+  drawMarvelFx(); // hieu ung rieng tung canh cua map Marvel (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawOnepieceFx(); // hieu ung rieng tung canh cua map One Piece (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawDoraemonFx(); // hieu ung rieng tung canh cua map Doraemon (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawGalaxyFx(); // hieu ung rieng tung canh cua map Galaxy (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawDragonballFx(); // hieu ung rieng tung canh cua map Dragon Ball (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawNarutoFx(); // hieu ung rieng tung canh cua map Naruto (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawHarrypotterFx(); // hieu ung rieng tung canh cua map Harry Potter (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawStarwarsFx(); // hieu ung rieng tung canh cua map Star Wars (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawDcFx(); // hieu ung rieng tung canh cua map DC (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawGenshinFx(); // hieu ung rieng tung canh cua map Genshin Impact (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawMinecraftFx(); // hieu ung rieng tung canh cua map Minecraft (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawPandoraFx(); // hieu ung rieng tung canh cua map Pandora (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawAotFx(); // hieu ung rieng tung canh cua map Attack on Titan (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawOnepunchmanFx(); // hieu ung rieng tung canh cua map One Punch Man (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawAliceFx(); // hieu ung rieng tung canh cua map Alice in Wonderland (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawHttydFx(); // hieu ung rieng tung canh cua map How to Train Your Dragon (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawMarioFx(); // hieu ung rieng tung canh cua map Mario (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawJurassicFx(); // hieu ung rieng tung canh cua map Jurassic (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawIceageFx(); // hieu ung rieng tung canh cua map Kỷ Băng Hà (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawGreekFx(); // hieu ung rieng tung canh cua map Thần Thoại Hy Lạp (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawEgyptFx(); // hieu ung rieng tung canh cua map Ai Cập Cổ (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawWalleFx(); // hieu ung rieng tung canh cua map Wall-E (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawWildwestFx(); // hieu ung rieng tung canh cua map Miền Tây Hoang Dã (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
+  drawBackroomsFx(); // hieu ung rieng tung canh cua map Backrooms & SCP (300 hieu ung moi): cung vi tri ve nhu map My, ngay truoc cot dien
   /* cột điện + dây điện chạy xuyên suốt hai mép màn hình */
   if(gstate !== "attract"){ drawWires(); poles.forEach(p => drawPolePair(p, timeNow)); }
   /* tắc kè bò trên cột điện (đợt 7, trời chưa tối, hiệu ứng chung):
@@ -51852,8 +57172,8 @@ const LOCK_SVG = '<svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10.5" widt
 /* Thứ tự VẼ lưới chọn nhân vật: chỉ là tầng hiển thị — N-TP (chỉ số
    roster 100) đứng ngay sau Lukaku, các nhân vật còn lại giữ nguyên thứ
    tự roster. Dữ liệu đã lưu (đã mở / đang chọn) vẫn theo chỉ số gốc. */
-const DISPLAY_ORDER = [0, 1, 2, 100];
-for(let i = 3; i < CHARS.length; i++){ if(i !== 100) DISPLAY_ORDER.push(i); }
+const DISPLAY_ORDER = [0, 1, 2, 100, 193, 194];
+for(let i = 3; i < CHARS.length; i++){ if(i !== 100 && i !== 193 && i !== 194 && i !== 195) DISPLAY_ORDER.push(i); }
 function buildGrid(){
   const grid = $("grid"); grid.innerHTML = "";
   DISPLAY_ORDER.forEach(i => {
@@ -51948,9 +57268,10 @@ $("chestBar").addEventListener("click", () => {
   const bar = $("chestBar"); bar.classList.add("shake"); sfx.chest();
   setTimeout(() => {
     bar.classList.remove("shake"); chestBusy = false;
-    // Hòm chỉ bốc trong 192 nhân vật thường: N-TP (100) là nhân vật miễn
-    // phí mở sẵn nên KHÔNG nằm trong hòm.
-    const pool = []; for(let k = 0; k < CHARS.length; k++){ if(k !== 100) pool.push(k); }
+    // Hòm chỉ bốc trong 189 nhân vật thường: N-TP (100), Anh Phong (193)
+    // và Oppa (194) là nhân vật miễn phí mở sẵn nên KHÔNG
+    // nằm trong hòm.
+    const pool = []; for(let k = 0; k < CHARS.length; k++){ if(k !== 100 && k !== 193 && k !== 194) pool.push(k); }
     const pick = pool[Math.floor(Math.random()*pool.length)];
     const dup = save.unlocked.indexOf(pick) >= 0;
     if(dup){ save.coins += DUP_REFUND; }

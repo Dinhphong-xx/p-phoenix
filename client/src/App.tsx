@@ -38,6 +38,7 @@ const FIELDS = {
       max: 2100,
     },
     password: { name: "password", maxLength: 32 },
+    loginPassword: { name: "loginPassword", minLength: 4, maxLength: 64 },
   },
   verifyAdminPassword: {
     password: { name: "password", maxLength: 32 },
@@ -45,11 +46,19 @@ const FIELDS = {
 } as const;
 
 type Profile = ApiResponse<typeof api, "getProfile">["player"];
+// The login response carries the logging-in account's OWN birth date
+// (stored in the session for silent token refresh); getProfile and
+// sync responses never carry DOBs (2026-12-06).
+type LoginPlayer = ApiResponse<typeof api, "loginOrRegister">["player"];
 type Lang = "vi" | "en";
 
 const SESSION_KEY = "pphoenix3_session_v1";
 const OWNER_KEY = "pphoenix3_owner_v1";
-const DEFAULT_UNLOCKED = [0, 1, 2, 100]; // Ronaldo, Messi, Lukaku + N-TP (miễn phí)
+// Per-account session token (2026-12-06): the random token
+// loginOrRegister issued for this account. Sent with every progress /
+// map mutation; the server rejects the call without the right token.
+const TOKEN_KEY = "pphoenix3_session_token_v1";
+const DEFAULT_UNLOCKED = [0, 1, 2, 100, 193, 194]; // Ronaldo, Messi, Lukaku + N-TP, Anh Phong, Oppa (miễn phí)
 
 const COPY = {
   vi: {
@@ -67,14 +76,29 @@ const COPY = {
     errName: "Hãy nhập họ tên (ít nhất 2 ký tự).",
     errDate: "Ngày sinh chưa hợp lệ — kiểm tra lại ngày, tháng, năm nhé.",
     errTaken: "Tên này đã có người dùng, mời nhập tên khác.",
+    errLocked: "Thử quá nhiều lần, đợi 15 phút rồi thử lại.",
     errOffline: "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại nhé.",
     loginPwLabel: "Mật khẩu quản trị",
     loginPwSub: "Tài khoản này cần thêm mật khẩu quản trị để vào.",
+    pwLoginLabel: "Mật khẩu đăng nhập",
+    pwLoginSub: "Tối thiểu 4 ký tự — dùng mật khẩu này cho lần đăng nhập sau.",
+    errPwShort: "Mật khẩu tối thiểu 4 ký tự.",
+    errPwWrong: "Tên, ngày sinh hoặc mật khẩu chưa đúng.",
+    pwSetupTitle: "Đặt mật khẩu",
+    pwSetupSub: "Tài khoản của bạn chưa có mật khẩu. Đặt mật khẩu một lần để bảo vệ tài khoản — lần sau đăng nhập cần nhập đúng mật khẩu này.",
+    pwConfirmLabel: "Nhập lại mật khẩu",
+    errPwMismatch: "Hai mật khẩu chưa khớp, nhập lại nhé.",
+    pwSetupBtn: "Đặt mật khẩu và vào chơi",
+    adminResetTitle: "Đặt lại mật khẩu",
+    resetPwBtn: "Đặt lại",
+    resettingPw: "Đang đặt lại…",
+    pointsUnit: "điểm",
+    pwResetDone: "Đã đặt lại xong. Lần đăng nhập tới người chơi sẽ đặt mật khẩu mới.",
     players: "Người chơi",
     noPlayers: "Chưa có người chơi nào",
     seeAll: "Xem tất cả",
     close: "Đóng",
-    switchPlayer: "Đổi người chơi",
+    switchPlayer: "Đăng xuất",
     best: "Kỷ lục",
     admin: "Quản trị",
     adminTitle: "Quản trị",
@@ -85,11 +109,17 @@ const COPY = {
     adminPlayer: "Người chơi",
     adminUnlocked: "Đã mở khóa",
     adminMaps: "Bản đồ đã mở",
-    unlockAll: "Mở khóa toàn bộ 193 nhân vật + tất cả bản đồ",
+    unlockAll: "Mở khóa toàn bộ 195 nhân vật + tất cả bản đồ",
     unlocking: "Đang mở khóa…",
-    allUnlocked: "Đã mở đủ 193 nhân vật + tất cả bản đồ!",
+    allUnlocked: "Đã mở đủ 195 nhân vật + tất cả bản đồ!",
     backHome: "Quay lại màn hình chính",
     cancel: "Hủy",
+    violationTitle: "Tài khoản vi phạm",
+    violationMsg: "Tài khoản của bạn có dấu hiệu vi phạm và đã bị xóa.",
+    understood: "Đã hiểu",
+    cheatingTitle: "Phát hiện gian lận",
+    cheatingMsg: "Điểm và vàng của bạn đã bị trừ về 0.",
+    cheaterBadge: "Gian lận",
   },
   en: {
     loginTitle: "Log in",
@@ -106,14 +136,29 @@ const COPY = {
     errName: "Please enter your full name (at least 2 characters).",
     errDate: "That birth date isn't valid — check day, month and year.",
     errTaken: "This name is already taken — please enter a different name.",
+    errLocked: "Too many tries — please wait 15 minutes and try again.",
     errOffline: "Can't reach the server. Check your connection and try again.",
     loginPwLabel: "Admin password",
     loginPwSub: "This account also needs the admin password to enter.",
+    pwLoginLabel: "Login password",
+    pwLoginSub: "At least 4 characters — use this password next time you log in.",
+    errPwShort: "Password must be at least 4 characters.",
+    errPwWrong: "Name, birth date or password doesn't match.",
+    pwSetupTitle: "Set a password",
+    pwSetupSub: "Your account has no password yet. Set one now to protect it — you'll need this password next time you log in.",
+    pwConfirmLabel: "Repeat password",
+    errPwMismatch: "The two passwords don't match — please try again.",
+    pwSetupBtn: "Set password and enter",
+    adminResetTitle: "Reset password",
+    resetPwBtn: "Reset",
+    resettingPw: "Resetting…",
+    pointsUnit: "pts",
+    pwResetDone: "Reset done. The player will set a new password at their next login.",
     players: "Players",
     noPlayers: "No players yet",
     seeAll: "View all",
     close: "Close",
-    switchPlayer: "Switch player",
+    switchPlayer: "Log out",
     best: "Best",
     admin: "Admin",
     adminTitle: "Admin",
@@ -124,11 +169,17 @@ const COPY = {
     adminPlayer: "Player",
     adminUnlocked: "Unlocked",
     adminMaps: "Maps unlocked",
-    unlockAll: "Unlock all 193 characters + all maps",
+    unlockAll: "Unlock all 195 characters + all maps",
     unlocking: "Unlocking…",
-    allUnlocked: "All 193 characters + all maps unlocked!",
+    allUnlocked: "All 195 characters + all maps unlocked!",
     backHome: "Back to home screen",
     cancel: "Cancel",
+    violationTitle: "Account violation",
+    violationMsg: "Your account showed signs of violation and has been deleted.",
+    understood: "Got it",
+    cheatingTitle: "Cheating detected",
+    cheatingMsg: "Your points and coins have been reset to 0.",
+    cheaterBadge: "Cheater",
   },
 } as const;
 
@@ -210,6 +261,23 @@ function sameProgress(a: ProgressSnapshot, b: Profile): boolean {
 interface Session {
   id: number;
   name: string;
+  // Owner flag (2026-12-06): true only for the protected owner account.
+  // Set from the login profile (computed server-side) and refreshed from
+  // getProfile at boot, so it survives a boot resume. The admin page's
+  // password-reset section is shown only when this is true. Sessions
+  // stored by older builds have no flag — those read as non-owner until
+  // the next boot refresh fills it in.
+  isOwner?: boolean;
+  // Birth date, stored with the session since 2026-12-06 so a stale
+  // session token can be refreshed silently (loginOrRegister with the
+  // stored name + birth date). It lives only on this device, next to
+  // the session, and is never sent anywhere except that login call;
+  // "Đổi người chơi" clears it together with the session. Sessions
+  // stored by older builds have no birth date — those players log in
+  // once manually after the token feature ships.
+  birthDay?: number;
+  birthMonth?: number;
+  birthYear?: number;
 }
 
 function readStoredSession(): Session | null {
@@ -218,13 +286,30 @@ function readStoredSession(): Session | null {
     if (!raw) return null;
     const p: unknown = JSON.parse(raw);
     if (p && typeof p === "object" && "id" in p && "name" in p) {
-      const s = p as { id: unknown; name: unknown };
+      const s = p as { id: unknown; name: unknown; isOwner?: unknown; birthDay?: unknown; birthMonth?: unknown; birthYear?: unknown };
       if (typeof s.id === "number" && typeof s.name === "string") {
-        return { id: s.id, name: s.name };
+        const out: Session = { id: s.id, name: s.name };
+        if (typeof s.isOwner === "boolean") out.isOwner = s.isOwner;
+        if (typeof s.birthDay === "number") out.birthDay = s.birthDay;
+        if (typeof s.birthMonth === "number") out.birthMonth = s.birthMonth;
+        if (typeof s.birthYear === "number") out.birthYear = s.birthYear;
+        return out;
       }
     }
   } catch { /* ignore */ }
   return null;
+}
+
+function readSessionToken(): string | null {
+  try { return localStorage.getItem(TOKEN_KEY); } catch { return null; }
+}
+
+function storeSessionToken(token: string) {
+  try { localStorage.setItem(TOKEN_KEY, token); } catch { /* ignore */ }
+}
+
+function clearSessionToken() {
+  try { localStorage.removeItem(TOKEN_KEY); } catch { /* ignore */ }
 }
 
 export function App() {
@@ -242,6 +327,9 @@ export function App() {
   const [adminError, setAdminError] = useState("");
   const [adminCount, setAdminCount] = useState(0);
   const [adminMapCount, setAdminMapCount] = useState(1);
+  const [violationNotice, setViolationNotice] = useState(false);
+  const [cheatingNotice, setCheatingNotice] = useState(false);
+  const [isCheater, setIsCheater] = useState(false);
 
   const controlsRef = useRef<EngineControls | null>(null);
   const hooksRef = useRef<EngineHooks>({});
@@ -251,18 +339,104 @@ export function App() {
 
   const t = COPY[lang];
 
-  async function pushProgress(playerId: number, p: ProgressSnapshot) {
+  // Session-token refresh (2026-12-06): re-issue a token with a silent
+  // loginOrRegister using the stored name + birth date (the
+  // remember-login path — no password, no typing). Returns "ok" (a
+  // fresh token is stored), "needs-login" (the server wants the login
+  // gate: owner password, name taken, or no birth date stored), or
+  // "offline" (network error — keep playing locally, retry later).
+  // Concurrent callers share one in-flight refresh so two 401s do not
+  // mint two tokens and invalidate each other.
+  const tokenRefreshRef = useRef<Promise<"ok" | "needs-login" | "offline"> | null>(null);
+  async function refreshSessionToken(): Promise<"ok" | "needs-login" | "offline"> {
+    if (tokenRefreshRef.current) return tokenRefreshRef.current;
+    const p = (async (): Promise<"ok" | "needs-login" | "offline"> => {
+      const s = sessionRef.current;
+      if (!s || !s.birthDay || !s.birthMonth || !s.birthYear) return "needs-login";
+      try {
+        const res = await api.loginOrRegister({
+          name: s.name,
+          birthDay: s.birthDay,
+          birthMonth: s.birthMonth,
+          birthYear: s.birthYear,
+        });
+        if (res.status === "ok" && res.player?.sessionToken) {
+          storeSessionToken(res.player.sessionToken);
+          return "ok";
+        }
+        // password_required / wrong_password / name_taken / locked: this
+        // device cannot mint a token on its own any more.
+        return "needs-login";
+      } catch {
+        return "offline";
+      }
+    })();
+    tokenRefreshRef.current = p;
     try {
-      await api.syncProgress({
-        playerId,
-        best: p.best,
-        coins: p.coins,
-        spent: p.spent ?? 0,
-        unlocked: p.unlocked,
-        selected: p.selected,
-        maps: p.maps,
-        map: p.map,
-      });
+      return await p;
+    } finally {
+      tokenRefreshRef.current = null;
+    }
+  }
+
+  // Runs a mutating call with the stored session token; on a token
+  // rejection (401 bad_session_token) it refreshes once and retries the
+  // call a single time. If the refresh needs the login gate, the gate
+  // is shown (the local save is kept — logging in again pushes it
+  // normally). Any other failure is rethrown for the caller, which
+  // treats it as offline.
+  async function withSessionToken<T>(fn: (token: string) => Promise<T>): Promise<T> {
+    try {
+      return await fn(readSessionToken() ?? "");
+    } catch (e) {
+      if (e instanceof Error && e.message.includes("bad_session_token")) {
+        const refreshed = await refreshSessionToken();
+        if (refreshed === "ok") {
+          return await fn(readSessionToken() ?? "");
+        }
+        if (refreshed === "needs-login") {
+          switchPlayer();
+        }
+      }
+      throw e;
+    }
+  }
+
+  async function pushProgress(playerId: number, p: ProgressSnapshot) {
+    // Never push a device save under another player's id: the local
+    // save on a shared device can belong to whoever played here
+    // before. If OWNER_KEY names someone else, the save is not this
+    // player's — skip the push entirely (reconcile resets the save to
+    // this player's own profile; the next change pushes the right
+    // numbers). Skipping is fail-closed: a missed sync only delays
+    // progress, a wrong push falsely flags the account (2026-12-05).
+    try {
+      const owner = localStorage.getItem(OWNER_KEY);
+      if (owner !== null && owner !== String(playerId)) return;
+    } catch { /* ignore */ }
+    try {
+      const res = await withSessionToken((token) =>
+        api.syncProgress({
+          playerId,
+          sessionToken: token,
+          best: p.best,
+          coins: p.coins,
+          spent: p.spent ?? 0,
+          unlocked: p.unlocked,
+          selected: p.selected,
+          maps: p.maps,
+          map: p.map,
+        }),
+      );
+      if (res.violation) {
+        handleViolation();
+        return;
+      }
+      if (res.cheating) {
+        handleCheating(res.player);
+        return;
+      }
+      if (res.player) setIsCheater(res.player.cheater);
       void queryClient.invalidateQueries({ queryKey: ["leaderboard"] });
     } catch {
       // Offline: the engine's local save already holds the progress; it is
@@ -322,9 +496,6 @@ export function App() {
     const profileFresh =
       player.best === 0 && player.coins === 0 && isDefaultUnlocked(player.unlocked) &&
       player.maps.length === 1 && player.maps[0] === "vn";
-    const localHasProgress =
-      local.best > 0 || local.coins > 0 || !isDefaultUnlocked(local.unlocked) ||
-      local.maps.length > 1 || local.map !== "vn";
     const serverAhead =
       player.coins > local.coins ||
       player.best > local.best ||
@@ -346,16 +517,15 @@ export function App() {
       // server. The previous player's server profile is never touched.
       controls.applyProfile(player, "reset");
     } else if (opts.justCreated) {
-      // Account created in THIS login (§16 adoption, owner order
-      // 2026-12-05): the device's pre-account progress may be adopted
-      // into the brand-new profile — but only on a device that has never
-      // had an owner. Any other new account starts from its own fresh
-      // profile exactly.
-      if (owner === null && profileFresh && localHasProgress && !serverAhead) {
-        void pushProgress(player.id, local);
-      } else {
-        controls.applyProfile(player, "reset");
-      }
+      // Account created in THIS login: the brand-new profile is applied
+      // exactly — a new name always starts from zero (owner order
+      // 2026-12-05, "tên mới chơi từ đầu"). The old §16 adoption
+      // (pushing the device's pre-account progress into the new
+      // profile) was removed 2026-12-05: on a shared device it pushed
+      // ANOTHER player's save under the new account's id, and the
+      // server (rightly, under the old rate rule) flagged the
+      // impossible jump as cheating.
+      controls.applyProfile(player, "reset");
     } else if (opts.viaLogin) {
       // Pre-existing account, fresh login with the correct name + birth
       // date: the stored profile is the whole truth — taken exactly,
@@ -383,17 +553,31 @@ export function App() {
       // the merged profile the server returns.
       void (async () => {
         try {
-          const res = await api.syncProgress({
-            playerId: player.id,
-            best: local.best,
-            coins: local.coins,
-            spent: local.spent ?? 0,
-            unlocked: local.unlocked,
-            selected: local.selected,
-            maps: local.maps,
-            map: local.map,
-          });
-          if (res.player) controls.applyProfile(res.player, "overwrite");
+          const res = await withSessionToken((token) =>
+            api.syncProgress({
+              playerId: player.id,
+              sessionToken: token,
+              best: local.best,
+              coins: local.coins,
+              spent: local.spent ?? 0,
+              unlocked: local.unlocked,
+              selected: local.selected,
+              maps: local.maps,
+              map: local.map,
+            }),
+          );
+          if (res.violation) {
+            handleViolation();
+            return;
+          }
+          if (res.cheating) {
+            handleCheating(res.player);
+            return;
+          }
+          if (res.player) {
+            controls.applyProfile(res.player, "overwrite");
+            setIsCheater(res.player.cheater);
+          }
           void queryClient.invalidateQueries({ queryKey: ["leaderboard"] });
         } catch {
           // Offline: keep the local save; the next boot reconciles again.
@@ -415,7 +599,14 @@ export function App() {
         if (!s) return;
         window.clearTimeout(syncTimer.current);
         syncTimer.current = window.setTimeout(() => {
-          void pushProgress(s.id, p);
+          // Re-read the progress at fire time: the snapshot captured
+          // when the event fired can be stale (e.g. a reset ran inside
+          // the 600ms window), and pushing a stale save under this
+          // account falsely flagged fresh accounts as cheaters
+          // (2026-12-05). Fall back to the event snapshot only if the
+          // engine is gone.
+          const cur = controlsRef.current?.getProgress() ?? p;
+          void pushProgress(s.id, cur);
         }, 600);
       },
       onScreen: (sc) => {
@@ -432,7 +623,9 @@ export function App() {
         if (!s) return;
         void (async () => {
           try {
-            await api.selectMap({ playerId: s.id, mapId });
+            await withSessionToken((token) =>
+              api.selectMap({ playerId: s.id, sessionToken: token, mapId }),
+            );
           } catch {
             // Offline: the local selection stands; the next progress
             // sync pushes it to the profile again.
@@ -448,22 +641,45 @@ export function App() {
         void (async () => {
           try {
             // Push this device's latest progress first, so the server
-            // spends the coins the player actually has on screen.
+            // spends the coins the player actually has on screen — but
+            // never push another player's save (same guard as
+            // pushProgress): on a mismatch, skip the pre-sync and let
+            // the buy itself validate against the stored profile.
+            let ownerOk = true;
+            try {
+              const owner = localStorage.getItem(OWNER_KEY);
+              ownerOk = owner === null || owner === String(s.id);
+            } catch { /* ignore */ }
             const controls = controlsRef.current;
-            if (controls) {
+            if (ownerOk && controls) {
               const cur = controls.getProgress();
-              await api.syncProgress({
-                playerId: s.id,
-                best: cur.best,
-                coins: cur.coins,
-                spent: cur.spent ?? 0,
-                unlocked: cur.unlocked,
-                selected: cur.selected,
-                maps: cur.maps,
-                map: cur.map,
-              });
+              const syncRes = await withSessionToken((token) =>
+                api.syncProgress({
+                  playerId: s.id,
+                  sessionToken: token,
+                  best: cur.best,
+                  coins: cur.coins,
+                  spent: cur.spent ?? 0,
+                  unlocked: cur.unlocked,
+                  selected: cur.selected,
+                  maps: cur.maps,
+                  map: cur.map,
+                }),
+              );
+              if (syncRes.violation) {
+                handleViolation();
+                respond({ ok: false, reason: "offline" });
+                return;
+              }
+              if (syncRes.cheating) {
+                handleCheating(syncRes.player);
+                respond({ ok: false, reason: "offline" });
+                return;
+              }
             }
-            const res = await api.buyMap({ playerId: s.id, mapId });
+            const res = await withSessionToken((token) =>
+              api.buyMap({ playerId: s.id, sessionToken: token, mapId }),
+            );
             if (res.status === "ok" || res.status === "already_owned") {
               if (res.player) controlsRef.current?.applyProfile(res.player, "overwrite");
               respond({ ok: true });
@@ -493,6 +709,28 @@ export function App() {
     let cancelled = false;
     void (async () => {
       try {
+        // Token bootstrap (2026-12-06): a remembered session from
+        // before tokens shipped has no token stored — mint one
+        // silently with the stored name + birth date (one extra call,
+        // only until a token exists). Offline: carry on as before;
+        // syncs retry once the network is back. "needs-login" (e.g.
+        // the owner, whose silent login needs the admin password):
+        // show the login gate — one manual login, then the token is
+        // stored and later boots are seamless. A session with no birth
+        // date (older build) is left alone at boot: its first online
+        // sync refreshes the same way and falls back to the gate.
+        if (!readSessionToken() && stored.birthDay) {
+          const refreshed = await refreshSessionToken();
+          if (cancelled) return;
+          if (refreshed === "needs-login") {
+            try { localStorage.removeItem(SESSION_KEY); } catch { /* ignore */ }
+            clearSessionToken();
+            setSession(null);
+            sessionRef.current = null;
+            if (!cancelled) setBooted(true);
+            return;
+          }
+        }
         const res = await api.getProfile({ playerId: stored.id });
         if (cancelled) return;
         if (!res.player) {
@@ -501,6 +739,15 @@ export function App() {
           setSession(null);
           sessionRef.current = null;
         } else {
+          setIsCheater(res.player.cheater);
+          // Refresh the owner flag from the server profile: sessions
+          // stored before the flag existed gain it on first boot.
+          if (res.player.isOwner !== stored.isOwner) {
+            const s: Session = { ...stored, isOwner: res.player.isOwner };
+            setSession(s);
+            sessionRef.current = s;
+            try { localStorage.setItem(SESSION_KEY, JSON.stringify(s)); } catch { /* ignore */ }
+          }
           reconcile(res.player, { justCreated: false, viaLogin: false });
         }
       } catch {
@@ -559,11 +806,23 @@ export function App() {
     enabled: !!session,
   });
 
-  function acceptLogin(player: NonNullable<Profile>, created: boolean) {
-    const s = { id: player.id, name: player.name };
+  function acceptLogin(player: NonNullable<LoginPlayer>, created: boolean) {
+    // Store the birth date with the session (token refresh needs it)
+    // and the fresh token the login just minted.
+    const s: Session = {
+      id: player.id,
+      name: player.name,
+      isOwner: player.isOwner,
+      birthDay: player.birthDay,
+      birthMonth: player.birthMonth,
+      birthYear: player.birthYear,
+    };
     setSession(s);
     sessionRef.current = s;
+    setIsCheater(player.cheater);
     try { localStorage.setItem(SESSION_KEY, JSON.stringify(s)); } catch { /* ignore */ }
+    if (player.sessionToken) storeSessionToken(player.sessionToken);
+    else clearSessionToken();
     reconcile(player, { justCreated: created, viaLogin: true });
     void queryClient.invalidateQueries({ queryKey: ["leaderboard"] });
   }
@@ -572,8 +831,32 @@ export function App() {
     try {
       localStorage.removeItem(SESSION_KEY);
     } catch { /* ignore */ }
+    clearSessionToken();
     setSession(null);
     sessionRef.current = null;
+    setIsCheater(false);
+  }
+
+  // Violation (2026-12-05): the server deleted this account for reaching
+  // 1000+ points. Show the notice and log out; dismissing the notice
+  // leaves the login screen.
+  function handleViolation() {
+    setViolationNotice(true);
+    switchPlayer();
+  }
+
+  // Cheating caught (2026-12-05): the server flagged this account and
+  // zeroed its points and coins. Apply the zeroed profile, show the
+  // "PHÁT HIỆN GIAN LẬN" mark in the middle of the screen, then kick
+  // out to the login gate.
+  function handleCheating(zeroed: NonNullable<Profile> | null) {
+    if (zeroed) controlsRef.current?.applyProfile(zeroed, "overwrite");
+    setIsCheater(true);
+    setCheatingNotice(true);
+    window.setTimeout(() => {
+      setCheatingNotice(false);
+      switchPlayer();
+    }, 3000);
   }
 
   // --- Admin page: the password lives only on the server. The gate sends
@@ -588,6 +871,10 @@ export function App() {
   const verifyPw = useMutation({
     mutationFn: async (pw: string) => api.verifyAdminPassword({ password: pw }),
     onSuccess: (res) => {
+      if (res.locked) {
+        setAdminError(t.errLocked);
+        return;
+      }
       if (!res.ok) {
         setAdminError(t.errWrongPw);
         return;
@@ -626,6 +913,44 @@ export function App() {
     onError: () => setAdminError(t.errOffline),
   });
 
+  // Admin password reset (2026-12-06): clears one player's login
+  // password (the server sets the hash to NULL) so they set a new one
+  // at their next login. Nothing else about the player changes and no
+  // password is chosen for them — the admin never sees or types it.
+  // Owner-only: the section is shown only to the owner, and the call
+  // proves it with the caller's session token.
+  const [resettingId, setResettingId] = useState<number | null>(null);
+  const [resetMsg, setResetMsg] = useState("");
+  const resetPw = useMutation({
+    mutationFn: async (playerId: number) => {
+      setResettingId(playerId);
+      const s = sessionRef.current;
+      if (!s) throw new Error("no session");
+      return withSessionToken((token) =>
+        api.resetPlayerPassword({ playerId, callerId: s.id, sessionToken: token, password: adminPw }),
+      );
+    },
+    onSuccess: (res) => {
+      setResettingId(null);
+      if (res.status === "wrong_password") {
+        setAdminError(t.errWrongPw);
+        setAdminView("gate");
+        return;
+      }
+      if (res.status === "player_not_found") {
+        setResetMsg("");
+        void queryClient.invalidateQueries({ queryKey: ["leaderboard"] });
+        return;
+      }
+      setResetMsg(t.pwResetDone);
+      void queryClient.invalidateQueries({ queryKey: ["leaderboard"] });
+    },
+    onError: () => {
+      setResettingId(null);
+      setAdminError(t.errOffline);
+    },
+  });
+
   const showGate = booted && !session;
   const showBoard = !!session && screen === "home";
 
@@ -642,6 +967,9 @@ export function App() {
             <div key={p.id} className={"lb-row" + (session && p.id === session.id ? " me" : "")}>
               <span className="lb-rank">{i + 1}</span>
               <span className="lb-name">{p.name}</span>
+              {session && p.id === session.id && isCheater && (
+                <span className="lb-cheater">{t.cheaterBadge}</span>
+              )}
               <span className="lb-best">
                 <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style={{ verticalAlign: "-2px", marginRight: 3 }}>
                   <path d="M6 3h12v2h3v3a5 5 0 0 1-5 5h-.42A6 6 0 0 1 13 16.92V19h3v2H8v-2h3v-2.08A6 6 0 0 1 8.42 13H8a5 5 0 0 1-5-5V5h3V3zm-1 4v1a3 3 0 0 0 3 3V7H5zm14 0h-3v4a3 3 0 0 0 3-3V7z" fill="#ffc93c" />
@@ -688,6 +1016,9 @@ export function App() {
                     <div key={p.id} className={"fb-row" + (p.id === session.id ? " me" : "")}>
                       <span className="fb-rank">{i + 1}</span>
                       <span className="fb-name">{p.name}</span>
+                      {p.id === session.id && isCheater && (
+                        <span className="fb-cheater">{t.cheaterBadge}</span>
+                      )}
                       <span className="fb-best">
                         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style={{ verticalAlign: "-2px", marginRight: 3 }}>
                           <path d="M6 3h12v2h3v3a5 5 0 0 1-5 5h-.42A6 6 0 0 1 13 16.92V19h3v2H8v-2h3v-2.08A6 6 0 0 1 8.42 13H8a5 5 0 0 1-5-5V5h3V3zm-1 4v1a3 3 0 0 0 3 3V7H5zm14 0h-3v4a3 3 0 0 0 3-3V7z" fill="#ffc93c" />
@@ -748,6 +1079,26 @@ export function App() {
             </form>
           </div>
         )}
+        {violationNotice && (
+          <div id="violationNotice">
+            <div className="panel">
+              <h2>{t.violationTitle}</h2>
+              <div className="adm-sub">{t.violationMsg}</div>
+              <button type="button" className="btn" onClick={() => setViolationNotice(false)}>
+                <IconClose />
+                {t.understood}
+              </button>
+            </div>
+          </div>
+        )}
+        {cheatingNotice && (
+          <div id="cheatingNotice">
+            <div className="panel">
+              <h2 className="cheat-title">{t.cheatingTitle}</h2>
+              <div className="adm-sub">{t.cheatingMsg}</div>
+            </div>
+          </div>
+        )}
         {adminView === "panel" && !!session && (
           <div id="adminPanel">
             <div className="panel">
@@ -757,18 +1108,18 @@ export function App() {
                 <b>{session.name}</b>
               </div>
               <div className="adm-count">
-                {t.adminUnlocked}: <b>{adminCount}/193</b>
+                {t.adminUnlocked}: <b>{adminCount}/195</b>
               </div>
               <div className="adm-bar" aria-hidden="true">
-                <div className="adm-bar-fill" style={{ width: `${(adminCount / 193) * 100}%` }} />
+                <div className="adm-bar-fill" style={{ width: `${(adminCount / 195) * 100}%` }} />
               </div>
               <div className="adm-count">
-                {t.adminMaps}: <b>{adminMapCount}/31</b>
+                {t.adminMaps}: <b>{adminMapCount}/55</b>
               </div>
               <div className="adm-bar" aria-hidden="true">
-                <div className="adm-bar-fill" style={{ width: `${(adminMapCount / 31) * 100}%` }} />
+                <div className="adm-bar-fill" style={{ width: `${(adminMapCount / 55) * 100}%` }} />
               </div>
-              {adminCount >= 193 && adminMapCount >= 31 ? (
+              {adminCount >= 195 && adminMapCount >= 55 ? (
                 <div className="adm-done" role="status">{t.allUnlocked}</div>
               ) : (
                 <button
@@ -782,6 +1133,31 @@ export function App() {
                 </button>
               )}
               {adminError && <div className="lg-error" role="alert">{adminError}</div>}
+              {session.isOwner === true ? (
+              <div className="adm-reset">
+                <h3>{t.adminResetTitle}</h3>
+                <div className="adm-reset-list">
+                  {leaderboard.data && leaderboard.data.players.length > 0 ? (
+                    leaderboard.data.players.map((p) => (
+                      <div key={p.id} className="adm-reset-row">
+                        <span className="adm-reset-name">{p.name}<small>{p.best} {t.pointsUnit}</small></span>
+                        <button
+                          type="button"
+                          className="btn"
+                          disabled={resetPw.isPending}
+                          onClick={() => { setResetMsg(""); resetPw.mutate(p.id); }}
+                        >
+                          {resettingId === p.id ? t.resettingPw : t.resetPwBtn}
+                        </button>
+                      </div>
+                    ))
+                  ) : (
+                    <div className="lb-empty">{leaderboard.isPending ? "…" : t.noPlayers}</div>
+                  )}
+                </div>
+                {resetMsg && <div className="adm-done" role="status">{resetMsg}</div>}
+              </div>
+              ) : null}
               <button type="button" className="btn" onClick={closeAdmin}>
                 <IconHome />
                 {t.backHome}
@@ -805,7 +1181,7 @@ function LoginGate({
   onLoggedIn,
 }: {
   lang: Lang;
-  onLoggedIn: (p: NonNullable<Profile>, created: boolean) => void;
+  onLoggedIn: (p: NonNullable<LoginPlayer>, created: boolean) => void;
 }) {
   const t = COPY[lang];
   const [name, setName] = useState("");
@@ -813,18 +1189,35 @@ function LoginGate({
   const [month, setMonth] = useState("");
   const [year, setYear] = useState("");
   const [error, setError] = useState("");
+  // Login password (2026-12-06): every login now carries one — a new
+  // account is created with it, a returning account must match it.
+  // It is optional in the form so a pre-password account can reach the
+  // one-time setup screen by leaving it empty; the typed password is
+  // sent to the server only and is never stored on this device.
+  const [loginPassword, setLoginPassword] = useState("");
+  // One-time password setup: a pre-password account (NULL hash) answers
+  // needs_password_setup, and this screen collects the new password
+  // twice before resubmitting the same login call.
+  const [needSetup, setNeedSetup] = useState(false);
+  const [setupPw, setSetupPw] = useState("");
+  const [setupPw2, setSetupPw2] = useState("");
   // Owner-account gate: the server answers "password_required" for the one
-  // protected name + birth date; only then does the password field appear.
-  // The typed password goes to the server for checking and is never stored.
+  // protected name + birth date; only then does the admin-password field
+  // appear. The typed password goes to the server for checking and is
+  // never stored.
   const [needPw, setNeedPw] = useState(false);
   const [password, setPassword] = useState("");
 
   const login = useMutation({
-    mutationFn: async (args: { name: string; birthDay: number; birthMonth: number; birthYear: number; password?: string }) =>
+    mutationFn: async (args: { name: string; birthDay: number; birthMonth: number; birthYear: number; password?: string; loginPassword?: string }) =>
       api.loginOrRegister(args),
     onSuccess: (res) => {
       if (res.status === "name_taken") {
         setError(t.errTaken);
+        return;
+      }
+      if (res.status === "locked") {
+        setError(t.errLocked);
         return;
       }
       if (res.status === "password_required") {
@@ -832,10 +1225,32 @@ function LoginGate({
         setError("");
         return;
       }
+      if (res.status === "needs_password_setup") {
+        setNeedSetup(true);
+        setSetupPw("");
+        setSetupPw2("");
+        setError("");
+        return;
+      }
+      if (res.status === "login_password_required") {
+        setError(t.errPwShort);
+        return;
+      }
       if (res.status === "wrong_password") {
-        setNeedPw(true);
-        setPassword("");
-        setError(t.errWrongPw);
+        // The admin-password field is showing (owner gate) → either
+        // password may be wrong; clear both and keep the answer
+        // generic on purpose (never which field). Otherwise only the
+        // LOGIN password can be wrong — clear it and, if the setup
+        // screen was showing, go back to the main form.
+        if (needPw) {
+          setPassword("");
+          setLoginPassword("");
+          setError(t.errWrongPw);
+        } else {
+          setLoginPassword("");
+          setNeedSetup(false);
+          setError(t.errPwWrong);
+        }
         return;
       }
       if (res.player) onLoggedIn(res.player, res.created);
@@ -856,6 +1271,7 @@ function LoginGate({
       m < 1 || m > 12 || y < 1900 || y > new Date().getFullYear() ||
       d < 1 || d > daysInMonth(m, y)
     ) { setError(t.errDate); return; }
+    if (loginPassword && loginPassword.length < 4) { setError(t.errPwShort); return; }
     setError("");
     login.mutate({
       name: name.trim(),
@@ -863,11 +1279,86 @@ function LoginGate({
       birthMonth: m,
       birthYear: y,
       ...(needPw ? { password } : {}),
+      ...(loginPassword ? { loginPassword } : {}),
+    });
+  }
+
+  // One-time password setup for a pre-password account: the new
+  // password is typed twice (a typo here would lock the player out
+  // until an admin reset), then the same login call runs with it —
+  // the server stores it as the account's password and logs in.
+  function submitSetup(e: FormEvent) {
+    e.preventDefault();
+    if (setupPw.length < 4) { setError(t.errPwShort); return; }
+    if (setupPw !== setupPw2) { setError(t.errPwMismatch); return; }
+    const d = Number(day), m = Number(month), y = Number(year);
+    setError("");
+    login.mutate({
+      name: name.trim(),
+      birthDay: d,
+      birthMonth: m,
+      birthYear: y,
+      ...(needPw ? { password } : {}),
+      loginPassword: setupPw,
     });
   }
 
   const dayOptions = Array.from({ length: 31 }, (_, i) => i + 1);
   const monthOptions = Array.from({ length: 12 }, (_, i) => i + 1);
+
+  // One-time password setup (see needSetup above): shown instead of the
+  // main login form until the account has a password.
+  if (needSetup) {
+    return (
+      <div id="loginGate">
+        <form className="panel" onSubmit={submitSetup}>
+          <img className="lg-bird" src={logoBird} alt="P-Phoenix" />
+          <h2>{t.pwSetupTitle}</h2>
+          <div className="lg-sub">{t.pwSetupSub}</div>
+
+          <div className="lg-field">
+            <label htmlFor="lg-setup-pw">{t.pwLoginLabel}</label>
+            <input
+              {...FIELDS.loginOrRegister.loginPassword}
+              id="lg-setup-pw"
+              type="password"
+              autoComplete="off"
+              value={setupPw}
+              onChange={(e) => setSetupPw(e.target.value)}
+              autoFocus
+            />
+          </div>
+
+          <div className="lg-field">
+            <label htmlFor="lg-setup-pw2">{t.pwConfirmLabel}</label>
+            <input
+              {...FIELDS.loginOrRegister.loginPassword}
+              id="lg-setup-pw2"
+              type="password"
+              autoComplete="off"
+              value={setupPw2}
+              onChange={(e) => setSetupPw2(e.target.value)}
+            />
+          </div>
+
+          {error && <div className="lg-error" role="alert">{error}</div>}
+
+          <button type="submit" className="btn green" disabled={login.isPending}>
+            <IconEnter />
+            {login.isPending ? t.entering : t.pwSetupBtn}
+          </button>
+          <button
+            type="button"
+            className="btn"
+            onClick={() => { setNeedSetup(false); setError(""); }}
+          >
+            <IconClose />
+            {t.cancel}
+          </button>
+        </form>
+      </div>
+    );
+  }
 
   return (
     <div id="loginGate">
@@ -918,6 +1409,19 @@ function LoginGate({
               />
             </div>
           </div>
+        </div>
+
+        <div className="lg-field">
+          <label htmlFor="lg-loginpw">{t.pwLoginLabel}</label>
+          <div className="lg-sub" style={{ marginTop: -2 }}>{t.pwLoginSub}</div>
+          <input
+            {...FIELDS.loginOrRegister.loginPassword}
+            id="lg-loginpw"
+            type="password"
+            autoComplete="off"
+            value={loginPassword}
+            onChange={(e) => setLoginPassword(e.target.value)}
+          />
         </div>
 
         {zodiac && (
